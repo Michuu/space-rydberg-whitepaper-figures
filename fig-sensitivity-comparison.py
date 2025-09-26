@@ -107,6 +107,10 @@ freqs = {
     "100 GHz LNA": 100e9
 }
 
+def NEF_Ryd(f, T):
+    G=3/2
+    return np.sqrt(8*np.pi*f**2/(sp.constants.epsilon_0*sp.constants.c**3*G))*np.sqrt(sp.constants.k*T)
+
 # Plot spans
 colors = ['lightblue', 'lightgreen', 'lightcoral']
 for (label, (Tmin, Tmax)), color in zip(ranges.items(), colors):
