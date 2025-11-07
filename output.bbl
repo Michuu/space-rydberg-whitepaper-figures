@@ -1,0 +1,3947 @@
+%% BioMed_Central_Bib_Style_v1.01
+
+\begin{thebibliography}{209}
+% BibTex style file: bmc-mathphys.bst (version 2.1), 2014-07-24
+\ifx \bisbn   \undefined \def \bisbn  #1{ISBN #1}\fi
+\ifx \binits  \undefined \def \binits#1{#1}\fi
+\ifx \bauthor  \undefined \def \bauthor#1{#1}\fi
+\ifx \batitle  \undefined \def \batitle#1{#1}\fi
+\ifx \bjtitle  \undefined \def \bjtitle#1{#1}\fi
+\ifx \bvolume  \undefined \def \bvolume#1{\textbf{#1}}\fi
+\ifx \byear  \undefined \def \byear#1{#1}\fi
+\ifx \bissue  \undefined \def \bissue#1{#1}\fi
+\ifx \bfpage  \undefined \def \bfpage#1{#1}\fi
+\ifx \blpage  \undefined \def \blpage #1{#1}\fi
+\ifx \burl  \undefined \def \burl#1{\textsf{#1}}\fi
+\ifx \doiurl  \undefined \def \doiurl#1{\url{https://doi.org/#1}}\fi
+\ifx \betal  \undefined \def \betal{\textit{et al.}}\fi
+\ifx \binstitute  \undefined \def \binstitute#1{#1}\fi
+\ifx \binstitutionaled  \undefined \def \binstitutionaled#1{#1}\fi
+\ifx \bctitle  \undefined \def \bctitle#1{#1}\fi
+\ifx \beditor  \undefined \def \beditor#1{#1}\fi
+\ifx \bpublisher  \undefined \def \bpublisher#1{#1}\fi
+\ifx \bbtitle  \undefined \def \bbtitle#1{#1}\fi
+\ifx \bedition  \undefined \def \bedition#1{#1}\fi
+\ifx \bseriesno  \undefined \def \bseriesno#1{#1}\fi
+\ifx \blocation  \undefined \def \blocation#1{#1}\fi
+\ifx \bsertitle  \undefined \def \bsertitle#1{#1}\fi
+\ifx \bsnm \undefined \def \bsnm#1{#1}\fi
+\ifx \bsuffix \undefined \def \bsuffix#1{#1}\fi
+\ifx \bparticle \undefined \def \bparticle#1{#1}\fi
+\ifx \barticle \undefined \def \barticle#1{#1}\fi
+\bibcommenthead
+\ifx \bconfdate \undefined \def \bconfdate #1{#1}\fi
+\ifx \botherref \undefined \def \botherref #1{#1}\fi
+\ifx \url \undefined \def \url#1{\textsf{#1}}\fi
+\ifx \bchapter \undefined \def \bchapter#1{#1}\fi
+\ifx \bbook \undefined \def \bbook#1{#1}\fi
+\ifx \bcomment \undefined \def \bcomment#1{#1}\fi
+\ifx \oauthor \undefined \def \oauthor#1{#1}\fi
+\ifx \citeauthoryear \undefined \def \citeauthoryear#1{#1}\fi
+\ifx \endbibitem  \undefined \def \endbibitem {}\fi
+\ifx \bconflocation  \undefined \def \bconflocation#1{#1}\fi
+\ifx \arxivurl  \undefined \def \arxivurl#1{\textsf{#1}}\fi
+\csname PreBibitemsHook\endcsname
+
+%%% 1
+\bibitem[\protect\citeauthoryear{Dowling and
+  Milburn}{2003}]{dowling2003quantum}
+\begin{barticle}
+\bauthor{\bsnm{Dowling}, \binits{J.P.}},
+\bauthor{\bsnm{Milburn}, \binits{G.J.}}:
+\batitle{Quantum technology: the second quantum revolution}.
+\bjtitle{Philosophical Transactions of the Royal Society of London. Series A:
+  Mathematical, Physical and Engineering Sciences}
+\bvolume{361}(\bissue{1809}),
+\bfpage{1655}--\blpage{1674}
+(\byear{2003})
+\doiurl{10.1098/rsta.2003.1227}
+\end{barticle}
+\endbibitem
+
+%%% 2
+\bibitem[\protect\citeauthoryear{Acín et~al.}{2018}]{acin2018quantum}
+\begin{barticle}
+\bauthor{\bsnm{Acín}, \binits{A.}},
+\bauthor{\bsnm{Bloch}, \binits{I.}},
+\bauthor{\bsnm{Buhrman}, \binits{H.}},
+\bauthor{\bsnm{Calarco}, \binits{T.}},
+\bauthor{\bsnm{Eichler}, \binits{C.}},
+\bauthor{\bsnm{Eisert}, \binits{J.}},
+\bauthor{\bsnm{Esteve}, \binits{D.}},
+\bauthor{\bsnm{Gisin}, \binits{N.}},
+\bauthor{\bsnm{Glaser}, \binits{S.J.}},
+\bauthor{\bsnm{Jelezko}, \binits{F.}},
+\bauthor{\bsnm{Kuhr}, \binits{S.}},
+\bauthor{\bsnm{Lewenstein}, \binits{M.}},
+\bauthor{\bsnm{Riedel}, \binits{M.F.}},
+\bauthor{\bsnm{Schmidt}, \binits{P.O.}},
+\bauthor{\bsnm{Thew}, \binits{R.}},
+\bauthor{\bsnm{Wallraff}, \binits{A.}},
+\bauthor{\bsnm{Walmsley}, \binits{I.}},
+\bauthor{\bsnm{Wilhelm}, \binits{F.K.}}:
+\batitle{The quantum technologies roadmap: a european community view}.
+\bjtitle{New Journal of Physics}
+\bvolume{20}(\bissue{8}),
+\bfpage{080201}
+(\byear{2018})
+\doiurl{10.1088/1367-2630/aad1ea}
+\end{barticle}
+\endbibitem
+
+%%% 3
+\bibitem[\protect\citeauthoryear{Krelina}{2021}]{krelina2021quantum}
+\begin{barticle}
+\bauthor{\bsnm{Krelina}, \binits{M.}}:
+\batitle{Quantum technology for military applications}.
+\bjtitle{EPJ Quantum Technology}
+\bvolume{8}(\bissue{1}),
+\bfpage{24}
+(\byear{2021})
+\doiurl{10.1140/epjqt/s40507-021-00113-y}
+\end{barticle}
+\endbibitem
+
+%%% 4
+\bibitem[\protect\citeauthoryear{Alonso et~al.}{2022}]{alonso2022coldatoms}
+\begin{barticle}
+\bauthor{\bsnm{Alonso}, \binits{I.}},
+\bauthor{\bsnm{Alpigiani}, \binits{C.}},
+\bauthor{\bsnm{Altschul}, \binits{B.}}, \betal:
+\batitle{Cold atoms in space: community workshop summary and proposed
+  road-map}.
+\bjtitle{EPJ Quantum Technology}
+\bvolume{9}(\bissue{1}),
+\bfpage{30}
+(\byear{2022})
+\doiurl{10.1140/epjqt/s40507-022-00147-w}
+\end{barticle}
+\endbibitem
+
+%%% 5
+\bibitem[\protect\citeauthoryear{Adams et~al.}{2019}]{adams2019rydberg}
+\begin{barticle}
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Pritchard}, \binits{J.D.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Rydberg atom quantum technologies}.
+\bjtitle{Journal of Physics B: Atomic, Molecular and Optical Physics}
+\bvolume{53}(\bissue{1}),
+\bfpage{012002}
+(\byear{2019})
+\doiurl{10.1088/1361-6455/ab52ef}
+\end{barticle}
+\endbibitem
+
+%%% 6
+\bibitem[\protect\citeauthoryear{Raimond
+  et~al.}{2001}]{raimond2001manipulating}
+\begin{barticle}
+\bauthor{\bsnm{Raimond}, \binits{J.M.}},
+\bauthor{\bsnm{Brune}, \binits{M.}},
+\bauthor{\bsnm{Haroche}, \binits{S.}}:
+\batitle{Manipulating quantum entanglement with atoms and photons in a cavity}.
+\bjtitle{Reviews of Modern Physics}
+\bvolume{73}(\bissue{3}),
+\bfpage{565}--\blpage{582}
+(\byear{2001})
+\doiurl{10.1103/revmodphys.73.565}
+\end{barticle}
+\endbibitem
+
+%%% 7
+\bibitem[\protect\citeauthoryear{Meschede et~al.}{1985}]{meschede1985one}
+\begin{barticle}
+\bauthor{\bsnm{Meschede}, \binits{D.}},
+\bauthor{\bsnm{Walther}, \binits{H.}},
+\bauthor{\bsnm{M\"{u}ller}, \binits{G.}}:
+\batitle{One-atom maser}.
+\bjtitle{Physical Review Letters}
+\bvolume{54}(\bissue{6}),
+\bfpage{551}--\blpage{554}
+(\byear{1985})
+\doiurl{10.1103/physrevlett.54.551}
+\end{barticle}
+\endbibitem
+
+%%% 8
+\bibitem[\protect\citeauthoryear{Gleyzes et~al.}{2007}]{gleyzes2007quantum}
+\begin{barticle}
+\bauthor{\bsnm{Gleyzes}, \binits{S.}},
+\bauthor{\bsnm{Kuhr}, \binits{S.}},
+\bauthor{\bsnm{Guerlin}, \binits{C.}},
+\bauthor{\bsnm{Bernu}, \binits{J.}},
+\bauthor{\bsnm{Deléglise}, \binits{S.}},
+\bauthor{\bsnm{Busk~Hoff}, \binits{U.}},
+\bauthor{\bsnm{Brune}, \binits{M.}},
+\bauthor{\bsnm{Raimond}, \binits{J.-M.}},
+\bauthor{\bsnm{Haroche}, \binits{S.}}:
+\batitle{Quantum jumps of light recording the birth and death of a photon in a
+  cavity}.
+\bjtitle{Nature}
+\bvolume{446}(\bissue{7133}),
+\bfpage{297}--\blpage{300}
+(\byear{2007})
+\doiurl{10.1038/nature05589}
+\end{barticle}
+\endbibitem
+
+%%% 9
+\bibitem[\protect\citeauthoryear{Gallagher}{2023}]{gallagher2006rydberg}
+\begin{bbook}
+\bauthor{\bsnm{Gallagher}, \binits{T.F.}}:
+\bbtitle{Rydberg Atoms},
+pp. \bfpage{231}--\blpage{240}.
+\bpublisher{Springer}, \blocation{???}
+(\byear{2023}).
+\doiurl{10.1007/978-3-030-73893-8\_15}
+\end{bbook}
+\endbibitem
+
+%%% 10
+\bibitem[\protect\citeauthoryear{Li et~al.}{2003}]{li2003millimeter}
+\begin{barticle}
+\bauthor{\bsnm{Li}, \binits{W.}},
+\bauthor{\bsnm{Mourachko}, \binits{I.}},
+\bauthor{\bsnm{Noel}, \binits{M.W.}},
+\bauthor{\bsnm{Gallagher}, \binits{T.F.}}:
+\batitle{Millimeter-wave spectroscopy of cold rb rydberg atoms in a
+  magneto-optical trap: Quantum defects of thens, np, andndseries}.
+\bjtitle{Physical Review A}
+\bvolume{67}(\bissue{5}),
+\bfpage{052502}
+(\byear{2003})
+\doiurl{10.1103/physreva.67.052502}
+\end{barticle}
+\endbibitem
+
+%%% 11
+\bibitem[\protect\citeauthoryear{Jones et~al.}{2020}]{jones2020probing}
+\begin{barticle}
+\bauthor{\bsnm{Jones}, \binits{M.P.A.}},
+\bauthor{\bsnm{Potvliege}, \binits{R.M.}},
+\bauthor{\bsnm{Spannowsky}, \binits{M.}}:
+\batitle{Probing new physics using rydberg states of atomic hydrogen}.
+\bjtitle{Physical Review Research}
+\bvolume{2}(\bissue{1}),
+\bfpage{013244}
+(\byear{2020})
+\doiurl{10.1103/physrevresearch.2.013244}
+\end{barticle}
+\endbibitem
+
+%%% 12
+\bibitem[\protect\citeauthoryear{Browaeys and Lahaye}{2020}]{browaeys2020many}
+\begin{barticle}
+\bauthor{\bsnm{Browaeys}, \binits{A.}},
+\bauthor{\bsnm{Lahaye}, \binits{T.}}:
+\batitle{Many-body physics with individually controlled rydberg atoms}.
+\bjtitle{Nature Physics}
+\bvolume{16}(\bissue{2}),
+\bfpage{132}--\blpage{142}
+(\byear{2020})
+\doiurl{10.1038/s41567-019-0733-z}
+\end{barticle}
+\endbibitem
+
+%%% 13
+\bibitem[\protect\citeauthoryear{Zeiher et~al.}{2016}]{zeiher2016many}
+\begin{barticle}
+\bauthor{\bsnm{Zeiher}, \binits{J.}},
+\bauthor{\bsnm{Bijnen}, \binits{R.}},
+\bauthor{\bsnm{Schauß}, \binits{P.}},
+\bauthor{\bsnm{Hild}, \binits{S.}},
+\bauthor{\bsnm{Choi}, \binits{J.-y.}},
+\bauthor{\bsnm{Pohl}, \binits{T.}},
+\bauthor{\bsnm{Bloch}, \binits{I.}},
+\bauthor{\bsnm{Gross}, \binits{C.}}:
+\batitle{Many-body interferometry of a rydberg-dressed spin lattice}.
+\bjtitle{Nature Physics}
+\bvolume{12}(\bissue{12}),
+\bfpage{1095}--\blpage{1099}
+(\byear{2016})
+\doiurl{10.1038/nphys3835}
+\end{barticle}
+\endbibitem
+
+%%% 14
+\bibitem[\protect\citeauthoryear{Scholl et~al.}{2021}]{scholl2021simulation}
+\begin{barticle}
+\bauthor{\bsnm{Scholl}, \binits{P.}},
+\bauthor{\bsnm{Schuler}, \binits{M.}},
+\bauthor{\bsnm{Williams}, \binits{H.J.}},
+\bauthor{\bsnm{Eberharter}, \binits{A.A.}},
+\bauthor{\bsnm{Barredo}, \binits{D.}},
+\bauthor{\bsnm{Schymik}, \binits{K.-N.}},
+\bauthor{\bsnm{Lienhard}, \binits{V.}},
+\bauthor{\bsnm{Henry}, \binits{L.-P.}},
+\bauthor{\bsnm{Lang}, \binits{T.C.}},
+\bauthor{\bsnm{Lahaye}, \binits{T.}},
+\bauthor{\bsnm{L\"{a}uchli}, \binits{A.M.}},
+\bauthor{\bsnm{Browaeys}, \binits{A.}}:
+\batitle{Quantum simulation of 2d antiferromagnets with hundreds of rydberg
+  atoms}.
+\bjtitle{Nature}
+\bvolume{595}(\bissue{7866}),
+\bfpage{233}--\blpage{238}
+(\byear{2021})
+\doiurl{10.1038/s41586-021-03585-1}
+\end{barticle}
+\endbibitem
+
+%%% 15
+\bibitem[\protect\citeauthoryear{Saffman et~al.}{2010}]{saffman2010quantum}
+\begin{barticle}
+\bauthor{\bsnm{Saffman}, \binits{M.}},
+\bauthor{\bsnm{Walker}, \binits{T.G.}},
+\bauthor{\bsnm{Mølmer}, \binits{K.}}:
+\batitle{Quantum information with rydberg atoms}.
+\bjtitle{Reviews of Modern Physics}
+\bvolume{82}(\bissue{3}),
+\bfpage{2313}--\blpage{2363}
+(\byear{2010})
+\doiurl{10.1103/revmodphys.82.2313}
+\end{barticle}
+\endbibitem
+
+%%% 16
+\bibitem[\protect\citeauthoryear{Cox et~al.}{2018}]{cox2018electricallysmall}
+\begin{barticle}
+\bauthor{\bsnm{Cox}, \binits{K.C.}},
+\bauthor{\bsnm{Meyer}, \binits{D.H.}},
+\bauthor{\bsnm{Fatemi}, \binits{F.K.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}}:
+\batitle{Quantum-limited atomic receiver in the electrically small regime}.
+\bjtitle{Physical Review Letters}
+\bvolume{121}(\bissue{11}),
+\bfpage{110502}
+(\byear{2018})
+\doiurl{10.1103/physrevlett.121.110502}
+\end{barticle}
+\endbibitem
+
+%%% 17
+\bibitem[\protect\citeauthoryear{Backes et~al.}{2024}]{backes2024performance}
+\begin{barticle}
+\bauthor{\bsnm{Backes}, \binits{K.M.}},
+\bauthor{\bsnm{Elgee}, \binits{P.K.}},
+\bauthor{\bsnm{LeBlanc}, \binits{K.-J.}},
+\bauthor{\bsnm{Fancher}, \binits{C.T.}},
+\bauthor{\bsnm{Meyer}, \binits{D.H.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}},
+\bauthor{\bsnm{Malvania}, \binits{N.}},
+\bauthor{\bsnm{Nicolich}, \binits{K.L.}},
+\bauthor{\bsnm{Hill}, \binits{J.C.}},
+\bauthor{\bsnm{Marlow}, \binits{B.L.S.}},
+\bauthor{\bsnm{Cox}, \binits{K.C.}}:
+\batitle{Performance of antenna-based and rydberg quantum rf sensors in the
+  electrically small regime}.
+\bjtitle{Applied Physics Letters}
+\bvolume{125}(\bissue{14}),
+\bfpage{144002}
+(\byear{2024})
+\doiurl{10.1063/5.0222827}
+\end{barticle}
+\endbibitem
+
+%%% 18
+\bibitem[\protect\citeauthoryear{Mao et~al.}{2024}]{mao2024resonator}
+\begin{barticle}
+\bauthor{\bsnm{Mao}, \binits{R.}},
+\bauthor{\bsnm{Lin}, \binits{Y.}},
+\bauthor{\bsnm{Zhou}, \binits{A.}},
+\bauthor{\bsnm{Yang}, \binits{K.}},
+\bauthor{\bsnm{Fu}, \binits{Y.}}:
+\batitle{Shortwave ultrahigh-sensitivity rydberg atomic electric field sensing
+  based on a subminiature resonator}.
+\bjtitle{IEEE Transactions on Antennas and Propagation}
+\bvolume{72}(\bissue{11}),
+\bfpage{8165}--\blpage{8172}
+(\byear{2024})
+\doiurl{10.1109/tap.2024.3439862}
+\end{barticle}
+\endbibitem
+
+%%% 19
+\bibitem[\protect\citeauthoryear{Elgee et~al.}{2025}]{elgee2025electrically}
+\begin{barticle}
+\bauthor{\bsnm{Elgee}, \binits{P.K.}},
+\bauthor{\bsnm{Cox}, \binits{K.C.}},
+\bauthor{\bsnm{Hill}, \binits{J.C.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}},
+\bauthor{\bsnm{Meyer}, \binits{D.H.}}:
+\batitle{Electrically small rydberg sensor for three-dimensional determination
+  of radio-frequency k-vectors}.
+\bjtitle{Physical Review Applied}
+\bvolume{23}(\bissue{6}),
+\bfpage{064022}
+(\byear{2025})
+\doiurl{10.1103/pthj-gy98}
+\end{barticle}
+\endbibitem
+
+%%% 20
+\bibitem[\protect\citeauthoryear{Meyer et~al.}{2021}]{meyer2021waveguide}
+\begin{barticle}
+\bauthor{\bsnm{Meyer}, \binits{D.H.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}},
+\bauthor{\bsnm{Cox}, \binits{K.C.}}:
+\batitle{Waveguide-coupled rydberg spectrum analyzer from 0 to 20 ghz}.
+\bjtitle{Physical Review Applied}
+\bvolume{15}(\bissue{1}),
+\bfpage{014053}
+(\byear{2021})
+\doiurl{10.1103/physrevapplied.15.014053}
+\end{barticle}
+\endbibitem
+
+%%% 21
+\bibitem[\protect\citeauthoryear{Elgee et~al.}{2023}]{elgee2023satellite}
+\begin{barticle}
+\bauthor{\bsnm{Elgee}, \binits{P.K.}},
+\bauthor{\bsnm{Hill}, \binits{J.C.}},
+\bauthor{\bsnm{LeBlanc}, \binits{K.-J.E.}},
+\bauthor{\bsnm{Ko}, \binits{G.D.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}},
+\bauthor{\bsnm{Meyer}, \binits{D.H.}},
+\bauthor{\bsnm{Cox}, \binits{K.C.}}:
+\batitle{Satellite radio detection via dual-microwave rydberg spectroscopy}.
+\bjtitle{Applied Physics Letters}
+\bvolume{123}(\bissue{8}),
+\bfpage{084001}
+(\byear{2023})
+\doiurl{10.1063/5.0158150}
+\end{barticle}
+\endbibitem
+
+%%% 22
+\bibitem[\protect\citeauthoryear{Meyer et~al.}{2020}]{meyer2020assessment}
+\begin{barticle}
+\bauthor{\bsnm{Meyer}, \binits{D.H.}},
+\bauthor{\bsnm{Castillo}, \binits{Z.A.}},
+\bauthor{\bsnm{Cox}, \binits{K.C.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}}:
+\batitle{Assessment of rydberg atoms for wideband electric field sensing}.
+\bjtitle{Journal of Physics B: Atomic, Molecular and Optical Physics}
+\bvolume{53}(\bissue{3}),
+\bfpage{034001}
+(\byear{2020})
+\doiurl{10.1088/1361-6455/ab6051}
+\end{barticle}
+\endbibitem
+
+%%% 23
+\bibitem[\protect\citeauthoryear{Robinson
+  et~al.}{2021}]{robinson2021determining}
+\begin{barticle}
+\bauthor{\bsnm{Robinson}, \binits{A.K.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Senic}, \binits{D.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Determining the angle-of-arrival of a radio-frequency source with a
+  rydberg atom-based sensor}.
+\bjtitle{Applied Physics Letters}
+\bvolume{118}(\bissue{11}),
+\bfpage{114001}
+(\byear{2021})
+\doiurl{10.1063/5.0045601}
+\end{barticle}
+\endbibitem
+
+%%% 24
+\bibitem[\protect\citeauthoryear{Richardson et~al.}{2025}]{richardson2025study}
+\begin{barticle}
+\bauthor{\bsnm{Richardson}, \binits{D.}},
+\bauthor{\bsnm{Dee}, \binits{J.}},
+\bauthor{\bsnm{Kayim}, \binits{B.N.}},
+\bauthor{\bsnm{Sawyer}, \binits{B.C.}},
+\bauthor{\bsnm{Wyllie}, \binits{R.}},
+\bauthor{\bsnm{Lee}, \binits{R.T.}},
+\bauthor{\bsnm{Westafer}, \binits{R.S.}}:
+\batitle{Study of angle of arrival estimation with linear arrays of simulated
+  rydberg atom receivers}.
+\bjtitle{APL Quantum}
+\bvolume{2}(\bissue{1}),
+\bfpage{016123}
+(\byear{2025})
+\doiurl{10.1063/5.0240787}
+\end{barticle}
+\endbibitem
+
+%%% 25
+\bibitem[\protect\citeauthoryear{Schlossberger
+  et~al.}{2025}]{schlossberger2025angle}
+\begin{botherref}
+\oauthor{\bsnm{Schlossberger}, \binits{N.}},
+\oauthor{\bsnm{Talashila}, \binits{R.}},
+\oauthor{\bsnm{Prajapati}, \binits{N.}},
+\oauthor{\bsnm{Holloway}, \binits{C.L.}}:
+Angle-of-arrival detection of radio-frequency waves via Rydberg atom
+  fluorescence imaging of standing waves in a glass vapor cell
+(2025).
+\doiurl{10.48550/ARXIV.2504.18028}
+\end{botherref}
+\endbibitem
+
+%%% 26
+\bibitem[\protect\citeauthoryear{Yan et~al.}{2023}]{yan2023three}
+\begin{barticle}
+\bauthor{\bsnm{Yan}, \binits{Y.}},
+\bauthor{\bsnm{Yuan}, \binits{J.}},
+\bauthor{\bsnm{Zhang}, \binits{L.}},
+\bauthor{\bsnm{Xiao}, \binits{L.}},
+\bauthor{\bsnm{Jia}, \binits{S.}},
+\bauthor{\bsnm{Wang}, \binits{L.}}:
+\batitle{Three-dimensional location system based on an l-shaped array of
+  rydberg atomic receivers}.
+\bjtitle{Optics Letters}
+\bvolume{48}(\bissue{15}),
+\bfpage{3945}--\blpage{3948}
+(\byear{2023})
+\doiurl{10.1364/ol.496057}
+\end{barticle}
+\endbibitem
+
+%%% 27
+\bibitem[\protect\citeauthoryear{Meyer et~al.}{2018}]{meyer2018digital}
+\begin{barticle}
+\bauthor{\bsnm{Meyer}, \binits{D.H.}},
+\bauthor{\bsnm{Cox}, \binits{K.C.}},
+\bauthor{\bsnm{Fatemi}, \binits{F.K.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}}:
+\batitle{Digital communication with rydberg atoms and amplitude-modulated
+  microwave fields}.
+\bjtitle{Applied Physics Letters}
+\bvolume{112}(\bissue{21}),
+\bfpage{093201}
+(\byear{2018})
+\doiurl{10.1063/1.5028357}
+\end{barticle}
+\endbibitem
+
+%%% 28
+\bibitem[\protect\citeauthoryear{Holloway et~al.}{2019}]{holloway2019phase}
+\begin{barticle}
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Novotny}, \binits{D.}}:
+\batitle{Detecting and receiving phase-modulated signals with a rydberg
+  atom-based receiver}.
+\bjtitle{IEEE Antennas and Wireless Propagation Letters}
+\bvolume{18}(\bissue{9}),
+\bfpage{1853}--\blpage{1857}
+(\byear{2019})
+\doiurl{10.1109/lawp.2019.2931450}
+\end{barticle}
+\endbibitem
+
+%%% 29
+\bibitem[\protect\citeauthoryear{Anderson et~al.}{2020}]{anderson2020rydberg}
+\begin{barticle}
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Sapiro}, \binits{R.E.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{Rydberg atoms for radio-frequency communications and sensing: Atomic
+  receivers for pulsed rf field and phase detection}.
+\bjtitle{IEEE Aerospace and Electronic Systems Magazine}
+\bvolume{35}(\bissue{4}),
+\bfpage{48}--\blpage{56}
+(\byear{2020})
+\doiurl{10.1109/maes.2019.2960922}
+\end{barticle}
+\endbibitem
+
+%%% 30
+\bibitem[\protect\citeauthoryear{Wang et~al.}{2023}]{wang2023precise}
+\begin{barticle}
+\bauthor{\bsnm{Wang}, \binits{Y.}},
+\bauthor{\bsnm{Jia}, \binits{F.}},
+\bauthor{\bsnm{Hao}, \binits{J.}},
+\bauthor{\bsnm{Cui}, \binits{Y.}},
+\bauthor{\bsnm{Zhou}, \binits{F.}},
+\bauthor{\bsnm{Liu}, \binits{X.}},
+\bauthor{\bsnm{Mei}, \binits{J.}},
+\bauthor{\bsnm{Yu}, \binits{Y.}},
+\bauthor{\bsnm{Liu}, \binits{Y.}},
+\bauthor{\bsnm{Zhang}, \binits{J.}},
+\bauthor{\bsnm{Xie}, \binits{F.}},
+\bauthor{\bsnm{Zhong}, \binits{Z.}}:
+\batitle{Precise measurement of microwave polarization using a rydberg
+  atom-based mixer}.
+\bjtitle{Optics Express}
+\bvolume{31}(\bissue{6}),
+\bfpage{10449}--\blpage{10457}
+(\byear{2023})
+\doiurl{10.1364/oe.485662}
+\end{barticle}
+\endbibitem
+
+%%% 31
+\bibitem[\protect\citeauthoryear{Elgee et~al.}{2024}]{elgee2024complete}
+\begin{barticle}
+\bauthor{\bsnm{Elgee}, \binits{P.K.}},
+\bauthor{\bsnm{Cox}, \binits{K.C.}},
+\bauthor{\bsnm{Hill}, \binits{J.C.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}},
+\bauthor{\bsnm{Meyer}, \binits{D.H.}}:
+\batitle{Complete three-dimensional vector polarimetry with a rydberg-atom rf
+  electrometer}.
+\bjtitle{Physical Review Applied}
+\bvolume{22}(\bissue{6}),
+\bfpage{064012}
+(\byear{2024})
+\doiurl{10.1103/physrevapplied.22.064012}
+\end{barticle}
+\endbibitem
+
+%%% 32
+\bibitem[\protect\citeauthoryear{Schlossberger
+  et~al.}{2024}]{schlossberger2024rydberg}
+\begin{barticle}
+\bauthor{\bsnm{Schlossberger}, \binits{N.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Sheikh}, \binits{A.A.}},
+\bauthor{\bsnm{Norrgard}, \binits{E.B.}},
+\bauthor{\bsnm{Eckel}, \binits{S.P.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Rydberg states of alkali atoms in atomic vapour as si-traceable field
+  probes and communications receivers}.
+\bjtitle{Nature Reviews Physics}
+\bvolume{6}(\bissue{10}),
+\bfpage{606}--\blpage{620}
+(\byear{2024})
+\doiurl{10.1038/s42254-024-00756-7}
+\end{barticle}
+\endbibitem
+
+%%% 33
+\bibitem[\protect\citeauthoryear{Cai et~al.}{2023}]{cai2023sensitivity}
+\begin{barticle}
+\bauthor{\bsnm{Cai}, \binits{M.}},
+\bauthor{\bsnm{You}, \binits{S.}},
+\bauthor{\bsnm{Zhang}, \binits{S.}},
+\bauthor{\bsnm{Xu}, \binits{Z.}},
+\bauthor{\bsnm{Liu}, \binits{H.}}:
+\batitle{Sensitivity extension of atom-based amplitude-modulation microwave
+  electrometry via high rydberg states}.
+\bjtitle{Applied Physics Letters}
+\bvolume{122}(\bissue{16}),
+\bfpage{161103}
+(\byear{2023})
+\doiurl{10.1063/5.0146768}
+\end{barticle}
+\endbibitem
+
+%%% 34
+\bibitem[\protect\citeauthoryear{Borówka et~al.}{2023}]{borowka2024conversion}
+\begin{barticle}
+\bauthor{\bsnm{Borówka}, \binits{S.}},
+\bauthor{\bsnm{Pylypenko}, \binits{U.}},
+\bauthor{\bsnm{Mazelanik}, \binits{M.}},
+\bauthor{\bsnm{Parniak}, \binits{M.}}:
+\batitle{Continuous wideband microwave-to-optical converter based on
+  room-temperature rydberg atoms}.
+\bjtitle{Nature Photonics}
+\bvolume{18}(\bissue{1}),
+\bfpage{32}--\blpage{38}
+(\byear{2023})
+\doiurl{10.1038/s41566-023-01295-w}
+\end{barticle}
+\endbibitem
+
+%%% 35
+\bibitem[\protect\citeauthoryear{Legaie et~al.}{2024}]{legaie2024mmwave}
+\begin{barticle}
+\bauthor{\bsnm{Legaie}, \binits{R.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}},
+\bauthor{\bsnm{Anderson}, \binits{D.A.}}:
+\batitle{A millimeter-wave atomic receiver}.
+\bjtitle{AVS Quantum Science}
+\bvolume{6}(\bissue{2}),
+\bfpage{025701}
+(\byear{2024})
+\doiurl{10.1116/5.0173654}
+\end{barticle}
+\endbibitem
+
+%%% 36
+\bibitem[\protect\citeauthoryear{Sandidge
+  et~al.}{2024}]{sandidge2024structures}
+\begin{barticle}
+\bauthor{\bsnm{Sandidge}, \binits{G.}},
+\bauthor{\bsnm{Santamaria-Botello}, \binits{G.}},
+\bauthor{\bsnm{Bottomley}, \binits{E.}},
+\bauthor{\bsnm{Fan}, \binits{H.}},
+\bauthor{\bsnm{Popović}, \binits{Z.}}:
+\batitle{Resonant structures for sensitivity enhancement of rydberg-atom
+  microwave receivers}.
+\bjtitle{IEEE Transactions on Microwave Theory and Techniques}
+\bvolume{72}(\bissue{4}),
+\bfpage{2057}--\blpage{2066}
+(\byear{2024})
+\doiurl{10.1109/tmtt.2024.3355763}
+\end{barticle}
+\endbibitem
+
+%%% 37
+\bibitem[\protect\citeauthoryear{Fancher et~al.}{2021}]{fancher2021comm}
+\begin{barticle}
+\bauthor{\bsnm{Fancher}, \binits{C.T.}},
+\bauthor{\bsnm{Scherer}, \binits{D.R.}},
+\bauthor{\bsnm{John}, \binits{M.C.S.}},
+\bauthor{\bsnm{Marlow}, \binits{B.L.S.}}:
+\batitle{Rydberg atom electric field sensors for communications and sensing}.
+\bjtitle{IEEE Transactions on Quantum Engineering}
+\bvolume{2},
+\bfpage{1}--\blpage{13}
+(\byear{2021})
+\doiurl{10.1109/tqe.2021.3065227}
+\end{barticle}
+\endbibitem
+
+%%% 38
+\bibitem[\protect\citeauthoryear{Simons et~al.}{2021}]{simons2021review}
+\begin{barticle}
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Robinson}, \binits{A.K.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Rydberg atom-based sensors for radio-frequency electric field
+  metrology, sensing, and communications}.
+\bjtitle{Measurement: Sensors}
+\bvolume{18},
+\bfpage{100273}
+(\byear{2021})
+\doiurl{10.1016/j.measen.2021.100273}
+\end{barticle}
+\endbibitem
+
+%%% 39
+\bibitem[\protect\citeauthoryear{Yuan et~al.}{2023}]{yuan2023quantum}
+\begin{barticle}
+\bauthor{\bsnm{Yuan}, \binits{J.}},
+\bauthor{\bsnm{Yang}, \binits{W.}},
+\bauthor{\bsnm{Jing}, \binits{M.}},
+\bauthor{\bsnm{Zhang}, \binits{H.}},
+\bauthor{\bsnm{Jiao}, \binits{Y.}},
+\bauthor{\bsnm{Li}, \binits{W.}},
+\bauthor{\bsnm{Zhang}, \binits{L.}},
+\bauthor{\bsnm{Xiao}, \binits{L.}},
+\bauthor{\bsnm{Jia}, \binits{S.}}:
+\batitle{Quantum sensing of microwave electric fields based on rydberg atoms}.
+\bjtitle{Reports on Progress in Physics}
+\bvolume{86}(\bissue{10}),
+\bfpage{106001}
+(\byear{2023})
+\doiurl{10.1088/1361-6633/acf22f}
+\end{barticle}
+\endbibitem
+
+%%% 40
+\bibitem[\protect\citeauthoryear{Liu et~al.}{2023}]{liu2023electric}
+\begin{barticle}
+\bauthor{\bsnm{Liu}, \binits{B.}},
+\bauthor{\bsnm{Zhang}, \binits{L.}},
+\bauthor{\bsnm{Liu}, \binits{Z.}},
+\bauthor{\bsnm{Deng}, \binits{Z.}},
+\bauthor{\bsnm{Ding}, \binits{D.}},
+\bauthor{\bsnm{Shi}, \binits{B.}},
+\bauthor{\bsnm{Guo}, \binits{G.}}:
+\batitle{Electric field measurement and application based on rydberg atoms}.
+\bjtitle{Electromagnetic Science}
+\bvolume{1}(\bissue{2}),
+\bfpage{1}--\blpage{16}
+(\byear{2023})
+\doiurl{10.23919/emsci.2022.0015}
+\end{barticle}
+\endbibitem
+
+%%% 41
+\bibitem[\protect\citeauthoryear{Zhang et~al.}{2024}]{zhang2024rydberg}
+\begin{barticle}
+\bauthor{\bsnm{Zhang}, \binits{H.}},
+\bauthor{\bsnm{Ma}, \binits{Y.}},
+\bauthor{\bsnm{Liao}, \binits{K.}},
+\bauthor{\bsnm{Yang}, \binits{W.}},
+\bauthor{\bsnm{Liu}, \binits{Z.}},
+\bauthor{\bsnm{Ding}, \binits{D.}},
+\bauthor{\bsnm{Yan}, \binits{H.}},
+\bauthor{\bsnm{Li}, \binits{W.}},
+\bauthor{\bsnm{Zhang}, \binits{L.}}:
+\batitle{Rydberg atom electric field sensing for metrology, communication and
+  hybrid quantum systems}.
+\bjtitle{Science Bulletin}
+\bvolume{69}(\bissue{10}),
+\bfpage{1515}--\blpage{1535}
+(\byear{2024})
+\doiurl{10.1016/j.scib.2024.03.032}
+\end{barticle}
+\endbibitem
+
+%%% 42
+\bibitem[\protect\citeauthoryear{Dicke}{1946}]{dicke1946thermal}
+\begin{barticle}
+\bauthor{\bsnm{Dicke}, \binits{R.H.}}:
+\batitle{The measurement of thermal radiation at microwave frequencies}.
+\bjtitle{Review of Scientific Instruments}
+\bvolume{17}(\bissue{7}),
+\bfpage{268}--\blpage{275}
+(\byear{1946})
+\doiurl{10.1063/1.1770483}
+\end{barticle}
+\endbibitem
+
+%%% 43
+\bibitem[\protect\citeauthoryear{Goggins}{1967}]{goggins1967feedback}
+\begin{barticle}
+\bauthor{\bsnm{Goggins}, \binits{W.B.}}:
+\batitle{A microwave feedback radiometer}.
+\bjtitle{IEEE Transactions on Aerospace and Electronic Systems}
+\bvolume{AES-3}(\bissue{1}),
+\bfpage{83}--\blpage{90}
+(\byear{1967})
+\doiurl{10.1109/taes.1967.5408717}
+\end{barticle}
+\endbibitem
+
+%%% 44
+\bibitem[\protect\citeauthoryear{Mennella et~al.}{2003}]{mennella2003plancklfi}
+\begin{bchapter}
+\bauthor{\bsnm{Mennella}, \binits{A.}},
+\bauthor{\bsnm{Bersanelli}, \binits{M.}},
+\bauthor{\bsnm{Butler}, \binits{R.C.}},
+\bauthor{\bsnm{Maino}, \binits{D.}},
+\bauthor{\bsnm{Mandolesi}, \binits{N.}},
+\bauthor{\bsnm{Morgante}, \binits{G.}},
+\bauthor{\bsnm{Valenziano}, \binits{L.}},
+\bauthor{\bsnm{Villa}, \binits{F.}},
+\bauthor{\bsnm{Gaier}, \binits{T.}},
+\bauthor{\bsnm{Seiffert}, \binits{M.}},
+\bauthor{\bsnm{Levin}, \binits{S.}},
+\bauthor{\bsnm{Lawrence}, \binits{C.}},
+\bauthor{\bsnm{Meinhold}, \binits{P.}},
+\bauthor{\bsnm{Lubin}, \binits{P.}},
+\bauthor{\bsnm{Tuovinen}, \binits{J.}},
+\bauthor{\bsnm{Varis}, \binits{J.}},
+\bauthor{\bsnm{Karttaavi}, \binits{T.}},
+\bauthor{\bsnm{Hughes}, \binits{N.}},
+\bauthor{\bsnm{Jukkala}, \binits{P.}},
+\bauthor{\bsnm{Sjman}, \binits{P.}},
+\bauthor{\bsnm{Kangaslahti}, \binits{P.}},
+\bauthor{\bsnm{Roddis}, \binits{N.}},
+\bauthor{\bsnm{Kettle}, \binits{D.}},
+\bauthor{\bsnm{Winder}, \binits{F.}},
+\bauthor{\bsnm{Blackhurst}, \binits{E.}},
+\bauthor{\bsnm{Davis}, \binits{R.}},
+\bauthor{\bsnm{Wilkinson}, \binits{A.}},
+\bauthor{\bsnm{Castelli}, \binits{C.}},
+\bauthor{\bsnm{Aja}, \binits{B.}},
+\bauthor{\bsnm{Artal}, \binits{E.}},
+\bauthor{\bsnm{Fuente}, \binits{L.}},
+\bauthor{\bsnm{Mediavilla}, \binits{A.}},
+\bauthor{\bsnm{Pascual}, \binits{J.P.}},
+\bauthor{\bsnm{Gallegos}, \binits{J.}},
+\bauthor{\bsnm{Martinez-Gonzalez}, \binits{E.}},
+\bauthor{\bsnm{Paco}, \binits{P.}},
+\bauthor{\bsnm{Pradell}, \binits{L.}}:
+\bctitle{Advanced pseudo-correlation radiometers for the planck-lfi
+  instrument}.
+In: \bbtitle{Proc. 3rd ESA Workshop on Millimetre Wave Technology and
+  Applications},
+p. \bfpage{69}.
+\bpublisher{arXiv preprint}, \blocation{???}
+(\byear{2003}).
+\doiurl{10.48550/ARXIV.ASTRO-PH/0307116}
+\end{bchapter}
+\endbibitem
+
+%%% 45
+\bibitem[\protect\citeauthoryear{Hansen et~al.}{2025}]{hansen2025spectrometer}
+\begin{barticle}
+\bauthor{\bsnm{Hansen}, \binits{P.B.}},
+\bauthor{\bsnm{Wienold}, \binits{M.}},
+\bauthor{\bsnm{H\"{u}bers}, \binits{H.-W.}}:
+\batitle{Feasibility of a space-borne terahertz heterodyne spectrometer for
+  atomic oxygen and temperature in the mesosphere and lower thermosphere}.
+\bjtitle{Copernicus GmbH preprint}
+(\byear{2025})
+\doiurl{10.5194/egusphere-2024-3648}
+\end{barticle}
+\endbibitem
+
+%%% 46
+\bibitem[\protect\citeauthoryear{Pradhan et~al.}{2024}]{pradhan2024radiometer}
+\begin{bchapter}
+\bauthor{\bsnm{Pradhan}, \binits{O.}},
+\bauthor{\bsnm{Tanner}, \binits{A.}},
+\bauthor{\bsnm{Babenko}, \binits{A.}},
+\bauthor{\bsnm{Mohamed}, \binits{A.}},
+\bauthor{\bsnm{Brown}, \binits{S.}},
+\bauthor{\bsnm{Shah}, \binits{N.}},
+\bauthor{\bsnm{Kangaslahti}, \binits{P.}},
+\bauthor{\bsnm{Bosch-Lluis}, \binits{J.}},
+\bauthor{\bsnm{Munoz-Martin}, \binits{J.}}:
+\bctitle{Hyperspectral microwave radiometer for airborne atmospheric sounding}.
+In: \bbtitle{IGARSS 2024 - 2024 IEEE International Geoscience and Remote
+  Sensing Symposium},
+pp. \bfpage{6218}--\blpage{6221}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2024}).
+\doiurl{10.1109/igarss53475.2024.10640807}
+\end{bchapter}
+\endbibitem
+
+%%% 47
+\bibitem[\protect\citeauthoryear{Pett et~al.}{2018}]{pett2018radiometer}
+\begin{bchapter}
+\bauthor{\bsnm{Pett}, \binits{T.}},
+\bauthor{\bsnm{Lee}, \binits{J.H.}},
+\bauthor{\bsnm{Ehrlichman}, \binits{Y.}},
+\bauthor{\bsnm{Gevorgyan}, \binits{H.}},
+\bauthor{\bsnm{Khilo}, \binits{A.}},
+\bauthor{\bsnm{Popovic}, \binits{M.}}:
+\bctitle{Photonics-based microwave radiometer for hyperspectral earth remote
+  sensing}.
+In: \bbtitle{2018 International Topical Meeting on Microwave Photonics (MWP)},
+pp. \bfpage{1}--\blpage{4}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2018}).
+\doiurl{10.1109/mwp.2018.8552836}
+\end{bchapter}
+\endbibitem
+
+%%% 48
+\bibitem[\protect\citeauthoryear{Brown}{1967}]{brown67sar}
+\begin{barticle}
+\bauthor{\bsnm{Brown}, \binits{W.M.}}:
+\batitle{Synthetic aperture radar}.
+\bjtitle{IEEE Transactions on Aerospace and Electronic Systems}
+\bvolume{AES-3}(\bissue{2}),
+\bfpage{217}--\blpage{229}
+(\byear{1967})
+\doiurl{10.1109/taes.1967.5408745}
+\end{barticle}
+\endbibitem
+
+%%% 49
+\bibitem[\protect\citeauthoryear{Stewart and Larson}{2009}]{stewart17sar}
+\begin{bbook}
+\bauthor{\bsnm{Stewart}, \binits{C.}},
+\bauthor{\bsnm{Larson}, \binits{V.}}:
+\bbtitle{Synthetic aperture radar algorithms},
+pp. \bfpage{773}--\blpage{786}.
+\bpublisher{CRC Press}, \blocation{???}
+(\byear{2009}).
+\doiurl{10.1201/9781420046076}
+\end{bbook}
+\endbibitem
+
+%%% 50
+\bibitem[\protect\citeauthoryear{Griffiths}{1995}]{griffiths95isar}
+\begin{barticle}
+\bauthor{\bsnm{Griffiths}, \binits{H.}}:
+\batitle{Interferometric synthetic aperture radar}.
+\bjtitle{Electronics \& Communication Engineering Journal}
+\bvolume{7}(\bissue{6}),
+\bfpage{247}--\blpage{256}
+(\byear{1995})
+\doiurl{10.1049/ecej:19950605}
+\end{barticle}
+\endbibitem
+
+%%% 51
+\bibitem[\protect\citeauthoryear{Verbout et~al.}{1992}]{verbout92sar}
+\begin{bchapter}
+\bauthor{\bsnm{Verbout}, \binits{S.M.}},
+\bauthor{\bsnm{Netishen}, \binits{C.M.}},
+\bauthor{\bsnm{Novak}, \binits{L.M.}}:
+\bctitle{Polarimetric techniques for enhancing sar imagery}.
+In: \beditor{\bsnm{McCoy}, \binits{R.D.}},
+\beditor{\bsnm{Tanenhaus}, \binits{M.E.}} (eds.)
+\bbtitle{Synthetic Aperture Radar},
+vol. \bseriesno{1630},
+pp. \bfpage{141}--\blpage{173}.
+\bpublisher{SPIE}, \blocation{???}
+(\byear{1992}).
+\doiurl{10.1117/12.59015}
+\end{bchapter}
+\endbibitem
+
+%%% 52
+\bibitem[\protect\citeauthoryear{Torres et~al.}{2012}]{torres12sentinel}
+\begin{barticle}
+\bauthor{\bsnm{Torres}, \binits{R.}},
+\bauthor{\bsnm{Snoeij}, \binits{P.}},
+\bauthor{\bsnm{Geudtner}, \binits{D.}},
+\bauthor{\bsnm{Bibby}, \binits{D.}},
+\bauthor{\bsnm{Davidson}, \binits{M.}},
+\bauthor{\bsnm{Attema}, \binits{E.}},
+\bauthor{\bsnm{Potin}, \binits{P.}},
+\bauthor{\bsnm{Rommen}, \binits{B.}},
+\bauthor{\bsnm{Floury}, \binits{N.}},
+\bauthor{\bsnm{Brown}, \binits{M.}},
+\bauthor{\bsnm{Traver}, \binits{I.N.}},
+\bauthor{\bsnm{Deghaye}, \binits{P.}},
+\bauthor{\bsnm{Duesmann}, \binits{B.}},
+\bauthor{\bsnm{Rosich}, \binits{B.}},
+\bauthor{\bsnm{Miranda}, \binits{N.}},
+\bauthor{\bsnm{Bruno}, \binits{C.}},
+\bauthor{\bsnm{L’Abbate}, \binits{M.}},
+\bauthor{\bsnm{Croci}, \binits{R.}},
+\bauthor{\bsnm{Pietropaolo}, \binits{A.}},
+\bauthor{\bsnm{Huchler}, \binits{M.}},
+\bauthor{\bsnm{Rostan}, \binits{F.}}:
+\batitle{Gmes sentinel-1 mission}.
+\bjtitle{Remote Sensing of Environment}
+\bvolume{120},
+\bfpage{9}--\blpage{24}
+(\byear{2012})
+\doiurl{10.1016/j.rse.2011.05.028}
+\end{barticle}
+\endbibitem
+
+%%% 53
+\bibitem[\protect\citeauthoryear{Zhang et~al.}{2025}]{jmse13020355}
+\begin{barticle}
+\bauthor{\bsnm{Zhang}, \binits{Y.}},
+\bauthor{\bsnm{Huang}, \binits{L.}},
+\bauthor{\bsnm{Xu}, \binits{Z.}},
+\bauthor{\bsnm{Wang}, \binits{Z.}},
+\bauthor{\bsnm{Chen}, \binits{B.}}:
+\batitle{Combined motion compensation method for long synthetic aperture radar
+  based on subaperture processing}.
+\bjtitle{Journal of Marine Science and Engineering}
+\bvolume{13}(\bissue{2}),
+\bfpage{355}
+(\byear{2025})
+\doiurl{10.3390/jmse13020355}
+\end{barticle}
+\endbibitem
+
+%%% 54
+\bibitem[\protect\citeauthoryear{Zhou et~al.}{2025}]{ZHOU2025133513}
+\begin{barticle}
+\bauthor{\bsnm{Zhou}, \binits{X.}},
+\bauthor{\bsnm{Wang}, \binits{J.}},
+\bauthor{\bsnm{Shan}, \binits{B.}},
+\bauthor{\bsnm{He}, \binits{Y.}},
+\bauthor{\bsnm{Xing}, \binits{M.}}:
+\batitle{Sensitivity of multi-frequency and multi-polarization sar to soil
+  moisture at different depths in agricultural regions}.
+\bjtitle{Journal of Hydrology}
+\bvolume{660},
+\bfpage{133513}
+(\byear{2025})
+\doiurl{10.1016/j.jhydrol.2025.133513}
+\end{barticle}
+\endbibitem
+
+%%% 55
+\bibitem[\protect\citeauthoryear{Jiang et~al.}{2023}]{rs15153742}
+\begin{barticle}
+\bauthor{\bsnm{Jiang}, \binits{W.}},
+\bauthor{\bsnm{Wang}, \binits{Y.}},
+\bauthor{\bsnm{Li}, \binits{Y.}},
+\bauthor{\bsnm{Lin}, \binits{Y.}},
+\bauthor{\bsnm{Shen}, \binits{W.}}:
+\batitle{Radar target characterization and deep learning in radar automatic
+  target recognition: A review}.
+\bjtitle{Remote Sensing}
+\bvolume{15}(\bissue{15}),
+\bfpage{3742}
+(\byear{2023})
+\doiurl{10.3390/rs15153742}
+\end{barticle}
+\endbibitem
+
+%%% 56
+\bibitem[\protect\citeauthoryear{Abbott et~al.}{2016}]{abbott2016gravitation}
+\begin{barticle}
+\bauthor{\bsnm{Abbott}, \binits{B.P.}},
+\bauthor{\bsnm{Abbott}, \binits{R.}},
+\bauthor{\bsnm{Abbott}, \binits{T.D.}}, \betal:
+\batitle{Observation of gravitational waves from a binary black hole merger}.
+\bjtitle{Physical Review Letters}
+\bvolume{116}(\bissue{6}),
+\bfpage{061102}
+(\byear{2016})
+\doiurl{10.1103/physrevlett.116.061102}
+\end{barticle}
+\endbibitem
+
+%%% 57
+\bibitem[\protect\citeauthoryear{Akutsu et~al.}{2008}]{akutsu2008gravitation}
+\begin{barticle}
+\bauthor{\bsnm{Akutsu}, \binits{T.}},
+\bauthor{\bsnm{Kawamura}, \binits{S.}},
+\bauthor{\bsnm{Nishizawa}, \binits{A.}},
+\bauthor{\bsnm{Arai}, \binits{K.}},
+\bauthor{\bsnm{Yamamoto}, \binits{K.}},
+\bauthor{\bsnm{Tatsumi}, \binits{D.}},
+\bauthor{\bsnm{Nagano}, \binits{S.}},
+\bauthor{\bsnm{Nishida}, \binits{E.}},
+\bauthor{\bsnm{Chiba}, \binits{T.}},
+\bauthor{\bsnm{Takahashi}, \binits{R.}},
+\bauthor{\bsnm{Sugiyama}, \binits{N.}},
+\bauthor{\bsnm{Fukushima}, \binits{M.}},
+\bauthor{\bsnm{Yamazaki}, \binits{T.}},
+\bauthor{\bsnm{Fujimoto}, \binits{M.-K.}}:
+\batitle{Search for a stochastic background of 100-mhz gravitational waves with
+  laser interferometers}.
+\bjtitle{Physical Review Letters}
+\bvolume{101}(\bissue{10}),
+\bfpage{101101}
+(\byear{2008})
+\doiurl{10.1103/physrevlett.101.101101}
+\end{barticle}
+\endbibitem
+
+%%% 58
+\bibitem[\protect\citeauthoryear{Abbott et~al.}{2020}]{abbott2018gravitation}
+\begin{barticle}
+\bauthor{\bsnm{Abbott}, \binits{B.P.}},
+\bauthor{\bsnm{Abbott}, \binits{R.}},
+\bauthor{\bsnm{Abbott}, \binits{T.D.}}, \betal:
+\batitle{Prospects for observing and localizing gravitational-wave transients
+  with advanced ligo, advanced virgo and kagra}.
+\bjtitle{Living Reviews in Relativity}
+\bvolume{23}(\bissue{1}),
+\bfpage{3}
+(\byear{2020})
+\doiurl{10.1007/s41114-020-00026-9}
+\end{barticle}
+\endbibitem
+
+%%% 59
+\bibitem[\protect\citeauthoryear{Amaro-Seoane
+  et~al.}{2023}]{amaro2017laserantenna}
+\begin{barticle}
+\bauthor{\bsnm{Amaro-Seoane}, \binits{P.}},
+\bauthor{\bsnm{Andrews}, \binits{J.}},
+\bauthor{\bsnm{Arca~Sedda}, \binits{M.}}, \betal:
+\batitle{Astrophysics with the laser interferometer space antenna}.
+\bjtitle{Living Reviews in Relativity}
+\bvolume{26}(\bissue{1}),
+\bfpage{2}
+(\byear{2023})
+\doiurl{10.1007/s41114-022-00041-y}
+\end{barticle}
+\endbibitem
+
+%%% 60
+\bibitem[\protect\citeauthoryear{Yagi and Seto}{2011}]{yagi2011neutron}
+\begin{barticle}
+\bauthor{\bsnm{Yagi}, \binits{K.}},
+\bauthor{\bsnm{Seto}, \binits{N.}}:
+\batitle{Detector configuration of decigo/bbo and identification of
+  cosmological neutron-star binaries}.
+\bjtitle{Physical Review D}
+\bvolume{83}(\bissue{4}),
+\bfpage{044011}
+(\byear{2011})
+\doiurl{10.1103/physrevd.83.044011} .
+\bcomment{Erratum: Phys.\ Rev.\ D\ 95, 109901 (2017)}
+\end{barticle}
+\endbibitem
+
+%%% 61
+\bibitem[\protect\citeauthoryear{Agazie et~al.}{2023}]{agazie2023nanograv}
+\begin{barticle}
+\bauthor{\bsnm{Agazie}, \binits{G.}},
+\bauthor{\bsnm{Anumarlapudi}, \binits{A.}},
+\bauthor{\bsnm{Archibald}, \binits{A.M.}}, \betal:
+\batitle{The nanograv 15 yr data set: Evidence for a gravitational-wave
+  background}.
+\bjtitle{The Astrophysical Journal Letters}
+\bvolume{951}(\bissue{1}),
+\bfpage{8}
+(\byear{2023})
+\doiurl{10.3847/2041-8213/acdac6}
+\end{barticle}
+\endbibitem
+
+%%% 62
+\bibitem[\protect\citeauthoryear{Reardon et~al.}{2023}]{reardon2023gravitation}
+\begin{barticle}
+\bauthor{\bsnm{Reardon}, \binits{D.J.}},
+\bauthor{\bsnm{Zic}, \binits{A.}},
+\bauthor{\bsnm{Shannon}, \binits{R.M.}},
+\bauthor{\bsnm{Hobbs}, \binits{G.B.}},
+\bauthor{\bsnm{Bailes}, \binits{M.}},
+\bauthor{\bsnm{Di~Marco}, \binits{V.}},
+\bauthor{\bsnm{Kapur}, \binits{A.}},
+\bauthor{\bsnm{Rogers}, \binits{A.F.}},
+\bauthor{\bsnm{Thrane}, \binits{E.}},
+\bauthor{\bsnm{Askew}, \binits{J.}},
+\bauthor{\bsnm{Bhat}, \binits{N.D.R.}},
+\bauthor{\bsnm{Cameron}, \binits{A.}},
+\bauthor{\bsnm{Curyło}, \binits{M.}},
+\bauthor{\bsnm{Coles}, \binits{W.A.}},
+\bauthor{\bsnm{Dai}, \binits{S.}},
+\bauthor{\bsnm{Goncharov}, \binits{B.}},
+\bauthor{\bsnm{Kerr}, \binits{M.}},
+\bauthor{\bsnm{Kulkarni}, \binits{A.}},
+\bauthor{\bsnm{Levin}, \binits{Y.}},
+\bauthor{\bsnm{Lower}, \binits{M.E.}},
+\bauthor{\bsnm{Manchester}, \binits{R.N.}},
+\bauthor{\bsnm{Mandow}, \binits{R.}},
+\bauthor{\bsnm{Miles}, \binits{M.T.}},
+\bauthor{\bsnm{Nathan}, \binits{R.S.}},
+\bauthor{\bsnm{Osłowski}, \binits{S.}},
+\bauthor{\bsnm{Russell}, \binits{C.J.}},
+\bauthor{\bsnm{Spiewak}, \binits{R.}},
+\bauthor{\bsnm{Zhang}, \binits{S.}},
+\bauthor{\bsnm{Zhu}, \binits{X.-J.}}:
+\batitle{Search for an isotropic gravitational-wave background with the parkes
+  pulsar timing array}.
+\bjtitle{The Astrophysical Journal Letters}
+\bvolume{951}(\bissue{1}),
+\bfpage{6}
+(\byear{2023})
+\doiurl{10.3847/2041-8213/acdd02}
+\end{barticle}
+\endbibitem
+
+%%% 63
+\bibitem[\protect\citeauthoryear{Jau and Carter}{2020}]{jau2020vapor}
+\begin{barticle}
+\bauthor{\bsnm{Jau}, \binits{Y.-Y.}},
+\bauthor{\bsnm{Carter}, \binits{T.}}:
+\batitle{Vapor-cell-based atomic electrometry for detection frequencies below 1
+  khz}.
+\bjtitle{Physical Review Applied}
+\bvolume{13}(\bissue{5}),
+\bfpage{054034}
+(\byear{2020})
+\doiurl{10.1103/physrevapplied.13.054034}
+\end{barticle}
+\endbibitem
+
+%%% 64
+\bibitem[\protect\citeauthoryear{Li et~al.}{2023}]{li2023super}
+\begin{barticle}
+\bauthor{\bsnm{Li}, \binits{L.}},
+\bauthor{\bsnm{Jiao}, \binits{Y.}},
+\bauthor{\bsnm{Hu}, \binits{J.}},
+\bauthor{\bsnm{Li}, \binits{H.}},
+\bauthor{\bsnm{Shi}, \binits{M.}},
+\bauthor{\bsnm{Zhao}, \binits{J.}},
+\bauthor{\bsnm{Jia}, \binits{S.}}:
+\batitle{Super low-frequency electric field measurement based on rydberg
+  atoms}.
+\bjtitle{Optics Express}
+\bvolume{31}(\bissue{18}),
+\bfpage{29228}--\blpage{29234}
+(\byear{2023})
+\doiurl{10.1364/oe.499244}
+\end{barticle}
+\endbibitem
+
+%%% 65
+\bibitem[\protect\citeauthoryear{Chen et~al.}{2022}]{chen2022terahertz}
+\begin{barticle}
+\bauthor{\bsnm{Chen}, \binits{S.}},
+\bauthor{\bsnm{Reed}, \binits{D.J.}},
+\bauthor{\bsnm{MacKellar}, \binits{A.R.}},
+\bauthor{\bsnm{Downes}, \binits{L.A.}},
+\bauthor{\bsnm{Almuhawish}, \binits{N.F.A.}},
+\bauthor{\bsnm{Jamieson}, \binits{M.J.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{Terahertz electrometry via infrared spectroscopy of atomic vapor}.
+\bjtitle{Optica}
+\bvolume{9}(\bissue{5}),
+\bfpage{485}--\blpage{491}
+(\byear{2022})
+\doiurl{10.1364/optica.456761}
+\end{barticle}
+\endbibitem
+
+%%% 66
+\bibitem[\protect\citeauthoryear{Jing et~al.}{2020}]{jing2020superhet}
+\begin{barticle}
+\bauthor{\bsnm{Jing}, \binits{M.}},
+\bauthor{\bsnm{Hu}, \binits{Y.}},
+\bauthor{\bsnm{Ma}, \binits{J.}},
+\bauthor{\bsnm{Zhang}, \binits{H.}},
+\bauthor{\bsnm{Zhang}, \binits{L.}},
+\bauthor{\bsnm{Xiao}, \binits{L.}},
+\bauthor{\bsnm{Jia}, \binits{S.}}:
+\batitle{Atomic superheterodyne receiver based on microwave-dressed rydberg
+  spectroscopy}.
+\bjtitle{Nature Physics}
+\bvolume{16}(\bissue{9}),
+\bfpage{911}--\blpage{915}
+(\byear{2020})
+\doiurl{10.1038/s41567-020-0918-5}
+\end{barticle}
+\endbibitem
+
+%%% 67
+\bibitem[\protect\citeauthoryear{Kanno et~al.}{2025}]{kanno2025gravitation}
+\begin{barticle}
+\bauthor{\bsnm{Kanno}, \binits{S.}},
+\bauthor{\bsnm{Soda}, \binits{J.}},
+\bauthor{\bsnm{Taniguchi}, \binits{A.}}:
+\batitle{Search for high-frequency gravitational waves with rydberg atoms}.
+\bjtitle{The European Physical Journal C}
+\bvolume{85}(\bissue{1}),
+\bfpage{31}
+(\byear{2025})
+\doiurl{10.1140/epjc/s10052-024-13736-z}
+\end{barticle}
+\endbibitem
+
+%%% 68
+\bibitem[\protect\citeauthoryear{Mao et~al.}{2024}]{mao2024terahertz}
+\begin{barticle}
+\bauthor{\bsnm{Mao}, \binits{T.}},
+\bauthor{\bsnm{Zhang}, \binits{L.}},
+\bauthor{\bsnm{Xiao}, \binits{Z.}},
+\bauthor{\bsnm{Han}, \binits{Z.}},
+\bauthor{\bsnm{Xia}, \binits{X.-G.}}:
+\batitle{Terahertz-band near-space communications: From a physical-layer
+  perspective}.
+\bjtitle{IEEE Communications Magazine}
+\bvolume{62}(\bissue{2}),
+\bfpage{110}--\blpage{116}
+(\byear{2024})
+\doiurl{10.1109/mcom.004.2200429}
+\end{barticle}
+\endbibitem
+
+%%% 69
+\bibitem[\protect\citeauthoryear{Li et~al.}{2025}]{li2025terahertz}
+\begin{barticle}
+\bauthor{\bsnm{Li}, \binits{J.}},
+\bauthor{\bsnm{Deng}, \binits{X.}},
+\bauthor{\bsnm{Li}, \binits{Y.}},
+\bauthor{\bsnm{Hu}, \binits{J.}},
+\bauthor{\bsnm{Miao}, \binits{W.}},
+\bauthor{\bsnm{Lin}, \binits{C.}},
+\bauthor{\bsnm{Jiang}, \binits{J.}},
+\bauthor{\bsnm{Shi}, \binits{S.}}:
+\batitle{Terahertz science and technology in astronomy, telecommunications, and
+  biophysics}.
+\bjtitle{Research}
+\bvolume{8},
+\bfpage{0586}
+(\byear{2025})
+\doiurl{10.34133/research.0586}
+\end{barticle}
+\endbibitem
+
+%%% 70
+\bibitem[\protect\citeauthoryear{Kanhere and
+  Rappaport}{2021}]{kanhere2021position}
+\begin{bchapter}
+\bauthor{\bsnm{Kanhere}, \binits{O.}},
+\bauthor{\bsnm{Rappaport}, \binits{T.S.}}:
+\bctitle{Outdoor sub-thz position location and tracking using field
+  measurements at 142 ghz}.
+In: \bbtitle{ICC 2021 - IEEE International Conference on Communications},
+pp. \bfpage{1}--\blpage{6}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2021}).
+\doiurl{10.1109/icc42927.2021.9500482}
+\end{bchapter}
+\endbibitem
+
+%%% 71
+\bibitem[\protect\citeauthoryear{Lu et~al.}{2016}]{lu2016thzradar}
+\begin{bchapter}
+\bauthor{\bsnm{Lu}, \binits{Z.}},
+\bauthor{\bsnm{Liu}, \binits{X.}},
+\bauthor{\bsnm{Pan}, \binits{Y.}},
+\bauthor{\bsnm{Huang}, \binits{S.}},
+\bauthor{\bsnm{Chen}, \binits{L.}},
+\bauthor{\bsnm{Wang}, \binits{H.}}:
+\bctitle{Application of terahertz technology in cooperative detection of space
+  targets}.
+In: \bbtitle{2016 IEEE 9th UK-Europe-China Workshop on Millimetre Waves and
+  Terahertz Technologies (UCMMT)},
+pp. \bfpage{202}--\blpage{205}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2016}).
+\doiurl{10.1109/ucmmt.2016.7874011}
+\end{bchapter}
+\endbibitem
+
+%%% 72
+\bibitem[\protect\citeauthoryear{Gué et~al.}{2023}]{gue2023darkmatter}
+\begin{barticle}
+\bauthor{\bsnm{Gué}, \binits{J.}},
+\bauthor{\bsnm{Hees}, \binits{A.}},
+\bauthor{\bsnm{Lodewyck}, \binits{J.}},
+\bauthor{\bsnm{Le~Targat}, \binits{R.}},
+\bauthor{\bsnm{Wolf}, \binits{P.}}:
+\batitle{Search for vector dark matter in microwave cavities with rydberg
+  atoms}.
+\bjtitle{Physical Review D}
+\bvolume{108}(\bissue{3}),
+\bfpage{035042}
+(\byear{2023})
+\doiurl{10.1103/physrevd.108.035042}
+\end{barticle}
+\endbibitem
+
+%%% 73
+\bibitem[\protect\citeauthoryear{Graham et~al.}{2024}]{graham2024axion}
+\begin{barticle}
+\bauthor{\bsnm{Graham}, \binits{E.}},
+\bauthor{\bsnm{Ghosh}, \binits{S.}},
+\bauthor{\bsnm{Zhu}, \binits{Y.}},
+\bauthor{\bsnm{Bai}, \binits{X.}},
+\bauthor{\bsnm{Cahn}, \binits{S.B.}},
+\bauthor{\bsnm{Durcan}, \binits{E.}},
+\bauthor{\bsnm{Jewell}, \binits{M.J.}},
+\bauthor{\bsnm{Speller}, \binits{D.H.}},
+\bauthor{\bsnm{Zacarias}, \binits{S.M.}},
+\bauthor{\bsnm{Zhou}, \binits{L.T.}},
+\bauthor{\bsnm{Maruyama}, \binits{R.H.}}:
+\batitle{Rydberg-atom-based single-photon detection for haloscope axion
+  searches}.
+\bjtitle{Physical Review D}
+\bvolume{109}(\bissue{3}),
+\bfpage{032009}
+(\byear{2024})
+\doiurl{10.1103/physrevd.109.032009}
+\end{barticle}
+\endbibitem
+
+%%% 74
+\bibitem[\protect\citeauthoryear{Engelhardt et~al.}{2024}]{engelhardt2024axion}
+\begin{barticle}
+\bauthor{\bsnm{Engelhardt}, \binits{G.}},
+\bauthor{\bsnm{Bhoonah}, \binits{A.}},
+\bauthor{\bsnm{Liu}, \binits{W.V.}}:
+\batitle{Detecting axion dark matter with rydberg atoms via induced electric
+  dipole transitions}.
+\bjtitle{Physical Review Research}
+\bvolume{6}(\bissue{2}),
+\bfpage{023017}
+(\byear{2024})
+\doiurl{10.1103/physrevresearch.6.023017}
+\end{barticle}
+\endbibitem
+
+%%% 75
+\bibitem[\protect\citeauthoryear{Šibalić et~al.}{2017}]{sibalic2017arc}
+\begin{barticle}
+\bauthor{\bsnm{Šibalić}, \binits{N.}},
+\bauthor{\bsnm{Pritchard}, \binits{J.D.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{Arc: An open-source library for calculating properties of alkali
+  rydberg atoms}.
+\bjtitle{Computer Physics Communications}
+\bvolume{220},
+\bfpage{319}--\blpage{331}
+(\byear{2017})
+\doiurl{10.1016/j.cpc.2017.06.015}
+\end{barticle}
+\endbibitem
+
+%%% 76
+\bibitem[\protect\citeauthoryear{Fan et~al.}{2015}]{fan2015rfsensing}
+\begin{barticle}
+\bauthor{\bsnm{Fan}, \binits{H.}},
+\bauthor{\bsnm{Kumar}, \binits{S.}},
+\bauthor{\bsnm{Sedlacek}, \binits{J.}},
+\bauthor{\bsnm{K\"{u}bler}, \binits{H.}},
+\bauthor{\bsnm{Karimkashi}, \binits{S.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Atom based rf electric field sensing}.
+\bjtitle{Journal of Physics B: Atomic, Molecular and Optical Physics}
+\bvolume{48}(\bissue{20}),
+\bfpage{202001}
+(\byear{2015})
+\doiurl{10.1088/0953-4075/48/20/202001}
+\end{barticle}
+\endbibitem
+
+%%% 77
+\bibitem[\protect\citeauthoryear{L\"{o}w et~al.}{2012}]{low2012guide}
+\begin{barticle}
+\bauthor{\bsnm{L\"{o}w}, \binits{R.}},
+\bauthor{\bsnm{Weimer}, \binits{H.}},
+\bauthor{\bsnm{Nipper}, \binits{J.}},
+\bauthor{\bsnm{Balewski}, \binits{J.B.}},
+\bauthor{\bsnm{Butscher}, \binits{B.}},
+\bauthor{\bsnm{B\"{u}chler}, \binits{H.P.}},
+\bauthor{\bsnm{Pfau}, \binits{T.}}:
+\batitle{An experimental and theoretical guide to strongly interacting rydberg
+  gases}.
+\bjtitle{Journal of Physics B: Atomic, Molecular and Optical Physics}
+\bvolume{45}(\bissue{11}),
+\bfpage{113001}
+(\byear{2012})
+\doiurl{10.1088/0953-4075/45/11/113001}
+\end{barticle}
+\endbibitem
+
+%%% 78
+\bibitem[\protect\citeauthoryear{Romalis et~al.}{2024}]{romalis2024rades}
+\begin{botherref}
+\oauthor{\bsnm{Romalis}, \binits{M.V.}},
+\oauthor{\bsnm{Wiedemann}, \binits{J.}},
+\oauthor{\bsnm{Zhang}, \binits{S.}},
+\oauthor{\bsnm{Dural}, \binits{N.}}:
+Vapor cell Rydberg atom electrometry with time-separated fields.
+arXiv preprint
+(2024).
+\doiurl{10.48550/ARXIV.2406.05106}
+\end{botherref}
+\endbibitem
+
+%%% 79
+\bibitem[\protect\citeauthoryear{Downes et~al.}{2020}]{downes2020imaging}
+\begin{barticle}
+\bauthor{\bsnm{Downes}, \binits{L.A.}},
+\bauthor{\bsnm{MacKellar}, \binits{A.R.}},
+\bauthor{\bsnm{Whiting}, \binits{D.J.}},
+\bauthor{\bsnm{Bourgenot}, \binits{C.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{Full-field terahertz imaging at kilohertz frame rates using atomic
+  vapor}.
+\bjtitle{Physical Review X}
+\bvolume{10}(\bissue{1}),
+\bfpage{011027}
+(\byear{2020})
+\doiurl{10.1103/physrevx.10.011027}
+\end{barticle}
+\endbibitem
+
+%%% 80
+\bibitem[\protect\citeauthoryear{Wade et~al.}{2016}]{wade2016imaging}
+\begin{barticle}
+\bauthor{\bsnm{Wade}, \binits{C.G.}},
+\bauthor{\bsnm{Šibalić}, \binits{N.}},
+\bauthor{\bsnm{Melo}, \binits{N.R.}},
+\bauthor{\bsnm{Kondo}, \binits{J.M.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{Real-time near-field terahertz imaging with atomic optical
+  fluorescence}.
+\bjtitle{Nature Photonics}
+\bvolume{11}(\bissue{1}),
+\bfpage{40}--\blpage{43}
+(\byear{2016})
+\doiurl{10.1038/nphoton.2016.214}
+\end{barticle}
+\endbibitem
+
+%%% 81
+\bibitem[\protect\citeauthoryear{Sedlacek et~al.}{2012}]{sedlacek2012microwave}
+\begin{barticle}
+\bauthor{\bsnm{Sedlacek}, \binits{J.A.}},
+\bauthor{\bsnm{Schwettmann}, \binits{A.}},
+\bauthor{\bsnm{K\"{u}bler}, \binits{H.}},
+\bauthor{\bsnm{L\"{o}w}, \binits{R.}},
+\bauthor{\bsnm{Pfau}, \binits{T.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Microwave electrometry with rydberg atoms in a vapour cell using
+  bright atomic resonances}.
+\bjtitle{Nature Physics}
+\bvolume{8}(\bissue{11}),
+\bfpage{819}--\blpage{824}
+(\byear{2012})
+\doiurl{10.1038/nphys2423}
+\end{barticle}
+\endbibitem
+
+%%% 82
+\bibitem[\protect\citeauthoryear{Sedlacek
+  et~al.}{2013}]{sedlacek2013polarization}
+\begin{barticle}
+\bauthor{\bsnm{Sedlacek}, \binits{J.A.}},
+\bauthor{\bsnm{Schwettmann}, \binits{A.}},
+\bauthor{\bsnm{K\"{u}bler}, \binits{H.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Atom-based vector microwave electrometry using rubidium rydberg atoms
+  in a vapor cell}.
+\bjtitle{Physical Review Letters}
+\bvolume{111}(\bissue{6}),
+\bfpage{063001}
+(\byear{2013})
+\doiurl{10.1103/physrevlett.111.063001}
+\end{barticle}
+\endbibitem
+
+%%% 83
+\bibitem[\protect\citeauthoryear{Fan et~al.}{2014}]{fan2014subwavelength}
+\begin{barticle}
+\bauthor{\bsnm{Fan}, \binits{H.Q.}},
+\bauthor{\bsnm{Kumar}, \binits{S.}},
+\bauthor{\bsnm{Daschner}, \binits{R.}},
+\bauthor{\bsnm{K\"{u}bler}, \binits{H.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Subwavelength microwave electric-field imaging using rydberg atoms
+  inside atomic vapor cells}.
+\bjtitle{Optics Letters}
+\bvolume{39}(\bissue{10}),
+\bfpage{3030}
+(\byear{2014})
+\doiurl{10.1364/ol.39.003030}
+\end{barticle}
+\endbibitem
+
+%%% 84
+\bibitem[\protect\citeauthoryear{Holloway et~al.}{2014}]{holloway2014sub}
+\begin{barticle}
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Schwarzkopf}, \binits{A.}},
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Miller}, \binits{S.A.}},
+\bauthor{\bsnm{Thaicharoen}, \binits{N.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{Sub-wavelength imaging and field mapping via electromagnetically
+  induced transparency and autler-townes splitting in rydberg atoms}.
+\bjtitle{Applied Physics Letters}
+\bvolume{104}(\bissue{24}),
+\bfpage{244102}
+(\byear{2014})
+\doiurl{10.1063/1.4883635}
+\end{barticle}
+\endbibitem
+
+%%% 85
+\bibitem[\protect\citeauthoryear{Simons et~al.}{2016}]{simons2016detuning}
+\begin{barticle}
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Miller}, \binits{S.A.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{Using frequency detuning to improve the sensitivity of electric field
+  measurements via electromagnetically induced transparency and autler-townes
+  splitting in rydberg atoms}.
+\bjtitle{Applied Physics Letters}
+\bvolume{108}(\bissue{17}),
+\bfpage{174101}
+(\byear{2016})
+\doiurl{10.1063/1.4947231}
+\end{barticle}
+\endbibitem
+
+%%% 86
+\bibitem[\protect\citeauthoryear{Jiao et~al.}{2016}]{jiao2016spectroscopy}
+\begin{barticle}
+\bauthor{\bsnm{Jiao}, \binits{Y.}},
+\bauthor{\bsnm{Han}, \binits{X.}},
+\bauthor{\bsnm{Yang}, \binits{Z.}},
+\bauthor{\bsnm{Li}, \binits{J.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}},
+\bauthor{\bsnm{Zhao}, \binits{J.}},
+\bauthor{\bsnm{Jia}, \binits{S.}}:
+\batitle{Spectroscopy of cesium rydberg atoms in strong radio-frequency
+  fields}.
+\bjtitle{Physical Review A}
+\bvolume{94}(\bissue{2}),
+\bfpage{023832}
+(\byear{2016})
+\doiurl{10.1103/physreva.94.023832}
+\end{barticle}
+\endbibitem
+
+%%% 87
+\bibitem[\protect\citeauthoryear{Krokosz et~al.}{2025}]{krokosz2025comb}
+\begin{botherref}
+\oauthor{\bsnm{Krokosz}, \binits{W.}},
+\oauthor{\bsnm{Nowosielski}, \binits{J.}},
+\oauthor{\bsnm{Kasza}, \binits{B.}},
+\oauthor{\bsnm{Borówka}, \binits{S.}},
+\oauthor{\bsnm{Mazelanik}, \binits{M.}},
+\oauthor{\bsnm{Wasilewski}, \binits{W.}},
+\oauthor{\bsnm{Parniak}, \binits{M.}}:
+Electric-field metrology of a terahertz frequency comb using Rydberg atoms.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2508.20698}
+\end{botherref}
+\endbibitem
+
+%%% 88
+\bibitem[\protect\citeauthoryear{Gordon et~al.}{2019}]{gordon2019weak}
+\begin{barticle}
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Haddab}, \binits{A.H.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Weak electric-field detection with sub-1 hz resolution at radio
+  frequencies using a rydberg atom-based mixer}.
+\bjtitle{AIP Advances}
+\bvolume{9}(\bissue{4}),
+\bfpage{045030}
+(\byear{2019})
+\doiurl{10.1063/1.5095633}
+\end{barticle}
+\endbibitem
+
+%%% 89
+\bibitem[\protect\citeauthoryear{Simons et~al.}{2019}]{simons2019rydberg}
+\begin{barticle}
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Haddab}, \binits{A.H.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{A rydberg atom-based mixer: Measuring the phase of a radio frequency
+  wave}.
+\bjtitle{Applied Physics Letters}
+\bvolume{114}(\bissue{11}),
+\bfpage{114101}
+(\byear{2019})
+\doiurl{10.1063/1.5088821}
+\end{barticle}
+\endbibitem
+
+%%% 90
+\bibitem[\protect\citeauthoryear{Yao et~al.}{2022}]{yao2022detuned}
+\begin{barticle}
+\bauthor{\bsnm{Yao}, \binits{J.}},
+\bauthor{\bsnm{An}, \binits{Q.}},
+\bauthor{\bsnm{Zhou}, \binits{Y.}},
+\bauthor{\bsnm{Yang}, \binits{K.}},
+\bauthor{\bsnm{Wu}, \binits{F.}},
+\bauthor{\bsnm{Fu}, \binits{Y.}}:
+\batitle{Sensitivity enhancement of far-detuned rf field sensing based on
+  rydberg atoms dressed by a near-resonant rf field}.
+\bjtitle{Optics Letters}
+\bvolume{47}(\bissue{20}),
+\bfpage{5256}
+(\byear{2022})
+\doiurl{10.1364/ol.465048}
+\end{barticle}
+\endbibitem
+
+%%% 91
+\bibitem[\protect\citeauthoryear{Gallagher and
+  Cooke}{1979}]{gallagher1979interactions}
+\begin{barticle}
+\bauthor{\bsnm{Gallagher}, \binits{T.F.}},
+\bauthor{\bsnm{Cooke}, \binits{W.E.}}:
+\batitle{Interactions of blackbody radiation with atoms}.
+\bjtitle{Physical Review Letters}
+\bvolume{42}(\bissue{13}),
+\bfpage{835}--\blpage{839}
+(\byear{1979})
+\doiurl{10.1103/physrevlett.42.835}
+\end{barticle}
+\endbibitem
+
+%%% 92
+\bibitem[\protect\citeauthoryear{Figger et~al.}{1980}]{figger1980photon}
+\begin{barticle}
+\bauthor{\bsnm{Figger}, \binits{H.}},
+\bauthor{\bsnm{Leuchs}, \binits{G.}},
+\bauthor{\bsnm{Straubinger}, \binits{R.}},
+\bauthor{\bsnm{Walther}, \binits{H.}}:
+\batitle{A photon detector for submillimetre wavelengths using rydberg atoms}.
+\bjtitle{Optics Communications}
+\bvolume{33}(\bissue{1}),
+\bfpage{37}--\blpage{41}
+(\byear{1980})
+\doiurl{10.1016/0030-4018(80)90088-7}
+\end{barticle}
+\endbibitem
+
+%%% 93
+\bibitem[\protect\citeauthoryear{Agarwal}{1984}]{agarwal1984vacuum}
+\begin{barticle}
+\bauthor{\bsnm{Agarwal}, \binits{G.S.}}:
+\batitle{Vacuum-field rabi splittings in microwave absorption by rydberg atoms
+  in a cavity}.
+\bjtitle{Physical Review Letters}
+\bvolume{53}(\bissue{18}),
+\bfpage{1732}--\blpage{1734}
+(\byear{1984})
+\doiurl{10.1103/physrevlett.53.1732}
+\end{barticle}
+\endbibitem
+
+%%% 94
+\bibitem[\protect\citeauthoryear{Haroche}{2013}]{haroche2013nobel}
+\begin{barticle}
+\bauthor{\bsnm{Haroche}, \binits{S.}}:
+\batitle{Nobel lecture: Controlling photons in a box and exploring the quantum
+  to classical boundary}.
+\bjtitle{Rev. Mod. Phys.}
+\bvolume{85},
+\bfpage{1083}--\blpage{1102}
+(\byear{2013})
+\doiurl{10.1103/RevModPhys.85.1083}
+\end{barticle}
+\endbibitem
+
+%%% 95
+\bibitem[\protect\citeauthoryear{Downes et~al.}{2022}]{downes2022rapid}
+\begin{barticle}
+\bauthor{\bsnm{Downes}, \binits{L.A.}},
+\bauthor{\bsnm{Whiting}, \binits{D.J.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{Rapid readout of terahertz orbital angular momentum beams using
+  atom-based imaging}.
+\bjtitle{Optics Letters}
+\bvolume{47}(\bissue{22}),
+\bfpage{6001}--\blpage{6004}
+(\byear{2022})
+\doiurl{10.1364/ol.476945}
+\end{barticle}
+\endbibitem
+
+%%% 96
+\bibitem[\protect\citeauthoryear{Downes et~al.}{2023}]{downes2023practical}
+\begin{barticle}
+\bauthor{\bsnm{Downes}, \binits{L.A.}},
+\bauthor{\bsnm{Torralbo-Campo}, \binits{L.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{A practical guide to terahertz imaging using thermal atomic vapour}.
+\bjtitle{New Journal of Physics}
+\bvolume{25}(\bissue{3}),
+\bfpage{035002}
+(\byear{2023})
+\doiurl{10.1088/1367-2630/acb80c}
+\end{barticle}
+\endbibitem
+
+%%% 97
+\bibitem[\protect\citeauthoryear{Li et~al.}{2024}]{li2024dual}
+\begin{barticle}
+\bauthor{\bsnm{Li}, \binits{X.}},
+\bauthor{\bsnm{Li}, \binits{T.}},
+\bauthor{\bsnm{Wan}, \binits{J.}},
+\bauthor{\bsnm{Zhang}, \binits{B.}},
+\bauthor{\bsnm{Huang}, \binits{Q.}},
+\bauthor{\bsnm{Yang}, \binits{X.}},
+\bauthor{\bsnm{Feng}, \binits{L.}},
+\bauthor{\bsnm{Zhang}, \binits{K.}},
+\bauthor{\bsnm{Huang}, \binits{W.}},
+\bauthor{\bsnm{Deng}, \binits{H.}}:
+\batitle{Dual-cameras terahertz imaging with multi-kilohertz frame rates and
+  high sensitivity via rydberg-atom vapor}.
+\bjtitle{Journal of Physics D: Applied Physics}
+\bvolume{58}(\bissue{8}),
+\bfpage{085109}
+(\byear{2024})
+\doiurl{10.1088/1361-6463/ad9c8e}
+\end{barticle}
+\endbibitem
+
+%%% 98
+\bibitem[\protect\citeauthoryear{Prajapati
+  et~al.}{2024}]{prajapati2024fluorescence}
+\begin{barticle}
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Schlossberger}, \binits{N.}},
+\bauthor{\bsnm{Shylla}, \binits{D.}},
+\bauthor{\bsnm{Watterson}, \binits{W.J.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{LaMantia}, \binits{D.}},
+\bauthor{\bsnm{Norrgard}, \binits{E.B.}},
+\bauthor{\bsnm{Eckel}, \binits{S.P.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Investigation of fluorescence versus transmission readout for
+  three-photon rydberg excitation used in electrometry}.
+\bjtitle{AVS Quantum Science}
+\bvolume{6}(\bissue{3}),
+\bfpage{034401}
+(\byear{2024})
+\doiurl{10.1116/5.0201928}
+\end{barticle}
+\endbibitem
+
+%%% 99
+\bibitem[\protect\citeauthoryear{Holloway et~al.}{2014}]{holloway2014broadband}
+\begin{barticle}
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Jefferts}, \binits{S.}},
+\bauthor{\bsnm{Schwarzkopf}, \binits{A.}},
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Miller}, \binits{S.A.}},
+\bauthor{\bsnm{Thaicharoen}, \binits{N.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{Broadband rydberg atom-based electric-field probe for si-traceable,
+  self-calibrated measurements}.
+\bjtitle{IEEE Transactions on Antennas and Propagation}
+\bvolume{62}(\bissue{12}),
+\bfpage{6169}--\blpage{6182}
+(\byear{2014})
+\doiurl{10.1109/tap.2014.2360208}
+\end{barticle}
+\endbibitem
+
+%%% 100
+\bibitem[\protect\citeauthoryear{Boller et~al.}{1991}]{boller1991eit}
+\begin{barticle}
+\bauthor{\bsnm{Boller}, \binits{K.-J.}},
+\bauthor{\bsnm{Imamoğlu}, \binits{A.}},
+\bauthor{\bsnm{Harris}, \binits{S.E.}}:
+\batitle{Observation of electromagnetically induced transparency}.
+\bjtitle{Physical Review Letters}
+\bvolume{66}(\bissue{20}),
+\bfpage{2593}--\blpage{2596}
+(\byear{1991})
+\doiurl{10.1103/physrevlett.66.2593}
+\end{barticle}
+\endbibitem
+
+%%% 101
+\bibitem[\protect\citeauthoryear{Mohapatra
+  et~al.}{2007}]{mohapatra2007coherent}
+\begin{barticle}
+\bauthor{\bsnm{Mohapatra}, \binits{A.K.}},
+\bauthor{\bsnm{Jackson}, \binits{T.R.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}}:
+\batitle{Coherent optical detection of highly excited rydberg states using
+  electromagnetically induced transparency}.
+\bjtitle{Physical Review Letters}
+\bvolume{98}(\bissue{11}),
+\bfpage{113003}
+(\byear{2007})
+\doiurl{10.1103/physrevlett.98.113003}
+\end{barticle}
+\endbibitem
+
+%%% 102
+\bibitem[\protect\citeauthoryear{Borówka et~al.}{2024}]{borowka2024automotive}
+\begin{barticle}
+\bauthor{\bsnm{Borówka}, \binits{S.}},
+\bauthor{\bsnm{Krokosz}, \binits{W.}},
+\bauthor{\bsnm{Mazelanik}, \binits{M.}},
+\bauthor{\bsnm{Wasilewski}, \binits{W.}},
+\bauthor{\bsnm{Parniak}, \binits{M.}}:
+\batitle{Rydberg-atom-based system for benchmarking millimeter-wave automotive
+  radar chips}.
+\bjtitle{Physical Review Applied}
+\bvolume{22}(\bissue{3}),
+\bfpage{034067}
+(\byear{2024})
+\doiurl{10.1103/physrevapplied.22.034067}
+\end{barticle}
+\endbibitem
+
+%%% 103
+\bibitem[\protect\citeauthoryear{Anderson
+  et~al.}{2014}]{anderson2014multiphoton}
+\begin{barticle}
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Schwarzkopf}, \binits{A.}},
+\bauthor{\bsnm{Miller}, \binits{S.A.}},
+\bauthor{\bsnm{Thaicharoen}, \binits{N.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Two-photon microwave transitions and strong-field effects in a
+  room-temperature rydberg-atom gas}.
+\bjtitle{Physical Review A}
+\bvolume{90}(\bissue{4}),
+\bfpage{043419}
+(\byear{2014})
+\doiurl{10.1103/physreva.90.043419}
+\end{barticle}
+\endbibitem
+
+%%% 104
+\bibitem[\protect\citeauthoryear{Anderson and
+  Raithel}{2017}]{anderson2017highintensity}
+\begin{barticle}
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{Continuous-frequency measurements of high-intensity microwave electric
+  fields with atomic vapor cells}.
+\bjtitle{Applied Physics Letters}
+\bvolume{111}(\bissue{5}),
+\bfpage{053504}
+(\byear{2017})
+\doiurl{10.1063/1.4996234}
+\end{barticle}
+\endbibitem
+
+%%% 105
+\bibitem[\protect\citeauthoryear{Xue et~al.}{2021}]{xue2021twophoton}
+\begin{barticle}
+\bauthor{\bsnm{Xue}, \binits{Y.}},
+\bauthor{\bsnm{Jiao}, \binits{Y.}},
+\bauthor{\bsnm{Hao}, \binits{L.}},
+\bauthor{\bsnm{Zhao}, \binits{J.}}:
+\batitle{Microwave two-photon spectroscopy of cesium rydberg atoms}.
+\bjtitle{Optics Express}
+\bvolume{29}(\bissue{26}),
+\bfpage{43827}
+(\byear{2021})
+\doiurl{10.1364/oe.442703}
+\end{barticle}
+\endbibitem
+
+%%% 106
+\bibitem[\protect\citeauthoryear{Kumar et~al.}{2017}]{kumar2017lockin}
+\begin{barticle}
+\bauthor{\bsnm{Kumar}, \binits{S.}},
+\bauthor{\bsnm{Fan}, \binits{H.}},
+\bauthor{\bsnm{K\"{u}bler}, \binits{H.}},
+\bauthor{\bsnm{Jahangiri}, \binits{A.J.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Rydberg-atom based radio-frequency electrometry using frequency
+  modulation spectroscopy in room temperature vapor cells}.
+\bjtitle{Optics Express}
+\bvolume{25}(\bissue{8}),
+\bfpage{8625}--\blpage{8635}
+(\byear{2017})
+\doiurl{10.1364/oe.25.008625}
+\end{barticle}
+\endbibitem
+
+%%% 107
+\bibitem[\protect\citeauthoryear{Bohaichuk et~al.}{2023}]{bohaichuk2023three}
+\begin{barticle}
+\bauthor{\bsnm{Bohaichuk}, \binits{S.M.}},
+\bauthor{\bsnm{Ripka}, \binits{F.}},
+\bauthor{\bsnm{Venu}, \binits{V.}},
+\bauthor{\bsnm{Christaller}, \binits{F.}},
+\bauthor{\bsnm{Liu}, \binits{C.}},
+\bauthor{\bsnm{Schmidt}, \binits{M.}},
+\bauthor{\bsnm{K\"{u}bler}, \binits{H.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Three-photon rydberg-atom-based radio-frequency sensing scheme with
+  narrow linewidth}.
+\bjtitle{Physical Review Applied}
+\bvolume{20}(\bissue{6}),
+\bfpage{061004}
+(\byear{2023})
+\doiurl{10.1103/physrevapplied.20.l061004}
+\end{barticle}
+\endbibitem
+
+%%% 108
+\bibitem[\protect\citeauthoryear{Glick et~al.}{2025}]{glick2025warm}
+\begin{botherref}
+\oauthor{\bsnm{Glick}, \binits{J.}},
+\oauthor{\bsnm{Anderson}, \binits{B.E.}},
+\oauthor{\bsnm{Nunley}, \binits{T.N.}},
+\oauthor{\bsnm{Bingaman}, \binits{J.}},
+\oauthor{\bsnm{Liu}, \binits{J.J.}},
+\oauthor{\bsnm{Meyer}, \binits{D.H.}},
+\oauthor{\bsnm{Kunz}, \binits{P.D.}}:
+Warm Vapor Rydberg EIT spectra in Doppler-free configurations.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2506.04504}
+\end{botherref}
+\endbibitem
+
+%%% 109
+\bibitem[\protect\citeauthoryear{Borówka et~al.}{2022}]{borowka2022mod}
+\begin{barticle}
+\bauthor{\bsnm{Borówka}, \binits{S.}},
+\bauthor{\bsnm{Pylypenko}, \binits{U.}},
+\bauthor{\bsnm{Mazelanik}, \binits{M.}},
+\bauthor{\bsnm{Parniak}, \binits{M.}}:
+\batitle{Sensitivity of a rydberg-atom receiver to frequency and amplitude
+  modulation of microwaves}.
+\bjtitle{Applied Optics}
+\bvolume{61}(\bissue{29}),
+\bfpage{8806}--\blpage{8812}
+(\byear{2022})
+\doiurl{10.1364/ao.472295}
+\end{barticle}
+\endbibitem
+
+%%% 110
+\bibitem[\protect\citeauthoryear{Anderson et~al.}{2018}]{anderson2018resonant}
+\begin{barticle}
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Paradis}, \binits{E.G.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{A vapor-cell atomic sensor for radio-frequency field detection using a
+  polarization-selective field enhancement resonator}.
+\bjtitle{Applied Physics Letters}
+\bvolume{113}(\bissue{7}),
+\bfpage{073501}
+(\byear{2018})
+\doiurl{10.1063/1.5038550}
+\end{barticle}
+\endbibitem
+
+%%% 111
+\bibitem[\protect\citeauthoryear{Mohapatra et~al.}{2008}]{mohapatra2008giant}
+\begin{barticle}
+\bauthor{\bsnm{Mohapatra}, \binits{A.K.}},
+\bauthor{\bsnm{Bason}, \binits{M.G.}},
+\bauthor{\bsnm{Butscher}, \binits{B.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}}:
+\batitle{A giant electro-optic effect using polarizable dark states}.
+\bjtitle{Nature Physics}
+\bvolume{4}(\bissue{11}),
+\bfpage{890}--\blpage{894}
+(\byear{2008})
+\doiurl{10.1038/nphys1091}
+\end{barticle}
+\endbibitem
+
+%%% 112
+\bibitem[\protect\citeauthoryear{Anderson
+  et~al.}{2014}]{anderson2014photoassociation}
+\begin{barticle}
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Miller}, \binits{S.A.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{Photoassociation of long-range $nd$ rydberg molecules}.
+\bjtitle{Physical Review Letters}
+\bvolume{112}(\bissue{16}),
+\bfpage{163201}
+(\byear{2014})
+\doiurl{10.1103/physrevlett.112.163201}
+\end{barticle}
+\endbibitem
+
+%%% 113
+\bibitem[\protect\citeauthoryear{Liu et~al.}{2022}]{liu2022highly}
+\begin{barticle}
+\bauthor{\bsnm{Liu}, \binits{B.}},
+\bauthor{\bsnm{Zhang}, \binits{L.-H.}},
+\bauthor{\bsnm{Liu}, \binits{Z.-K.}},
+\bauthor{\bsnm{Zhang}, \binits{Z.-Y.}},
+\bauthor{\bsnm{Zhu}, \binits{Z.-H.}},
+\bauthor{\bsnm{Gao}, \binits{W.}},
+\bauthor{\bsnm{Guo}, \binits{G.-C.}},
+\bauthor{\bsnm{Ding}, \binits{D.-S.}},
+\bauthor{\bsnm{Shi}, \binits{B.-S.}}:
+\batitle{Highly sensitive measurement of a megahertz rf electric field with a
+  rydberg-atom sensor}.
+\bjtitle{Physical Review Applied}
+\bvolume{18}(\bissue{1}),
+\bfpage{014045}
+(\byear{2022})
+\doiurl{10.1103/physrevapplied.18.014045}
+\end{barticle}
+\endbibitem
+
+%%% 114
+\bibitem[\protect\citeauthoryear{Paradis et~al.}{2019}]{paradis2019atomic}
+\begin{barticle}
+\bauthor{\bsnm{Paradis}, \binits{E.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}},
+\bauthor{\bsnm{Anderson}, \binits{D.A.}}:
+\batitle{Atomic measurements of high-intensity vhf-band radio-frequency fields
+  with a rydberg vapor-cell detector}.
+\bjtitle{Physical Review A}
+\bvolume{100}(\bissue{1}),
+\bfpage{013420}
+(\byear{2019})
+\doiurl{10.1103/physreva.100.013420}
+\end{barticle}
+\endbibitem
+
+%%% 115
+\bibitem[\protect\citeauthoryear{Han et~al.}{2018}]{han2018coherent}
+\begin{barticle}
+\bauthor{\bsnm{Han}, \binits{J.}},
+\bauthor{\bsnm{Vogt}, \binits{T.}},
+\bauthor{\bsnm{Gross}, \binits{C.}},
+\bauthor{\bsnm{Jaksch}, \binits{D.}},
+\bauthor{\bsnm{Kiffner}, \binits{M.}},
+\bauthor{\bsnm{Li}, \binits{W.}}:
+\batitle{Coherent microwave-to-optical conversion via six-wave mixing in
+  rydberg atoms}.
+\bjtitle{Physical Review Letters}
+\bvolume{120}(\bissue{9}),
+\bfpage{093201}
+(\byear{2018})
+\doiurl{10.1103/physrevlett.120.093201}
+\end{barticle}
+\endbibitem
+
+%%% 116
+\bibitem[\protect\citeauthoryear{Vogt et~al.}{2019}]{vogt2019efficient}
+\begin{barticle}
+\bauthor{\bsnm{Vogt}, \binits{T.}},
+\bauthor{\bsnm{Gross}, \binits{C.}},
+\bauthor{\bsnm{Han}, \binits{J.}},
+\bauthor{\bsnm{Pal}, \binits{S.B.}},
+\bauthor{\bsnm{Lam}, \binits{M.}},
+\bauthor{\bsnm{Kiffner}, \binits{M.}},
+\bauthor{\bsnm{Li}, \binits{W.}}:
+\batitle{Efficient microwave-to-optical conversion using rydberg atoms}.
+\bjtitle{Physical Review A}
+\bvolume{99}(\bissue{2}),
+\bfpage{023832}
+(\byear{2019})
+\doiurl{10.1103/physreva.99.023832}
+\end{barticle}
+\endbibitem
+
+%%% 117
+\bibitem[\protect\citeauthoryear{Kumar et~al.}{2023}]{kumar2023quantum}
+\begin{barticle}
+\bauthor{\bsnm{Kumar}, \binits{A.}},
+\bauthor{\bsnm{Suleymanzade}, \binits{A.}},
+\bauthor{\bsnm{Stone}, \binits{M.}},
+\bauthor{\bsnm{Taneja}, \binits{L.}},
+\bauthor{\bsnm{Anferov}, \binits{A.}},
+\bauthor{\bsnm{Schuster}, \binits{D.I.}},
+\bauthor{\bsnm{Simon}, \binits{J.}}:
+\batitle{Quantum-enabled millimetre wave to optical transduction using neutral
+  atoms}.
+\bjtitle{Nature}
+\bvolume{615}(\bissue{7953}),
+\bfpage{614}--\blpage{619}
+(\byear{2023})
+\doiurl{10.1038/s41586-023-05740-2}
+\end{barticle}
+\endbibitem
+
+%%% 118
+\bibitem[\protect\citeauthoryear{Li et~al.}{2024}]{li2024conversion}
+\begin{barticle}
+\bauthor{\bsnm{Li}, \binits{D.}},
+\bauthor{\bsnm{Bai}, \binits{Z.}},
+\bauthor{\bsnm{Zuo}, \binits{X.}},
+\bauthor{\bsnm{Wu}, \binits{Y.}},
+\bauthor{\bsnm{Sheng}, \binits{J.}},
+\bauthor{\bsnm{Wu}, \binits{H.}}:
+\batitle{Room temperature single-photon terahertz detection with thermal
+  rydberg atoms}.
+\bjtitle{Applied Physics Reviews}
+\bvolume{11}(\bissue{4}),
+\bfpage{041420}
+(\byear{2024})
+\doiurl{10.1063/5.0219879}
+\end{barticle}
+\endbibitem
+
+%%% 119
+\bibitem[\protect\citeauthoryear{Wang et~al.}{2023}]{wang2023polarisation}
+\begin{barticle}
+\bauthor{\bsnm{Wang}, \binits{Y.}},
+\bauthor{\bsnm{Jia}, \binits{F.}},
+\bauthor{\bsnm{Hao}, \binits{J.}},
+\bauthor{\bsnm{Cui}, \binits{Y.}},
+\bauthor{\bsnm{Zhou}, \binits{F.}},
+\bauthor{\bsnm{Liu}, \binits{X.}},
+\bauthor{\bsnm{Mei}, \binits{J.}},
+\bauthor{\bsnm{Yu}, \binits{Y.}},
+\bauthor{\bsnm{Liu}, \binits{Y.}},
+\bauthor{\bsnm{Zhang}, \binits{J.}},
+\bauthor{\bsnm{Xie}, \binits{F.}},
+\bauthor{\bsnm{Zhong}, \binits{Z.}}:
+\batitle{Precise measurement of microwave polarization using a rydberg
+  atom-based mixer}.
+\bjtitle{Optics Express}
+\bvolume{31}(\bissue{6}),
+\bfpage{10449}--\blpage{10457}
+(\byear{2023})
+\doiurl{10.1364/oe.485662}
+\end{barticle}
+\endbibitem
+
+%%% 120
+\bibitem[\protect\citeauthoryear{Anderson
+  et~al.}{2022}]{anderson2022interferometer}
+\begin{barticle}
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Sapiro}, \binits{R.E.}},
+\bauthor{\bsnm{Gon\c{c}alves}, \binits{L.F.}},
+\bauthor{\bsnm{Cardman}, \binits{R.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{Optical radio-frequency phase measurement with an internal-state
+  rydberg atom interferometer}.
+\bjtitle{Physical Review Applied}
+\bvolume{17}(\bissue{4}),
+\bfpage{044020}
+(\byear{2022})
+\doiurl{10.1103/physrevapplied.17.044020}
+\end{barticle}
+\endbibitem
+
+%%% 121
+\bibitem[\protect\citeauthoryear{Berweger et~al.}{2023}]{berweger2023loop}
+\begin{barticle}
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Christesen}, \binits{J.D.}},
+\bauthor{\bsnm{Moore}, \binits{K.R.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Closed-loop quantum interferometry for phase-resolved rydberg-atom
+  field sensing}.
+\bjtitle{Physical Review Applied}
+\bvolume{20}(\bissue{5}),
+\bfpage{054009}
+(\byear{2023})
+\doiurl{10.1103/physrevapplied.20.054009}
+\end{barticle}
+\endbibitem
+
+%%% 122
+\bibitem[\protect\citeauthoryear{Borówka et~al.}{2025}]{borowka2024alloptical}
+\begin{barticle}
+\bauthor{\bsnm{Borówka}, \binits{S.}},
+\bauthor{\bsnm{Mazelanik}, \binits{M.}},
+\bauthor{\bsnm{Wasilewski}, \binits{W.}},
+\bauthor{\bsnm{Parniak}, \binits{M.}}:
+\batitle{Optically-biased rydberg microwave receiver enabled by hybrid
+  nonlinear interferometry}.
+\bjtitle{Nature Communications}
+\bvolume{16}(\bissue{1}),
+\bfpage{8975}
+(\byear{2025})
+\doiurl{10.1038/s41467-025-63951-9}
+\end{barticle}
+\endbibitem
+
+%%% 123
+\bibitem[\protect\citeauthoryear{Schmidt et~al.}{2025}]{schmidt2025alloptical}
+\begin{barticle}
+\bauthor{\bsnm{Schmidt}, \binits{M.}},
+\bauthor{\bsnm{Bohaichuk}, \binits{S.M.}},
+\bauthor{\bsnm{Venu}, \binits{V.}},
+\bauthor{\bsnm{Wang}, \binits{R.}},
+\bauthor{\bsnm{K\"{u}bler}, \binits{H.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{All-optical radio-frequency phase detection for rydberg atom sensors
+  using oscillatory dynamics}.
+\bjtitle{Physical Review Letters}
+\bvolume{135}(\bissue{9}),
+\bfpage{093602}
+(\byear{2025})
+\doiurl{10.1103/23kb-7h7q}
+\end{barticle}
+\endbibitem
+
+%%% 124
+\bibitem[\protect\citeauthoryear{Zhou et~al.}{2023}]{zhou2023improving}
+\begin{barticle}
+\bauthor{\bsnm{Zhou}, \binits{F.}},
+\bauthor{\bsnm{Jia}, \binits{F.}},
+\bauthor{\bsnm{Liu}, \binits{X.}},
+\bauthor{\bsnm{Yu}, \binits{Y.}},
+\bauthor{\bsnm{Mei}, \binits{J.}},
+\bauthor{\bsnm{Zhang}, \binits{J.}},
+\bauthor{\bsnm{Xie}, \binits{F.}},
+\bauthor{\bsnm{Zhong}, \binits{Z.}}:
+\batitle{Improving the spectral resolution and measurement range of quantum
+  microwave electrometry by cold rydberg atoms}.
+\bjtitle{Journal of Physics B: Atomic, Molecular and Optical Physics}
+\bvolume{56}(\bissue{2}),
+\bfpage{025501}
+(\byear{2023})
+\doiurl{10.1088/1361-6455/acae4f}
+\end{barticle}
+\endbibitem
+
+%%% 125
+\bibitem[\protect\citeauthoryear{Zhou et~al.}{2022}]{zhou2022effect}
+\begin{barticle}
+\bauthor{\bsnm{Zhou}, \binits{F.}},
+\bauthor{\bsnm{Jia}, \binits{F.-D.}},
+\bauthor{\bsnm{Mei}, \binits{J.}},
+\bauthor{\bsnm{Liu}, \binits{X.-B.}},
+\bauthor{\bsnm{Zhang}, \binits{H.-Y.}},
+\bauthor{\bsnm{Yu}, \binits{Y.-H.}},
+\bauthor{\bsnm{Liang}, \binits{W.-C.}},
+\bauthor{\bsnm{Qin}, \binits{J.-W.}},
+\bauthor{\bsnm{Zhang}, \binits{J.}},
+\bauthor{\bsnm{Xie}, \binits{F.}},
+\bauthor{\bsnm{Zhong}, \binits{Z.-P.}}:
+\batitle{The effect of the doppler mismatch in microwave electrometry using
+  rydberg electromagnetically induced transparency and autler–townes
+  splitting}.
+\bjtitle{Journal of Physics B: Atomic, Molecular and Optical Physics}
+\bvolume{55}(\bissue{7}),
+\bfpage{075501}
+(\byear{2022})
+\doiurl{10.1088/1361-6455/ac5d8d}
+\end{barticle}
+\endbibitem
+
+%%% 126
+\bibitem[\protect\citeauthoryear{Jamieson et~al.}{2025}]{jamieson2025uhf}
+\begin{botherref}
+\oauthor{\bsnm{Jamieson}, \binits{M.J.}},
+\oauthor{\bsnm{Weatherill}, \binits{K.J.}},
+\oauthor{\bsnm{Adams}, \binits{C.S.}},
+\oauthor{\bsnm{Hanley}, \binits{R.K.}},
+\oauthor{\bsnm{Alves}, \binits{N.}},
+\oauthor{\bsnm{Keaveney}, \binits{J.}}:
+Continuous time ultra-high frequency (UHF) sensing using ultra-cold Rydberg
+  atoms.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2504.00212}
+\end{botherref}
+\endbibitem
+
+%%% 127
+\bibitem[\protect\citeauthoryear{Duverger et~al.}{2024}]{duverger2024metrology}
+\begin{barticle}
+\bauthor{\bsnm{Duverger}, \binits{R.}},
+\bauthor{\bsnm{Bonnin}, \binits{A.}},
+\bauthor{\bsnm{Granier}, \binits{R.}},
+\bauthor{\bsnm{Marolleau}, \binits{Q.}},
+\bauthor{\bsnm{Blanchard}, \binits{C.}},
+\bauthor{\bsnm{Zahzam}, \binits{N.}},
+\bauthor{\bsnm{Bidel}, \binits{Y.}},
+\bauthor{\bsnm{Cadoret}, \binits{M.}},
+\bauthor{\bsnm{Bresson}, \binits{A.}},
+\bauthor{\bsnm{Schwartz}, \binits{S.}}:
+\batitle{Metrology of microwave fields based on trap-loss spectroscopy with
+  cold rydberg atoms}.
+\bjtitle{Physical Review Applied}
+\bvolume{22}(\bissue{4}),
+\bfpage{044039}
+(\byear{2024})
+\doiurl{10.1103/physrevapplied.22.044039}
+\end{barticle}
+\endbibitem
+
+%%% 128
+\bibitem[\protect\citeauthoryear{Liao et~al.}{2020}]{liao2020electrometry}
+\begin{barticle}
+\bauthor{\bsnm{Liao}, \binits{K.-Y.}},
+\bauthor{\bsnm{Tu}, \binits{H.-T.}},
+\bauthor{\bsnm{Yang}, \binits{S.-Z.}},
+\bauthor{\bsnm{Chen}, \binits{C.-J.}},
+\bauthor{\bsnm{Liu}, \binits{X.-H.}},
+\bauthor{\bsnm{Liang}, \binits{J.}},
+\bauthor{\bsnm{Zhang}, \binits{X.-D.}},
+\bauthor{\bsnm{Yan}, \binits{H.}},
+\bauthor{\bsnm{Zhu}, \binits{S.-L.}}:
+\batitle{Microwave electrometry via electromagnetically induced absorption in
+  cold rydberg atoms}.
+\bjtitle{Physical Review A}
+\bvolume{101}(\bissue{5}),
+\bfpage{053432}
+(\byear{2020})
+\doiurl{10.1103/physreva.101.053432}
+\end{barticle}
+\endbibitem
+
+%%% 129
+\bibitem[\protect\citeauthoryear{Tu et~al.}{2024}]{tu2024approaching}
+\begin{barticle}
+\bauthor{\bsnm{Tu}, \binits{H.-T.}},
+\bauthor{\bsnm{Liao}, \binits{K.-Y.}},
+\bauthor{\bsnm{Wang}, \binits{H.-L.}},
+\bauthor{\bsnm{Zhu}, \binits{Y.-F.}},
+\bauthor{\bsnm{Qiu}, \binits{S.-Y.}},
+\bauthor{\bsnm{Jiang}, \binits{H.}},
+\bauthor{\bsnm{Huang}, \binits{W.}},
+\bauthor{\bsnm{Bian}, \binits{W.}},
+\bauthor{\bsnm{Yan}, \binits{H.}},
+\bauthor{\bsnm{Zhu}, \binits{S.-L.}}:
+\batitle{Approaching the standard quantum limit of a rydberg-atom microwave
+  electrometer}.
+\bjtitle{Science Advances}
+\bvolume{10}(\bissue{51}),
+\bfpage{0683}
+(\byear{2024})
+\doiurl{10.1126/sciadv.ads0683}
+\end{barticle}
+\endbibitem
+
+%%% 130
+\bibitem[\protect\citeauthoryear{Santamaria-Botello
+  et~al.}{2022}]{santamaria2022comparison}
+\begin{botherref}
+\oauthor{\bsnm{Santamaria-Botello}, \binits{G.}},
+\oauthor{\bsnm{Verploegh}, \binits{S.}},
+\oauthor{\bsnm{Bottomley}, \binits{E.}},
+\oauthor{\bsnm{Popovic}, \binits{Z.}}:
+Comparison of Noise Temperature of Rydberg-Atom and Electronic Microwave
+  Receivers.
+arXiv preprint
+(2022).
+\doiurl{10.48550/ARXIV.2209.00908}
+\end{botherref}
+\endbibitem
+
+%%% 131
+\bibitem[\protect\citeauthoryear{Weichman}{2024}]{weichman2024doppler}
+\begin{barticle}
+\bauthor{\bsnm{Weichman}, \binits{P.B.}}:
+\batitle{Doppler sensitivity and resonant tuning of rydberg atom-based
+  antennas}.
+\bjtitle{Journal of Physics B: Atomic, Molecular and Optical Physics}
+\bvolume{57}(\bissue{16}),
+\bfpage{165501}
+(\byear{2024})
+\doiurl{10.1088/1361-6455/ad6385}
+\end{barticle}
+\endbibitem
+
+%%% 132
+\bibitem[\protect\citeauthoryear{Kitching et~al.}{2011}]{kitching2011atomic}
+\begin{barticle}
+\bauthor{\bsnm{Kitching}, \binits{J.}},
+\bauthor{\bsnm{Knappe}, \binits{S.}},
+\bauthor{\bsnm{Donley}, \binits{E.A.}}:
+\batitle{Atomic sensors – a review}.
+\bjtitle{IEEE Sensors Journal}
+\bvolume{11}(\bissue{9}),
+\bfpage{1749}--\blpage{1758}
+(\byear{2011})
+\doiurl{10.1109/jsen.2011.2157679}
+\end{barticle}
+\endbibitem
+
+%%% 133
+\bibitem[\protect\citeauthoryear{Bussey et~al.}{2022}]{bussey2022shotnoise}
+\begin{barticle}
+\bauthor{\bsnm{Bussey}, \binits{L.W.}},
+\bauthor{\bsnm{Burton}, \binits{F.A.}},
+\bauthor{\bsnm{Bongs}, \binits{K.}},
+\bauthor{\bsnm{Goldwin}, \binits{J.}},
+\bauthor{\bsnm{Whitley}, \binits{T.}}:
+\batitle{Quantum shot noise limit in a rydberg rf receiver compared to thermal
+  noise limit in a conventional receiver}.
+\bjtitle{IEEE Sensors Letters}
+\bvolume{6}(\bissue{9}),
+\bfpage{1}--\blpage{4}
+(\byear{2022})
+\doiurl{10.1109/lsens.2022.3203465}
+\end{barticle}
+\endbibitem
+
+%%% 134
+\bibitem[\protect\citeauthoryear{Fabricant et~al.}{2023}]{fabricant2023build}
+\begin{barticle}
+\bauthor{\bsnm{Fabricant}, \binits{A.}},
+\bauthor{\bsnm{Novikova}, \binits{I.}},
+\bauthor{\bsnm{Bison}, \binits{G.}}:
+\batitle{How to build a magnetometer with thermal atomic vapor: a tutorial}.
+\bjtitle{New Journal of Physics}
+\bvolume{25}(\bissue{2}),
+\bfpage{025001}
+(\byear{2023})
+\doiurl{10.1088/1367-2630/acb840}
+\end{barticle}
+\endbibitem
+
+%%% 135
+\bibitem[\protect\citeauthoryear{Haus}{2000}]{haus2000electromagnetic}
+\begin{bbook}
+\bauthor{\bsnm{Haus}, \binits{H.A.}}:
+\bbtitle{Electromagnetic Noise and Quantum Optical Measurements}.
+\bpublisher{Springer}, \blocation{???}
+(\byear{2000}).
+\doiurl{10.1007/978-3-662-04190-1}
+\end{bbook}
+\endbibitem
+
+%%% 136
+\bibitem[\protect\citeauthoryear{Prajapati
+  et~al.}{2023}]{prajapati2023comparison}
+\begin{barticle}
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Bhusal}, \binits{N.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Ju~Wang}, \binits{Y.}},
+\bauthor{\bsnm{Bottomley}, \binits{E.}},
+\bauthor{\bsnm{Fan}, \binits{H.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Sensitivity comparison of two-photon vs three-photon rydberg
+  electrometry}.
+\bjtitle{Journal of Applied Physics}
+\bvolume{134}(\bissue{2}),
+\bfpage{023101}
+(\byear{2023})
+\doiurl{10.1063/5.0147827}
+\end{barticle}
+\endbibitem
+
+%%% 137
+\bibitem[\protect\citeauthoryear{Yang et~al.}{2024}]{yang2024noise}
+\begin{barticle}
+\bauthor{\bsnm{Yang}, \binits{B.}},
+\bauthor{\bsnm{Yan}, \binits{Y.}},
+\bauthor{\bsnm{Li}, \binits{X.}},
+\bauthor{\bsnm{Zhao}, \binits{H.}},
+\bauthor{\bsnm{Xiao}, \binits{L.}},
+\bauthor{\bsnm{Li}, \binits{X.}},
+\bauthor{\bsnm{Deng}, \binits{J.}},
+\bauthor{\bsnm{Cheng}, \binits{H.}}:
+\batitle{Sensitivity of rydberg microwave electrometry limited by laser
+  frequency noise}.
+\bjtitle{Physical Review A}
+\bvolume{109}(\bissue{3}),
+\bfpage{032609}
+(\byear{2024})
+\doiurl{10.1103/physreva.109.032609}
+\end{barticle}
+\endbibitem
+
+%%% 138
+\bibitem[\protect\citeauthoryear{Aoki and Mitsui}{2016}]{aoki2016random}
+\begin{barticle}
+\bauthor{\bsnm{Aoki}, \binits{K.}},
+\bauthor{\bsnm{Mitsui}, \binits{T.}}:
+\batitle{Observing random walks of atoms in buffer gas through resonant light
+  absorption}.
+\bjtitle{Physical Review A}
+\bvolume{94}(\bissue{1}),
+\bfpage{012703}
+(\byear{2016})
+\doiurl{10.1103/physreva.94.012703}
+\end{barticle}
+\endbibitem
+
+%%% 139
+\bibitem[\protect\citeauthoryear{Micalizio
+  et~al.}{2020}]{micalizio2020brownian}
+\begin{barticle}
+\bauthor{\bsnm{Micalizio}, \binits{S.}},
+\bauthor{\bsnm{Godone}, \binits{A.}},
+\bauthor{\bsnm{Gozzelino}, \binits{M.}},
+\bauthor{\bsnm{Levi}, \binits{F.}}:
+\batitle{Brownian motion-induced amplitude noise in vapor-cell frequency
+  standards}.
+\bjtitle{New Journal of Physics}
+\bvolume{22}(\bissue{8}),
+\bfpage{083050}
+(\byear{2020})
+\doiurl{10.1088/1367-2630/aba464}
+\end{barticle}
+\endbibitem
+
+%%% 140
+\bibitem[\protect\citeauthoryear{Wang et~al.}{2023}]{wang2023noise}
+\begin{barticle}
+\bauthor{\bsnm{Wang}, \binits{Z.}},
+\bauthor{\bsnm{Jing}, \binits{M.}},
+\bauthor{\bsnm{Zhang}, \binits{P.}},
+\bauthor{\bsnm{Yuan}, \binits{S.}},
+\bauthor{\bsnm{Zhang}, \binits{H.}},
+\bauthor{\bsnm{Zhang}, \binits{L.}},
+\bauthor{\bsnm{Xiao}, \binits{L.}},
+\bauthor{\bsnm{Jia}, \binits{S.}}:
+\batitle{Noise analysis of the atomic superheterodyne receiver based on
+  flat-top laser beams}.
+\bjtitle{Optics Express}
+\bvolume{31}(\bissue{12}),
+\bfpage{19909}--\blpage{19917}
+(\byear{2023})
+\doiurl{10.1364/oe.491718}
+\end{barticle}
+\endbibitem
+
+%%% 141
+\bibitem[\protect\citeauthoryear{Zhu and Dai}{2025}]{zhu2025general}
+\begin{botherref}
+\oauthor{\bsnm{Zhu}, \binits{J.}},
+\oauthor{\bsnm{Dai}, \binits{L.}}:
+General Signal Model and Capacity Limit for Rydberg Quantum Information System.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2506.23455}
+\end{botherref}
+\endbibitem
+
+%%% 142
+\bibitem[\protect\citeauthoryear{Santamaría~Botello
+  et~al.}{2018}]{santamaria2018sensitivity}
+\begin{barticle}
+\bauthor{\bsnm{Santamaría~Botello}, \binits{G.}},
+\bauthor{\bsnm{Sedlmeir}, \binits{F.}},
+\bauthor{\bsnm{Rueda}, \binits{A.}},
+\bauthor{\bsnm{Abdalmalak}, \binits{K.A.}},
+\bauthor{\bsnm{Brown}, \binits{E.R.}},
+\bauthor{\bsnm{Leuchs}, \binits{G.}},
+\bauthor{\bsnm{Preu}, \binits{S.}},
+\bauthor{\bsnm{Segovia-Vargas}, \binits{D.}},
+\bauthor{\bsnm{Strekalov}, \binits{D.V.}},
+\bauthor{\bsnm{García~Muñoz}, \binits{L.E.}},
+\bauthor{\bsnm{Schwefel}, \binits{H.G.L.}}:
+\batitle{Sensitivity limits of millimeter-wave photonic radiometers based on
+  efficient electro-optic upconverters}.
+\bjtitle{Optica}
+\bvolume{5}(\bissue{10}),
+\bfpage{1210}--\blpage{1219}
+(\byear{2018})
+\doiurl{10.1364/optica.5.001210}
+\end{barticle}
+\endbibitem
+
+%%% 143
+\bibitem[\protect\citeauthoryear{Schlossberger
+  et~al.}{2025}]{schlossberger2025thermometry}
+\begin{barticle}
+\bauthor{\bsnm{Schlossberger}, \binits{N.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Eckel}, \binits{S.P.}},
+\bauthor{\bsnm{Norrgard}, \binits{E.B.}},
+\bauthor{\bsnm{Manchaiah}, \binits{D.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Shylla}, \binits{D.}},
+\bauthor{\bsnm{Watterson}, \binits{W.J.}},
+\bauthor{\bsnm{Patrick}, \binits{C.}},
+\bauthor{\bsnm{Meraki}, \binits{A.}},
+\bauthor{\bsnm{Talashila}, \binits{R.}},
+\bauthor{\bsnm{Younes}, \binits{A.}},
+\bauthor{\bsnm{La~Mantia}, \binits{D.S.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Primary quantum thermometry of mm-wave blackbody radiation via induced
+  state transfer in rydberg states of cold atoms}.
+\bjtitle{Physical Review Research}
+\bvolume{7}(\bissue{1}),
+\bfpage{012020}
+(\byear{2025})
+\doiurl{10.1103/physrevresearch.7.l012020}
+\end{barticle}
+\endbibitem
+
+%%% 144
+\bibitem[\protect\citeauthoryear{La~Mantia et~al.}{2025}]{lamantia2025sensor}
+\begin{barticle}
+\bauthor{\bsnm{La~Mantia}, \binits{D.S.}},
+\bauthor{\bsnm{Lei}, \binits{M.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Schlossberger}, \binits{N.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Scherschligt}, \binits{J.}},
+\bauthor{\bsnm{Eckel}, \binits{S.P.}},
+\bauthor{\bsnm{Norrgard}, \binits{E.B.}}:
+\batitle{Compact blackbody-radiation atomic sensor: Measuring temperature using
+  optically excited atoms in vapor cells}.
+\bjtitle{Physical Review Applied}
+\bvolume{23}(\bissue{4}),
+\bfpage{044037}
+(\byear{2025})
+\doiurl{10.1103/physrevapplied.23.044037}
+\end{barticle}
+\endbibitem
+
+%%% 145
+\bibitem[\protect\citeauthoryear{Prajapati et~al.}{2022}]{prajapati2022video}
+\begin{barticle}
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Voran}, \binits{S.D.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Tv and video game streaming with a quantum receiver: A study on a
+  rydberg atom-based receiver’s bandwidth and reception clarity}.
+\bjtitle{AVS Quantum Science}
+\bvolume{4}(\bissue{3}),
+\bfpage{035001}
+(\byear{2022})
+\doiurl{10.1116/5.0098057}
+\end{barticle}
+\endbibitem
+
+%%% 146
+\bibitem[\protect\citeauthoryear{Yan et~al.}{2025}]{yan2025bandwidth}
+\begin{botherref}
+\oauthor{\bsnm{Yan}, \binits{Y.}},
+\oauthor{\bsnm{Yang}, \binits{B.}},
+\oauthor{\bsnm{Li}, \binits{X.}},
+\oauthor{\bsnm{Zhao}, \binits{H.}},
+\oauthor{\bsnm{Yu}, \binits{B.}},
+\oauthor{\bsnm{Deng}, \binits{J.}},
+\oauthor{\bsnm{Chen}, \binits{L.Q.}},
+\oauthor{\bsnm{Cheng}, \binits{H.}}:
+Multi-Dress-State Engineered Rydberg Electrometry: Achieving 100-MHz-level
+  Instantaneous-Bandwidth.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2506.10541}
+\end{botherref}
+\endbibitem
+
+%%% 147
+\bibitem[\protect\citeauthoryear{Prajapati et~al.}{2024}]{prajapati2024rydberg}
+\begin{bchapter}
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Schlossberger}, \binits{N.}},
+\bauthor{\bsnm{Shylla}, \binits{D.}},
+\bauthor{\bsnm{Watterson}, \binits{W.}},
+\bauthor{\bsnm{Manchaiah}, \binits{D.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\bctitle{Rydberg atom electrometry: Recent sensitivity and bandwidth
+  improvements}.
+In: \bbtitle{2024 International Symposium on Electromagnetic Compatibility –
+  EMC Europe},
+pp. \bfpage{323}--\blpage{328}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2024}).
+\doiurl{10.1109/emceurope59828.2024.10722127}
+\end{bchapter}
+\endbibitem
+
+%%% 148
+\bibitem[\protect\citeauthoryear{Schlossberger
+  et~al.}{2024}]{schlossberger2024zeeman}
+\begin{barticle}
+\bauthor{\bsnm{Schlossberger}, \binits{N.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Shylla}, \binits{D.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Zeeman-resolved autler-townes splitting in rydberg atoms with tunable
+  resonances and a single transition dipole moment}.
+\bjtitle{Phys. Rev. A}
+\bvolume{109},
+\bfpage{021702}
+(\byear{2024})
+\doiurl{10.1103/PhysRevA.109.L021702}
+\end{barticle}
+\endbibitem
+
+%%% 149
+\bibitem[\protect\citeauthoryear{Liu et~al.}{2024}]{liu2024stable}
+\begin{barticle}
+\bauthor{\bsnm{Liu}, \binits{C.}},
+\bauthor{\bsnm{Nickerson}, \binits{K.}},
+\bauthor{\bsnm{Booth}, \binits{D.W.}},
+\bauthor{\bsnm{Frechem}, \binits{J.}},
+\bauthor{\bsnm{Tai}, \binits{H.}},
+\bauthor{\bsnm{Miladi}, \binits{H.}},
+\bauthor{\bsnm{Moore}, \binits{K.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Stable, narrow-linewidth laser system with a broad frequency
+  tunability and a fast switching time}.
+\bjtitle{Optics Letters}
+\bvolume{49}(\bissue{2}),
+\bfpage{399}--\blpage{402}
+(\byear{2024})
+\doiurl{10.1364/ol.510825}
+\end{barticle}
+\endbibitem
+
+%%% 150
+\bibitem[\protect\citeauthoryear{Berweger
+  et~al.}{2023}]{berweger2023engineering}
+\begin{barticle}
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Brown}, \binits{R.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Imhof}, \binits{E.}},
+\bauthor{\bsnm{Jefferts}, \binits{S.R.}},
+\bauthor{\bsnm{Kayim}, \binits{B.N.}},
+\bauthor{\bsnm{Viray}, \binits{M.A.}},
+\bauthor{\bsnm{Wyllie}, \binits{R.}},
+\bauthor{\bsnm{Sawyer}, \binits{B.C.}},
+\bauthor{\bsnm{Walker}, \binits{T.G.}}:
+\batitle{Rydberg-state engineering: Investigations of tuning schemes for
+  continuous frequency sensing}.
+\bjtitle{Phys. Rev. Appl.}
+\bvolume{19},
+\bfpage{044049}
+(\byear{2023})
+\doiurl{10.1103/PhysRevApplied.19.044049}
+\end{barticle}
+\endbibitem
+
+%%% 151
+\bibitem[\protect\citeauthoryear{Prajapati
+  et~al.}{2021}]{prajapati2021enhancement}
+\begin{barticle}
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Robinson}, \binits{A.K.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Enhancement of electromagnetically induced transparency based
+  rydberg-atom electrometry through population repumping}.
+\bjtitle{Applied Physics Letters}
+\bvolume{119}(\bissue{21}),
+\bfpage{214001}
+(\byear{2021})
+\doiurl{10.1063/5.0069195}
+\end{barticle}
+\endbibitem
+
+%%% 152
+\bibitem[\protect\citeauthoryear{Cai et~al.}{2022}]{cai2022sensitivity}
+\begin{barticle}
+\bauthor{\bsnm{Cai}, \binits{M.}},
+\bauthor{\bsnm{Xu}, \binits{Z.}},
+\bauthor{\bsnm{You}, \binits{S.}},
+\bauthor{\bsnm{Liu}, \binits{H.}}:
+\batitle{Sensitivity improvement and determination of rydberg atom-based
+  microwave sensor}.
+\bjtitle{Photonics}
+\bvolume{9}(\bissue{4}),
+\bfpage{250}
+(\byear{2022})
+\doiurl{10.3390/photonics9040250}
+\end{barticle}
+\endbibitem
+
+%%% 153
+\bibitem[\protect\citeauthoryear{Holloway et~al.}{2022}]{holloway2022rydberg}
+\begin{barticle}
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Kasahara}, \binits{Y.}},
+\bauthor{\bsnm{Alù}, \binits{A.}},
+\bauthor{\bsnm{Ziolkowski}, \binits{R.W.}}:
+\batitle{Rydberg atom-based field sensing enhancement using a split-ring
+  resonator}.
+\bjtitle{Applied Physics Letters}
+\bvolume{120}(\bissue{20}),
+\bfpage{204001}
+(\byear{2022})
+\doiurl{10.1063/5.0088532}
+\end{barticle}
+\endbibitem
+
+%%% 154
+\bibitem[\protect\citeauthoryear{Brown et~al.}{2023}]{brown2023very}
+\begin{barticle}
+\bauthor{\bsnm{Brown}, \binits{R.C.}},
+\bauthor{\bsnm{Kayim}, \binits{B.}},
+\bauthor{\bsnm{Viray}, \binits{M.A.}},
+\bauthor{\bsnm{Perry}, \binits{A.R.}},
+\bauthor{\bsnm{Sawyer}, \binits{B.C.}},
+\bauthor{\bsnm{Wyllie}, \binits{R.}}:
+\batitle{Very-high- and ultrahigh-frequency electric-field detection using high
+  angular momentum rydberg states}.
+\bjtitle{Physical Review A}
+\bvolume{107}(\bissue{5}),
+\bfpage{052605}
+(\byear{2023})
+\doiurl{10.1103/physreva.107.052605}
+\end{barticle}
+\endbibitem
+
+%%% 155
+\bibitem[\protect\citeauthoryear{Yang et~al.}{2024}]{yang2024highly}
+\begin{barticle}
+\bauthor{\bsnm{Yang}, \binits{B.}},
+\bauthor{\bsnm{Yan}, \binits{Y.}},
+\bauthor{\bsnm{Li}, \binits{X.}},
+\bauthor{\bsnm{Xiao}, \binits{L.}},
+\bauthor{\bsnm{Li}, \binits{X.}},
+\bauthor{\bsnm{Chen}, \binits{L.Q.}},
+\bauthor{\bsnm{Deng}, \binits{J.}},
+\bauthor{\bsnm{Cheng}, \binits{H.}}:
+\batitle{Highly sensitive microwave electrometry with enhanced instantaneous
+  bandwidth}.
+\bjtitle{Physical Review Applied}
+\bvolume{21}(\bissue{3}),
+\bfpage{031003}
+(\byear{2024})
+\doiurl{10.1103/physrevapplied.21.l031003}
+\end{barticle}
+\endbibitem
+
+%%% 156
+\bibitem[\protect\citeauthoryear{Venu et~al.}{2025}]{venu2025three}
+\begin{bchapter}
+\bauthor{\bsnm{Venu}, \binits{V.}},
+\bauthor{\bsnm{Bohaichuk}, \binits{S.}},
+\bauthor{\bsnm{Christaller}, \binits{F.}},
+\bauthor{\bsnm{Schmidt}, \binits{M.}},
+\bauthor{\bsnm{Kubler}, \binits{H.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\bctitle{Three-photon rydberg atom electrometry with enhanced sensitivity}.
+In: \beditor{\bsnm{Shahriar}, \binits{S.M.}} (ed.)
+\bbtitle{Quantum Sensing, Imaging, and Precision Metrology III},
+vol. \bseriesno{13392},
+pp. \bfpage{255}--\blpage{260}.
+\bpublisher{SPIE}, \blocation{???}
+(\byear{2025}).
+\doiurl{10.1117/12.3053172}
+\end{bchapter}
+\endbibitem
+
+%%% 157
+\bibitem[\protect\citeauthoryear{Watterson et~al.}{2025}]{watterson2025radar}
+\begin{botherref}
+\oauthor{\bsnm{Watterson}, \binits{W.J.}},
+\oauthor{\bsnm{Prajapati}, \binits{N.}},
+\oauthor{\bsnm{Castillo-Garza}, \binits{R.}},
+\oauthor{\bsnm{Berweger}, \binits{S.}},
+\oauthor{\bsnm{Schlossberger}, \binits{N.}},
+\oauthor{\bsnm{Artusio-Glimpse}, \binits{A.}},
+\oauthor{\bsnm{Holloway}, \binits{C.L.}},
+\oauthor{\bsnm{Simons}, \binits{M.T.}}:
+An Imaging Radar Using a Rydberg Atom Receiver.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2506.20862}
+\end{botherref}
+\endbibitem
+
+%%% 158
+\bibitem[\protect\citeauthoryear{Holloway et~al.}{2021}]{holloway2021amfm}
+\begin{barticle}
+\bauthor{\bsnm{Holloway}, \binits{C.}},
+\bauthor{\bsnm{Simons}, \binits{M.}},
+\bauthor{\bsnm{Haddab}, \binits{A.H.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}},
+\bauthor{\bsnm{Voran}, \binits{S.}}:
+\batitle{A multiple-band rydberg atom-based receiver: Am/fm stereo reception}.
+\bjtitle{IEEE Antennas and Propagation Magazine}
+\bvolume{63}(\bissue{3}),
+\bfpage{63}--\blpage{76}
+(\byear{2021})
+\doiurl{10.1109/map.2020.2976914}
+\end{barticle}
+\endbibitem
+
+%%% 159
+\bibitem[\protect\citeauthoryear{Anderson et~al.}{2021}]{anderson2021amfm}
+\begin{barticle}
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Sapiro}, \binits{R.E.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{An atomic receiver for am and fm radio communication}.
+\bjtitle{IEEE Transactions on Antennas and Propagation}
+\bvolume{69}(\bissue{5}),
+\bfpage{2455}--\blpage{2462}
+(\byear{2021})
+\doiurl{10.1109/tap.2020.2987112}
+\end{barticle}
+\endbibitem
+
+%%% 160
+\bibitem[\protect\citeauthoryear{Prajapati et~al.}{2024}]{prajapati2024high}
+\begin{barticle}
+\bauthor{\bsnm{Prajapati}, \binits{N.}},
+\bauthor{\bsnm{Kunzler}, \binits{J.W.}},
+\bauthor{\bsnm{Artusio-Glimpse}, \binits{A.B.}},
+\bauthor{\bsnm{Rotunno}, \binits{A.P.}},
+\bauthor{\bsnm{Berweger}, \binits{S.}},
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Gardner}, \binits{C.M.}},
+\bauthor{\bsnm{Mcbeth}, \binits{M.S.}},
+\bauthor{\bsnm{Younts}, \binits{R.A.}}:
+\batitle{High angular momentum coupling for enhanced rydberg-atom sensing in
+  the very-high frequency band}.
+\bjtitle{Journal of Applied Physics}
+\bvolume{135}(\bissue{7}),
+\bfpage{074402}
+(\byear{2024})
+\doiurl{10.1063/5.0179496}
+\end{barticle}
+\endbibitem
+
+%%% 161
+\bibitem[\protect\citeauthoryear{Zuo et~al.}{2025}]{zuo2025digital}
+\begin{barticle}
+\bauthor{\bsnm{Zuo}, \binits{X.}},
+\bauthor{\bsnm{Li}, \binits{Q.}},
+\bauthor{\bsnm{Li}, \binits{D.}},
+\bauthor{\bsnm{Wu}, \binits{H.}},
+\bauthor{\bsnm{Sheng}, \binits{J.}},
+\bauthor{\bsnm{Wu}, \binits{H.}}:
+\batitle{Digital terahertz communication with rydberg-atom-based coherent
+  photon conversion}.
+\bjtitle{Applied Physics Letters}
+\bvolume{126}(\bissue{19}),
+\bfpage{194002}
+(\byear{2025})
+\doiurl{10.1063/5.0250550}
+\end{barticle}
+\endbibitem
+
+%%% 162
+\bibitem[\protect\citeauthoryear{Chen et~al.}{2025}]{chen2025radar}
+\begin{botherref}
+\oauthor{\bsnm{Chen}, \binits{M.}},
+\oauthor{\bsnm{Mao}, \binits{T.}},
+\oauthor{\bsnm{Zhu}, \binits{Z.}},
+\oauthor{\bsnm{Feng}, \binits{H.}},
+\oauthor{\bsnm{Gao}, \binits{G.}},
+\oauthor{\bsnm{Wu}, \binits{Z.}},
+\oauthor{\bsnm{Xiao}, \binits{W.}},
+\oauthor{\bsnm{Li}, \binits{Z.}},
+\oauthor{\bsnm{Zheng}, \binits{D.}}:
+High-Resolution Quantum Sensing with Rydberg Atomic Receiver: Principles,
+  Experiments and Future Prospects.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2506.11833}
+\end{botherref}
+\endbibitem
+
+%%% 163
+\bibitem[\protect\citeauthoryear{Nowosielski et~al.}{2024}]{nowosielski2024qam}
+\begin{barticle}
+\bauthor{\bsnm{Nowosielski}, \binits{J.}},
+\bauthor{\bsnm{Jastrzębski}, \binits{M.}},
+\bauthor{\bsnm{Halavach}, \binits{P.}},
+\bauthor{\bsnm{Łukanowski}, \binits{K.}},
+\bauthor{\bsnm{Jarzyna}, \binits{M.}},
+\bauthor{\bsnm{Mazelanik}, \binits{M.}},
+\bauthor{\bsnm{Wasilewski}, \binits{W.}},
+\bauthor{\bsnm{Parniak}, \binits{M.}}:
+\batitle{Warm rydberg atom-based quadrature amplitude-modulated receiver}.
+\bjtitle{Optics Express}
+\bvolume{32}(\bissue{17}),
+\bfpage{30027}--\blpage{30039}
+(\byear{2024})
+\doiurl{10.1364/oe.529977}
+\end{barticle}
+\endbibitem
+
+%%% 164
+\bibitem[\protect\citeauthoryear{Arumugam et~al.}{2024}]{arumugam2024soil}
+\begin{barticle}
+\bauthor{\bsnm{Arumugam}, \binits{D.}},
+\bauthor{\bsnm{Park}, \binits{J.-H.}},
+\bauthor{\bsnm{Feyissa}, \binits{B.}},
+\bauthor{\bsnm{Bush}, \binits{J.}},
+\bauthor{\bsnm{Mysore~Nagaraja}, \binits{S.P.}}:
+\batitle{Remote sensing of soil moisture using rydberg atoms and satellite
+  signals of opportunity}.
+\bjtitle{Scientific Reports}
+\bvolume{14}(\bissue{1}),
+\bfpage{18025}
+(\byear{2024})
+\doiurl{10.1038/s41598-024-68914-6}
+\end{barticle}
+\endbibitem
+
+%%% 165
+\bibitem[\protect\citeauthoryear{Bohaichuk
+  et~al.}{2022}]{bohaichuk2022transient}
+\begin{barticle}
+\bauthor{\bsnm{Bohaichuk}, \binits{S.M.}},
+\bauthor{\bsnm{Booth}, \binits{D.}},
+\bauthor{\bsnm{Nickerson}, \binits{K.}},
+\bauthor{\bsnm{Tai}, \binits{H.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{Origins of rydberg-atom electrometer transient response and its impact
+  on radio-frequency pulse sensing}.
+\bjtitle{Physical Review Applied}
+\bvolume{18}(\bissue{3}),
+\bfpage{034030}
+(\byear{2022})
+\doiurl{10.1103/physrevapplied.18.034030}
+\end{barticle}
+\endbibitem
+
+%%% 166
+\bibitem[\protect\citeauthoryear{Liu et~al.}{2022}]{liu2022multifrequency}
+\begin{barticle}
+\bauthor{\bsnm{Liu}, \binits{Z.-K.}},
+\bauthor{\bsnm{Zhang}, \binits{L.-H.}},
+\bauthor{\bsnm{Liu}, \binits{B.}},
+\bauthor{\bsnm{Zhang}, \binits{Z.-Y.}},
+\bauthor{\bsnm{Guo}, \binits{G.-C.}},
+\bauthor{\bsnm{Ding}, \binits{D.-S.}},
+\bauthor{\bsnm{Shi}, \binits{B.-S.}}:
+\batitle{Deep learning enhanced rydberg multifrequency microwave recognition}.
+\bjtitle{Nature Communications}
+\bvolume{13}(\bissue{1}),
+\bfpage{1997}
+(\byear{2022})
+\doiurl{10.1038/s41467-022-29686-7}
+\end{barticle}
+\endbibitem
+
+%%% 167
+\bibitem[\protect\citeauthoryear{Meyer et~al.}{2023}]{meyer2023simultaneous}
+\begin{barticle}
+\bauthor{\bsnm{Meyer}, \binits{D.H.}},
+\bauthor{\bsnm{Hill}, \binits{J.C.}},
+\bauthor{\bsnm{Kunz}, \binits{P.D.}},
+\bauthor{\bsnm{Cox}, \binits{K.C.}}:
+\batitle{Simultaneous multiband demodulation using a rydberg atomic sensor}.
+\bjtitle{Physical Review Applied}
+\bvolume{19}(\bissue{1}),
+\bfpage{014025}
+(\byear{2023})
+\doiurl{10.1103/physrevapplied.19.014025}
+\end{barticle}
+\endbibitem
+
+%%% 168
+\bibitem[\protect\citeauthoryear{Allinson et~al.}{2024}]{allinson2024multiband}
+\begin{barticle}
+\bauthor{\bsnm{Allinson}, \binits{G.}},
+\bauthor{\bsnm{Jamieson}, \binits{M.J.}},
+\bauthor{\bsnm{Mackellar}, \binits{A.R.}},
+\bauthor{\bsnm{Downes}, \binits{L.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{Simultaneous multiband radio-frequency detection using
+  high-orbital-angular-momentum states in a rydberg-atom receiver}.
+\bjtitle{Physical Review Research}
+\bvolume{6}(\bissue{2}),
+\bfpage{023317}
+(\byear{2024})
+\doiurl{10.1103/physrevresearch.6.023317}
+\end{barticle}
+\endbibitem
+
+%%% 169
+\bibitem[\protect\citeauthoryear{Gaborit et~al.}{2014}]{gaborit2014probe}
+\begin{barticle}
+\bauthor{\bsnm{Gaborit}, \binits{G.}},
+\bauthor{\bsnm{Jarrige}, \binits{P.}},
+\bauthor{\bsnm{Lecoche}, \binits{F.}},
+\bauthor{\bsnm{Dahdah}, \binits{J.}},
+\bauthor{\bsnm{Duraz}, \binits{E.}},
+\bauthor{\bsnm{Volat}, \binits{C.}},
+\bauthor{\bsnm{Duvillaret}, \binits{L.}}:
+\batitle{Single shot and vectorial characterization of intense electric field
+  in various environments with pigtailed electrooptic probe}.
+\bjtitle{IEEE Transactions on Plasma Science}
+\bvolume{42}(\bissue{5}),
+\bfpage{1265}--\blpage{1273}
+(\byear{2014})
+\doiurl{10.1109/tps.2014.2301023}
+\end{barticle}
+\endbibitem
+
+%%% 170
+\bibitem[\protect\citeauthoryear{Otto et~al.}{2021}]{otto2021data}
+\begin{barticle}
+\bauthor{\bsnm{Otto}, \binits{J.S.}},
+\bauthor{\bsnm{Hunter}, \binits{M.K.}},
+\bauthor{\bsnm{Kjærgaard}, \binits{N.}},
+\bauthor{\bsnm{Deb}, \binits{A.B.}}:
+\batitle{Data capacity scaling of a distributed rydberg atomic receiver array}.
+\bjtitle{Journal of Applied Physics}
+\bvolume{129}(\bissue{15}),
+\bfpage{154503}
+(\byear{2021})
+\doiurl{10.1063/5.0048415}
+\end{barticle}
+\endbibitem
+
+%%% 171
+\bibitem[\protect\citeauthoryear{Bason et~al.}{2010}]{bason2010enhanced}
+\begin{barticle}
+\bauthor{\bsnm{Bason}, \binits{M.G.}},
+\bauthor{\bsnm{Tanasittikosol}, \binits{M.}},
+\bauthor{\bsnm{Sargsyan}, \binits{A.}},
+\bauthor{\bsnm{Mohapatra}, \binits{A.K.}},
+\bauthor{\bsnm{Sarkisyan}, \binits{D.}},
+\bauthor{\bsnm{Potvliege}, \binits{R.M.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}}:
+\batitle{Enhanced electric field sensitivity of rf-dressed rydberg dark
+  states}.
+\bjtitle{New Journal of Physics}
+\bvolume{12}(\bissue{6}),
+\bfpage{065015}
+(\byear{2010})
+\doiurl{10.1088/1367-2630/12/6/065015}
+\end{barticle}
+\endbibitem
+
+%%% 172
+\bibitem[\protect\citeauthoryear{Simons et~al.}{2018}]{simons2018fiber}
+\begin{barticle}
+\bauthor{\bsnm{Simons}, \binits{M.T.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}}:
+\batitle{Fiber-coupled vapor cell for a portable rydberg atom-based radio
+  frequency electric field sensor}.
+\bjtitle{Applied Optics}
+\bvolume{57}(\bissue{22}),
+\bfpage{6456}--\blpage{6460}
+(\byear{2018})
+\doiurl{10.1364/ao.57.006456}
+\end{barticle}
+\endbibitem
+
+%%% 173
+\bibitem[\protect\citeauthoryear{Anderson et~al.}{2021}]{anderson2021self}
+\begin{barticle}
+\bauthor{\bsnm{Anderson}, \binits{D.A.}},
+\bauthor{\bsnm{Sapiro}, \binits{R.E.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{A self-calibrated si-traceable rydberg atom-based radio frequency
+  electric field probe and measurement instrument}.
+\bjtitle{IEEE Transactions on Antennas and Propagation}
+\bvolume{69}(\bissue{9}),
+\bfpage{5931}--\blpage{5941}
+(\byear{2021})
+\doiurl{10.1109/tap.2021.3060540}
+\end{barticle}
+\endbibitem
+
+%%% 174
+\bibitem[\protect\citeauthoryear{Amarloo et~al.}{2025}]{amarloo2025photonic}
+\begin{barticle}
+\bauthor{\bsnm{Amarloo}, \binits{H.}},
+\bauthor{\bsnm{Noaman}, \binits{M.}},
+\bauthor{\bsnm{Yu}, \binits{S.-P.}},
+\bauthor{\bsnm{Booth}, \binits{D.}},
+\bauthor{\bsnm{Mirzaee}, \binits{S.}},
+\bauthor{\bsnm{Pandiyan}, \binits{R.}},
+\bauthor{\bsnm{Christaller}, \binits{F.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}}:
+\batitle{A photonic crystal receiver for rydberg atom-based sensing}.
+\bjtitle{Communications Engineering}
+\bvolume{4}(\bissue{1}),
+\bfpage{70}
+(\byear{2025})
+\doiurl{10.1038/s44172-025-00408-3}
+\end{barticle}
+\endbibitem
+
+%%% 175
+\bibitem[\protect\citeauthoryear{Holguin-Lerma
+  et~al.}{2020}]{holguinlerma2020laser}
+\begin{barticle}
+\bauthor{\bsnm{Holguin-Lerma}, \binits{J.A.}},
+\bauthor{\bsnm{Kong}, \binits{M.}},
+\bauthor{\bsnm{Alkhazragi}, \binits{O.}},
+\bauthor{\bsnm{Sun}, \binits{X.}},
+\bauthor{\bsnm{Khee~Ng}, \binits{T.}},
+\bauthor{\bsnm{Ooi}, \binits{B.S.}}:
+\batitle{480-nm distributed-feedback ingan laser diode for 10.5-gbit/s
+  visible-light communication}.
+\bjtitle{Optics Letters}
+\bvolume{45}(\bissue{3}),
+\bfpage{742}--\blpage{745}
+(\byear{2020})
+\doiurl{10.1364/ol.385954}
+\end{barticle}
+\endbibitem
+
+%%% 176
+\bibitem[\protect\citeauthoryear{Trageser et~al.}{2024}]{trageser2024blue}
+\begin{barticle}
+\bauthor{\bsnm{Trageser}, \binits{E.}},
+\bauthor{\bsnm{Zhang}, \binits{H.}},
+\bauthor{\bsnm{Palmer}, \binits{S.}},
+\bauthor{\bsnm{Morin}, \binits{T.}},
+\bauthor{\bsnm{Guo}, \binits{J.}},
+\bauthor{\bsnm{Zhang}, \binits{J.}},
+\bauthor{\bsnm{Geske}, \binits{E.}},
+\bauthor{\bsnm{Wang}, \binits{H.}},
+\bauthor{\bsnm{Boes}, \binits{A.}},
+\bauthor{\bsnm{Nakamura}, \binits{S.}},
+\bauthor{\bsnm{Bowers}, \binits{J.E.}},
+\bauthor{\bsnm{DenBaars}, \binits{S.P.}}:
+\batitle{Blue gan-based dfb laser diode with sub-mhz linewidth}.
+\bjtitle{Optics Express}
+\bvolume{32}(\bissue{13}),
+\bfpage{23372}--\blpage{23380}
+(\byear{2024})
+\doiurl{10.1364/oe.525498}
+\end{barticle}
+\endbibitem
+
+%%% 177
+\bibitem[\protect\citeauthoryear{Jia et~al.}{2024}]{jia2024squeezing}
+\begin{barticle}
+\bauthor{\bsnm{Jia}, \binits{W.}},
+\bauthor{\bsnm{Xu}, \binits{V.}},
+\bauthor{\bsnm{Kuns}, \binits{K.}}, \betal:
+\batitle{Squeezing the quantum noise of a gravitational-wave detector below the
+  standard quantum limit}.
+\bjtitle{Science}
+\bvolume{385}(\bissue{6715}),
+\bfpage{1318}--\blpage{1321}
+(\byear{2024})
+\doiurl{10.1126/science.ado8069}
+\end{barticle}
+\endbibitem
+
+%%% 178
+\bibitem[\protect\citeauthoryear{Carr et~al.}{2013}]{carr2013nonequilibrium}
+\begin{barticle}
+\bauthor{\bsnm{Carr}, \binits{C.}},
+\bauthor{\bsnm{Ritter}, \binits{R.}},
+\bauthor{\bsnm{Wade}, \binits{C.G.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{Nonequilibrium phase transition in a dilute rydberg ensemble}.
+\bjtitle{Physical Review Letters}
+\bvolume{111}(\bissue{11}),
+\bfpage{113901}
+(\byear{2013})
+\doiurl{10.1103/physrevlett.111.113901}
+\end{barticle}
+\endbibitem
+
+%%% 179
+\bibitem[\protect\citeauthoryear{Weichman}{2025}]{weichman2025resonant}
+\begin{botherref}
+\oauthor{\bsnm{Weichman}, \binits{P.B.}}:
+Resonant optical bistability in support of enhanced Rydberg atom sensors.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2503.10911}
+\end{botherref}
+\endbibitem
+
+%%% 180
+\bibitem[\protect\citeauthoryear{Yang et~al.}{2025}]{yang2025local}
+\begin{barticle}
+\bauthor{\bsnm{Yang}, \binits{K.}},
+\bauthor{\bsnm{Lin}, \binits{Y.}},
+\bauthor{\bsnm{Ding}, \binits{Z.}},
+\bauthor{\bsnm{An}, \binits{Q.}},
+\bauthor{\bsnm{Sun}, \binits{Z.}},
+\bauthor{\bsnm{Fu}, \binits{Y.}}:
+\batitle{Local oscillator port-integrated resonators for sensitivity
+  enhancement of vhf band rydberg atomic heterodyne receivers}.
+\bjtitle{IEEE Transactions on Microwave Theory and Techniques}
+\bvolume{73}(\bissue{8}),
+\bfpage{5061}--\blpage{5070}
+(\byear{2025})
+\doiurl{10.1109/tmtt.2025.3528720}
+\end{barticle}
+\endbibitem
+
+%%% 181
+\bibitem[\protect\citeauthoryear{Hu et~al.}{2022}]{hu2022continuously}
+\begin{barticle}
+\bauthor{\bsnm{Hu}, \binits{J.}},
+\bauthor{\bsnm{Li}, \binits{H.}},
+\bauthor{\bsnm{Song}, \binits{R.}},
+\bauthor{\bsnm{Bai}, \binits{J.}},
+\bauthor{\bsnm{Jiao}, \binits{Y.}},
+\bauthor{\bsnm{Zhao}, \binits{J.}},
+\bauthor{\bsnm{Jia}, \binits{S.}}:
+\batitle{Continuously tunable radio frequency electrometry with rydberg atoms}.
+\bjtitle{Applied Physics Letters}
+\bvolume{121}(\bissue{1}),
+\bfpage{014002}
+(\byear{2022})
+\doiurl{10.1063/5.0086357}
+\end{barticle}
+\endbibitem
+
+%%% 182
+\bibitem[\protect\citeauthoryear{Fan et~al.}{2015}]{fan2015cell}
+\begin{barticle}
+\bauthor{\bsnm{Fan}, \binits{H.}},
+\bauthor{\bsnm{Kumar}, \binits{S.}},
+\bauthor{\bsnm{Sheng}, \binits{J.}},
+\bauthor{\bsnm{Shaffer}, \binits{J.P.}},
+\bauthor{\bsnm{Holloway}, \binits{C.L.}},
+\bauthor{\bsnm{Gordon}, \binits{J.A.}}:
+\batitle{Effect of vapor-cell geometry on rydberg-atom-based measurements of
+  radio-frequency electric fields}.
+\bjtitle{Physical Review Applied}
+\bvolume{4}(\bissue{4}),
+\bfpage{044015}
+(\byear{2015})
+\doiurl{10.1103/physrevapplied.4.044015}
+\end{barticle}
+\endbibitem
+
+%%% 183
+\bibitem[\protect\citeauthoryear{Ma et~al.}{2025}]{ma2025study}
+\begin{barticle}
+\bauthor{\bsnm{Ma}, \binits{K.}},
+\bauthor{\bsnm{Xiao}, \binits{D.}},
+\bauthor{\bsnm{Zhang}, \binits{H.}},
+\bauthor{\bsnm{Wang}, \binits{X.}},
+\bauthor{\bsnm{Wei}, \binits{X.}}:
+\batitle{Study on electric field shielding in sio2 and caf2 vapor cell for
+  rydberg atom electric field sensors}.
+\bjtitle{Journal of Physics D: Applied Physics}
+\bvolume{58}(\bissue{13}),
+\bfpage{135113}
+(\byear{2025})
+\doiurl{10.1088/1361-6463/adb04c}
+\end{barticle}
+\endbibitem
+
+%%% 184
+\bibitem[\protect\citeauthoryear{Sandidge and
+  Popovic}{2025}]{sandidge2025impact}
+\begin{bchapter}
+\bauthor{\bsnm{Sandidge}, \binits{G.}},
+\bauthor{\bsnm{Popovic}, \binits{Z.}}:
+\bctitle{Impact of rb condensation on resonant structures for microwave
+  rydberg-atom electrometers}.
+In: \bbtitle{2025 IEEE Radio and Wireless Symposium (RWS)},
+pp. \bfpage{45}--\blpage{47}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2025}).
+\doiurl{10.1109/rws62086.2025.10904838}
+\end{bchapter}
+\endbibitem
+
+%%% 185
+\bibitem[\protect\citeauthoryear{Ma et~al.}{2020}]{ma2020dc}
+\begin{barticle}
+\bauthor{\bsnm{Ma}, \binits{L.}},
+\bauthor{\bsnm{Paradis}, \binits{E.}},
+\bauthor{\bsnm{Raithel}, \binits{G.}}:
+\batitle{Dc electric fields in electrode-free glass vapor cell by
+  photoillumination}.
+\bjtitle{Optics Express}
+\bvolume{28}(\bissue{3}),
+\bfpage{3676}--\blpage{3685}
+(\byear{2020})
+\doiurl{10.1364/oe.380748}
+\end{barticle}
+\endbibitem
+
+%%% 186
+\bibitem[\protect\citeauthoryear{van~de Hulst}{1981}]{hulst1981light}
+\begin{bbook}
+\bauthor{\bsnm{Hulst}, \binits{H.C.}}:
+\bbtitle{Light Scattering by Small Particles}.
+\bsertitle{Dover Books on Physics}.
+\bpublisher{Dover Publications},
+\blocation{Mineola, NY}
+(\byear{1981})
+\end{bbook}
+\endbibitem
+
+%%% 187
+\bibitem[\protect\citeauthoryear{Westphal and
+  Sils}{1972}]{westphal1972dielectric}
+\begin{bbook}
+\bauthor{\bsnm{Westphal}, \binits{W.B.}},
+\bauthor{\bsnm{Sils}, \binits{A.}}:
+\bbtitle{Dielectric Constant and Loss Data}
+vol. \bseriesno{72}.
+\bpublisher{Air Force Materials Laboratory, Air Force Systems Command},
+  \blocation{???}
+(\byear{1972})
+\end{bbook}
+\endbibitem
+
+%%% 188
+\bibitem[\protect\citeauthoryear{Strom and Taylor}{1977}]{strom1977temperature}
+\begin{barticle}
+\bauthor{\bsnm{Strom}, \binits{U.}},
+\bauthor{\bsnm{Taylor}, \binits{P.C.}}:
+\batitle{Temperature and frequency dependences of the far-infrared and
+  microwave optical absorption in amorphous materials}.
+\bjtitle{Physical Review B}
+\bvolume{16}(\bissue{12}),
+\bfpage{5512}--\blpage{5522}
+(\byear{1977})
+\doiurl{10.1103/physrevb.16.5512}
+\end{barticle}
+\endbibitem
+
+%%% 189
+\bibitem[\protect\citeauthoryear{Pozar}{2012}]{Pozar:ME:Ch6}
+\begin{bchapter}
+\bauthor{\bsnm{Pozar}, \binits{D.M.}}:
+\bctitle{6}.
+\bbtitle{Microwave Resonators},
+\bedition{4}th edn.,
+pp. \bfpage{272}--\blpage{307}.
+\bpublisher{Wiley},
+\blocation{Hoboken, NJ}
+(\byear{2012})
+\end{bchapter}
+\endbibitem
+
+%%% 190
+\bibitem[\protect\citeauthoryear{Slobin}{2015}]{dsn70m_interfaces_2015}
+\begin{botherref}
+\oauthor{\bsnm{Slobin}, \binits{S.}}:
+70-m subnet telecommunications interfaces (dsn 810-005, module 101 rev. f).
+Technical report,
+Jet Propulsion Laboratory, NASA
+(2015).
+pp. 21–22.
+\url{https://deepspace.jpl.nasa.gov/dsndocs/810-005/101/101E.pdf}
+\end{botherref}
+\endbibitem
+
+%%% 191
+\bibitem[\protect\citeauthoryear{{European Space Agency}}{2013}]{esa_dsa3_2013}
+\begin{botherref}
+\oauthor{\bsnm{{European Space Agency}}}:
+Malargüe - dsa 3.
+Technical report,
+ESA ESTRACK Ground Operations
+(2013).
+System overview, X/Ka-band performance.
+\url{https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations/Malarguee_-_DSA_3}
+\end{botherref}
+\endbibitem
+
+%%% 192
+\bibitem[\protect\citeauthoryear{Kobayashi
+  et~al.}{2000}]{tokumaru_2000_halca_pasj}
+\begin{barticle}
+\bauthor{\bsnm{Kobayashi}, \binits{H.}},
+\bauthor{\bsnm{Wajima}, \binits{K.}},
+\bauthor{\bsnm{Hirabayashi}, \binits{H.}},
+\bauthor{\bsnm{Murata}, \binits{Y.}},
+\bauthor{\bsnm{Kawaguchi}, \binits{N.}},
+\bauthor{\bsnm{Kameno}, \binits{S.}},
+\bauthor{\bsnm{Shibata}, \binits{K.M.}},
+\bauthor{\bsnm{Fujisawa}, \binits{K.}},
+\bauthor{\bsnm{Inoue}, \binits{M.}},
+\bauthor{\bsnm{Hirosawa}, \binits{H.}}:
+\batitle{Halca’s onboard vlbi observing system}.
+\bjtitle{Publications of the Astronomical Society of Japan}
+\bvolume{52}(\bissue{6}),
+\bfpage{967}--\blpage{973}
+(\byear{2000})
+\doiurl{10.1093/pasj/52.6.967}
+\end{barticle}
+\endbibitem
+
+%%% 193
+\bibitem[\protect\citeauthoryear{Kardashev
+  et~al.}{2013}]{kardashev_2013_radioastron_ar}
+\begin{barticle}
+\bauthor{\bsnm{Kardashev}, \binits{N.S.}},
+\bauthor{\bsnm{Khartov}, \binits{V.V.}},
+\bauthor{\bsnm{Abramov}, \binits{V.V.}}, \betal:
+\batitle{“radioastron”-a telescope with a size of 300 000 km: Main
+  parameters and first observational results}.
+\bjtitle{Astronomy Reports}
+\bvolume{57}(\bissue{3}),
+\bfpage{153}--\blpage{194}
+(\byear{2013})
+\doiurl{10.1134/s1063772913030025}
+\end{barticle}
+\endbibitem
+
+%%% 194
+\bibitem[\protect\citeauthoryear{Piepmeier
+  et~al.}{2017}]{piepmeier_2017_smap_tgrs}
+\begin{barticle}
+\bauthor{\bsnm{Piepmeier}, \binits{J.R.}},
+\bauthor{\bsnm{Focardi}, \binits{P.}},
+\bauthor{\bsnm{Horgan}, \binits{K.A.}},
+\bauthor{\bsnm{Knuble}, \binits{J.}},
+\bauthor{\bsnm{Ehsan}, \binits{N.}},
+\bauthor{\bsnm{Lucey}, \binits{J.}},
+\bauthor{\bsnm{Brambora}, \binits{C.}},
+\bauthor{\bsnm{Brown}, \binits{P.R.}},
+\bauthor{\bsnm{Hoffman}, \binits{P.J.}},
+\bauthor{\bsnm{French}, \binits{R.T.}},
+\bauthor{\bsnm{Mikhaylov}, \binits{R.L.}},
+\bauthor{\bsnm{Kwack}, \binits{E.-Y.}},
+\bauthor{\bsnm{Slimko}, \binits{E.M.}},
+\bauthor{\bsnm{Dawson}, \binits{D.E.}},
+\bauthor{\bsnm{Hudson}, \binits{D.}},
+\bauthor{\bsnm{Peng}, \binits{J.}},
+\bauthor{\bsnm{Mohammed}, \binits{P.N.}},
+\bauthor{\bsnm{De~Amici}, \binits{G.}},
+\bauthor{\bsnm{Freedman}, \binits{A.P.}},
+\bauthor{\bsnm{Medeiros}, \binits{J.}},
+\bauthor{\bsnm{Sacks}, \binits{F.}},
+\bauthor{\bsnm{Estep}, \binits{R.}},
+\bauthor{\bsnm{Spencer}, \binits{M.W.}},
+\bauthor{\bsnm{Chen}, \binits{C.W.}},
+\bauthor{\bsnm{Wheeler}, \binits{K.B.}},
+\bauthor{\bsnm{Edelstein}, \binits{W.N.}},
+\bauthor{\bsnm{O’Neill}, \binits{P.E.}},
+\bauthor{\bsnm{Njoku}, \binits{E.G.}}:
+\batitle{Smap l-band microwave radiometer: Instrument design and first year on
+  orbit}.
+\bjtitle{IEEE Transactions on Geoscience and Remote Sensing}
+\bvolume{55}(\bissue{4}),
+\bfpage{1954}--\blpage{1966}
+(\byear{2017})
+\doiurl{10.1109/tgrs.2016.2631978}
+\end{barticle}
+\endbibitem
+
+%%% 195
+\bibitem[\protect\citeauthoryear{Le~Vine
+  et~al.}{2012}]{levine_2014_aquarius_rs}
+\begin{bchapter}
+\bauthor{\bsnm{Le~Vine}, \binits{D.M.}},
+\bauthor{\bsnm{Lagerloef}, \binits{G.S.E.}},
+\bauthor{\bsnm{Ruf}, \binits{C.}},
+\bauthor{\bsnm{Wentz}, \binits{F.}},
+\bauthor{\bsnm{Yueh}, \binits{S.}},
+\bauthor{\bsnm{Piepmeier}, \binits{J.}},
+\bauthor{\bsnm{Lindstrom}, \binits{E.}},
+\bauthor{\bsnm{Dinnat}, \binits{E.}}:
+\bctitle{Aquarius: The instrument and initial results}.
+In: \bbtitle{2012 12th Specialist Meeting on Microwave Radiometry and Remote
+  Sensing of the Environment (MicroRad)},
+pp. \bfpage{1}--\blpage{3}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2012}).
+\doiurl{10.1109/microrad.2012.6185226}
+\end{bchapter}
+\endbibitem
+
+%%% 196
+\bibitem[\protect\citeauthoryear{Martin-Neira
+  et~al.}{2010}]{font_2010_smos_tgrs}
+\begin{bchapter}
+\bauthor{\bsnm{Martin-Neira}, \binits{M.}},
+\bauthor{\bsnm{Corbella}, \binits{I.}},
+\bauthor{\bsnm{Torres}, \binits{F.}},
+\bauthor{\bsnm{Cabot}, \binits{F.}},
+\bauthor{\bsnm{Closa}, \binits{J.}},
+\bauthor{\bsnm{Kainulainen}, \binits{J.}},
+\bauthor{\bsnm{Castro}, \binits{R.}},
+\bauthor{\bsnm{Barbosa}, \binits{J.}},
+\bauthor{\bsnm{Gutierrez}, \binits{A.}},
+\bauthor{\bsnm{Martin-Porqueras}, \binits{F.}},
+\bauthor{\bsnm{Oliva}, \binits{R.}},
+\bauthor{\bsnm{Anterrieu}, \binits{E.}},
+\bauthor{\bsnm{Brown}, \binits{M.}},
+\bauthor{\bsnm{McMulan}, \binits{K.}}:
+\bctitle{Smos payload performance assessment}.
+In: \bbtitle{2010 IEEE International Geoscience and Remote Sensing Symposium},
+pp. \bfpage{3150}--\blpage{3153}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2010}).
+\doiurl{10.1109/igarss.2010.5649704}
+\end{bchapter}
+\endbibitem
+
+%%% 197
+\bibitem[\protect\citeauthoryear{{World Meteorological
+  Organization}}{2020}]{wmo_2020_tgrs_cosmic2}
+\begin{botherref}
+\oauthor{\bsnm{{World Meteorological Organization}}}:
+Tri-GNSS Radio Occultation System (TGRS) – COSMIC-2.
+WMO OSCAR/Space Instrument Database
+(2020).
+\url{https://space.oscar.wmo.int/instruments/view/tgrs_cosmic_2}
+\end{botherref}
+\endbibitem
+
+%%% 198
+\bibitem[\protect\citeauthoryear{Loiselet et~al.}{2000}]{eumetsat_2019_gras_pg}
+\begin{barticle}
+\bauthor{\bsnm{Loiselet}, \binits{M.}},
+\bauthor{\bsnm{Strieker}, \binits{N.}},
+\bauthor{\bsnm{Menard}, \binits{Y.}},
+\bauthor{\bsnm{Luntama}, \binits{J.-P.}}:
+\batitle{{GRAS—MetOp's GPS-based atmospheric sounder}}.
+\bjtitle{ESA Bulletin}
+\bvolume{102},
+\bfpage{38}--\blpage{44}
+(\byear{2000})
+\end{barticle}
+\endbibitem
+
+%%% 199
+\bibitem[\protect\citeauthoryear{Gelsthorpe}{2000}]{gelsthorpe_2000_ascat_tech}
+\begin{botherref}
+\oauthor{\bsnm{Gelsthorpe}, \binits{R.}}:
+Ascat technical note and instrument description.
+Technical report,
+European Space Agency
+(2000).
+pp. 1–5.
+\url{https://www.esa.int/esapub/bulletin/bullet102/Gelsthorpe102.pdf}
+\end{botherref}
+\endbibitem
+
+%%% 200
+\bibitem[\protect\citeauthoryear{{CNES} and
+  {NASA}}{2020}]{cnes_nasa_2020_jason3_handbook}
+\begin{botherref}
+\oauthor{\bsnm{{CNES}}},
+\oauthor{\bsnm{{NASA}}}:
+Jason-3 products handbook.
+Technical report,
+CNES/NASA
+(2020).
+\url{https://www.ncei.noaa.gov/sites/default/files/2021-01/Jason-3%20Products%20Handbook.pdf}
+\end{botherref}
+\endbibitem
+
+%%% 201
+\bibitem[\protect\citeauthoryear{(ESA)}{2024}]{ESA_eoportal_Sentinel1}
+\begin{botherref}
+\oauthor{\bsnm{(ESA)}, \binits{E.S.A.}}:
+Copernicus: Sentinel-1 -- Mission Overview.
+\url{https://www.eoportal.org/satellite-missions/copernicus-sentinel-1}.
+Active phased array antenna, 12.3 m × 0.84 m; centre frequency 5.405 GHz;
+  bandwidth up to 100 MHz
+(2024)
+\end{botherref}
+\endbibitem
+
+%%% 202
+\bibitem[\protect\citeauthoryear{Defence and
+  Space}{2015}]{Airbus2015_TerraSARX_ProductGuide}
+\begin{botherref}
+\oauthor{\bsnm{Defence}, \binits{A.}},
+\oauthor{\bsnm{Space}}:
+Terrasar-x image product guide, issue 2.1.
+Technical report,
+Airbus Defence and Space
+(2015).
+Antenna 4.8 m × 0.7 m; centre frequency 9.65 GHz; chirp bandwidth up to 300
+  MHz.
+\url{https://airbusus.com/wp-content/uploads/2020/06/r459_9_20171004_tsxx-airbusds-ma-0009_tsx-productguide_i2.01.pdf}
+\end{botherref}
+\endbibitem
+
+%%% 203
+\bibitem[\protect\citeauthoryear{Kim et~al.}{2014}]{kim_2014_atms_jgr}
+\begin{barticle}
+\bauthor{\bsnm{Kim}, \binits{E.}},
+\bauthor{\bsnm{Lyu}, \binits{C.J.}},
+\bauthor{\bsnm{Anderson}, \binits{K.}},
+\bauthor{\bsnm{Vincent~Leslie}, \binits{R.}},
+\bauthor{\bsnm{Blackwell}, \binits{W.J.}}:
+\batitle{S‐npp atms instrument prelaunch and on‐orbit performance
+  evaluation}.
+\bjtitle{Journal of Geophysical Research: Atmospheres}
+\bvolume{119}(\bissue{9}),
+\bfpage{5653}--\blpage{5670}
+(\byear{2014})
+\doiurl{10.1002/2013jd020483}
+\end{barticle}
+\endbibitem
+
+%%% 204
+\bibitem[\protect\citeauthoryear{Moradi et~al.}{2018}]{labrot_2003_mhs_tgrs}
+\begin{barticle}
+\bauthor{\bsnm{Moradi}, \binits{I.}},
+\bauthor{\bsnm{Beauchamp}, \binits{J.}},
+\bauthor{\bsnm{Ferraro}, \binits{R.}}:
+\batitle{Radiometric correction of observations from microwave humidity
+  sounders}.
+\bjtitle{Atmospheric Measurement Techniques}
+\bvolume{11}(\bissue{12}),
+\bfpage{6617}--\blpage{6626}
+(\byear{2018})
+\doiurl{10.5194/amt-11-6617-2018}
+\end{barticle}
+\endbibitem
+
+%%% 205
+\bibitem[\protect\citeauthoryear{Masuko
+  et~al.}{1997}]{masuko_1997_smiles_isstt}
+\begin{bchapter}
+\bauthor{\bsnm{Masuko}, \binits{H.}},
+\bauthor{\bsnm{Ochiai}, \binits{S.}},
+\bauthor{\bsnm{Irimajiri}, \binits{Y.}},
+\bauthor{\bsnm{Inatani}, \binits{J.}},
+\bauthor{\bsnm{Noguchi}, \binits{T.}},
+\bauthor{\bsnm{Iida}, \binits{Y.}},
+\bauthor{\bsnm{Ikeda}, \binits{N.}},
+\bauthor{\bsnm{Tanioka}, \binits{N.}}:
+\bctitle{A superconducting sub-millimeter wave limb emission sounder (smiles)
+  on the japanese experimental module (jem) of the space station for observing
+  trace gases in the middle atmosphere}.
+In: \bbtitle{Proceedings of the 8th International Symposium on Space Terahertz
+  Technology (ISSTT)},
+pp. \bfpage{505}--\blpage{517}
+(\byear{1997}).
+\bcomment{National Institute of Information and Communications Technology
+  (NICT). System noise temperature $<400$~K at 640~GHz; IF bandwidth
+  $\approx$4~GHz; mirror $D\approx0.4$~m.}
+\burl{https://www.nrao.edu/meetings/isstt/papers/1997/1997505517.pdf}
+\end{bchapter}
+\endbibitem
+
+%%% 206
+\bibitem[\protect\citeauthoryear{Frisk et~al.}{2003}]{frisk_2003_odin_aa}
+\begin{barticle}
+\bauthor{\bsnm{Frisk}, \binits{U.}},
+\bauthor{\bsnm{Hagström}, \binits{M.}},
+\bauthor{\bsnm{Ala-Laurinaho}, \binits{J.}}, \betal:
+\batitle{The odin satellite: I. radiometer design and test}.
+\bjtitle{Astronomy \& Astrophysics}
+\bvolume{402}(\bissue{3}),
+\bfpage{27}--\blpage{34}
+(\byear{2003})
+\doiurl{10.1051/0004-6361:20030335}
+\end{barticle}
+\endbibitem
+
+%%% 207
+\bibitem[\protect\citeauthoryear{Hansen et~al.}{2025}]{egusphere-2024-3648}
+\begin{barticle}
+\bauthor{\bsnm{Hansen}, \binits{P.B.}},
+\bauthor{\bsnm{Wienold}, \binits{M.}},
+\bauthor{\bsnm{H\"{u}bers}, \binits{H.-W.}}:
+\batitle{Feasibility of a space-borne terahertz heterodyne spectrometer for
+  atomic oxygen and temperature in the mesosphere and lower thermosphere}.
+\bjtitle{EGUsphere}
+(\byear{2025})
+\doiurl{10.5194/egusphere-2024-3648}
+\end{barticle}
+\endbibitem
+
+%%% 208
+\bibitem[\protect\citeauthoryear{Bennett
+  et~al.}{2003}]{bennett_2003_wmap_instrument_paper}
+\begin{barticle}
+\bauthor{\bsnm{Bennett}, \binits{C.L.}},
+\bauthor{\bsnm{Hill}, \binits{R.S.}},
+\bauthor{\bsnm{Hinshaw}, \binits{G.}},
+\bauthor{\bsnm{Nolta}, \binits{M.R.}},
+\bauthor{\bsnm{Odegard}, \binits{N.}},
+\bauthor{\bsnm{Page}, \binits{L.}},
+\bauthor{\bsnm{Spergel}, \binits{D.N.}},
+\bauthor{\bsnm{Weiland}, \binits{J.L.}},
+\bauthor{\bsnm{Wright}, \binits{E.L.}},
+\bauthor{\bsnm{Halpern}, \binits{M.}},
+\bauthor{\bsnm{Jarosik}, \binits{N.}},
+\bauthor{\bsnm{Kogut}, \binits{A.}},
+\bauthor{\bsnm{Limon}, \binits{M.}},
+\bauthor{\bsnm{Meyer}, \binits{S.S.}},
+\bauthor{\bsnm{Tucker}, \binits{G.S.}},
+\bauthor{\bsnm{Wollack}, \binits{E.}}:
+\batitle{First‐year wilkinson microwave anisotropy probe (wmap)*
+  observations: Foreground emission}.
+\bjtitle{The Astrophysical Journal Supplement Series}
+\bvolume{148}(\bissue{1}),
+\bfpage{97}--\blpage{117}
+(\byear{2003})
+\doiurl{10.1086/377252}
+\end{barticle}
+\endbibitem
+
+%%% 209
+\bibitem[\protect\citeauthoryear{Bersanelli
+  et~al.}{2010}]{bersanelli_2010_planck_lfi_aa}
+\begin{barticle}
+\bauthor{\bsnm{Bersanelli}, \binits{M.}},
+\bauthor{\bsnm{Mandolesi}, \binits{N.}},
+\bauthor{\bsnm{Butler}, \binits{R.C.}}, \betal:
+\batitle{Planck pre-launch status: Design and description of the low frequency
+  instrument}.
+\bjtitle{Astronomy and Astrophysics}
+\bvolume{520},
+\bfpage{4}
+(\byear{2010})
+\doiurl{10.1051/0004-6361/200912853}
+\end{barticle}
+\endbibitem
+
+\end{thebibliography}

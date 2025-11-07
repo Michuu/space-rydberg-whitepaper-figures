@@ -1,10 +1,48 @@
+#%%
 import numpy as np
 import scipy as sp
 import matplotlib.pyplot as plt
-from arc import *
+#from arc import *
+from adjustText import adjust_text
+import re
+#%%
+def parse_bbl(bbl_path):
+    """
+    Parse a .bbl file and return a dict mapping {bibkey: number}.
+    Supports both classic BibTeX (\bibitem{key})
+    and BibLaTeX (\bibitem[...]{key}) formats.
+    """
+    with open(bbl_path, "r", encoding="utf-8") as f:
+        content = f.read()
+    
+    # Match both forms:
+    #   \bibitem{key}
+    #   \bibitem[anything]{key}
+    pattern = r"\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}"
+    matches = re.findall(pattern, content)
 
+    # Map keys to numeric order
+    return {key.strip(): i + 1 for i, key in enumerate(matches)}
 
-Rb = Rubidium()
+def replace_refkeys_with_numbers(label, ref_map):
+    """
+    Replace [refkey] in label with [refnum] from ref_map.
+    Example: "13.9 GHz [borowka2024conversion]" → "13.9 GHz [39]"
+    """
+    def repl(match):
+        key = match.group(1).strip()
+        if key in ref_map:
+            return f"[{ref_map[key]}]"
+        else:
+            return f"[{key}]"  # leave unchanged if key not found
+
+    return re.sub(r"\[([^\]]+)\]", repl, label)
+
+ref_map = parse_bbl('output.bbl')
+#%%
+texts = []
+
+#Rb = Rubidium()
 h_pl = sp.constants.h
 c = sp.constants.c
 kB = sp.constants.Boltzmann
@@ -20,117 +58,146 @@ def T_n(f,NEF):
 def NEF_mu(f,NEF):
     return 1e6*NEF
 
-plt.rcParams.update({'font.size': 15})
-
-plt.figure(figsize=(10*np.sqrt(2),10/np.sqrt(2)))
-
-plt.plot(2023.8,NEF_mu(13.9e9,0.4e-6),'bo',label='Wave-mixing')
-plt.annotate('13.9 GHz',(2023.8,NEF_mu(13.918e9,0.4e-6)),size=9.5)
-
-
-plt.plot(2024.4,NEF_mu(10.2e9,1.58e-6),'go')
-plt.annotate('10.2 GHz',(2024.4,NEF_mu(10.22e9,1.58e-6)),size=9.5)
-
-plt.plot(2022,NEF_mu(10.68e9,1.25e-6),'go')
-plt.annotate('10.68 GHz',(2022,NEF_mu(10.68e9,1.25e-6)),size=9.5)
-
-plt.plot(2021.8,NEF_mu(17.04e9,3e-6),'go',label='Heterodyning')
-plt.annotate('17.04 GHz',(2021.8,NEF_mu(17.04e9,3e-6)),size=9.5)
-
-plt.plot(2019,NEF_mu(19.626e9,79e-6),'go')
-plt.annotate('19.6 GHz',(2019,NEF_mu(19.626e9,79e-6)),size=9.5)
-
-plt.plot(2017.4,NEF_mu(5.047e9,5e-6/1e-2),'yo',label='AT Splitting')
-plt.annotate('5.05 GHz',(2017.4,NEF_mu(5.047e9,5e-6/1e-2)),size=9.5)
-
-plt.plot(2020,NEF_mu(6.947e9,5.5e-6),'go')
-plt.annotate('6.95 GHz',(2020,NEF_mu(6.947e9,5.5e-6)),size=9.5)
-
-plt.plot(2024.1,NEF_mu(19.626e9,0.25*30e-6),'ro',label='Fluorescence')
-plt.annotate('19.6 GHz',(2024.1,NEF_mu(19.626e9,0.25*30e-6)),size=9.5)
-
-plt.plot(2017.4,NEF_mu(14e9,30e-6/1e-2),'yo')
-plt.annotate('14 GHz (2012)',(2017.4,NEF_mu(14e9,30e-6/1e-2)),size=9.5)
-
-plt.plot(2024.5,NEF_mu(338.7e9,2.88e-6/1e-2),'go')
-plt.annotate('339 GHz',(2024.5,NEF_mu(338.7e9,2.88e-6/1e-2)),size=9.5)
-
-plt.plot(2024.5,NEF_mu(10e9,10e-9/1e-2),'mo',label='Misc.')
-plt.annotate('10 GHz',(2024.5,NEF_mu(10e9,10e-9/1e-2)),size=9.5)
-
-plt.plot(2023.7,NEF_mu(96e9,7.9e-6),'go')
-plt.annotate('96 GHz',(2023.2,NEF_mu(96e9,7.9e-6)),size=9.5)
-
-plt.plot(2023.4,NEF_mu(7.6e9,5.1e-9/1e-2),'go')
-plt.annotate('7 GHz',(2023.5,NEF_mu(7.6e9,5.1e-9/1e-2)),size=9.5)
-
-plt.plot(2024 + 11/12,NEF_mu(36.9e9,10e-9/1e-2),'go')
-plt.annotate('36.9 GHz',(2024 + 11/12,NEF_mu(36.9e9,10e-9/1e-2)),size=9.5)
-
-plt.plot(2023 + 3/12,NEF_mu( 0.655e9,13e-6),'go')
-plt.annotate('655 MHz',(2023 + 3/12,NEF_mu( 0.655e9,13e-6)),size=9.5)
-
-plt.plot(2022 + 7/13,NEF_mu( 0.03e9,37.3e-6/1e-2),'co')
-plt.annotate('30 MHz',(2022 + 7/13,NEF_mu( 0.03e9,37.3e-6/1e-2)),size=9.5)
-
-plt.plot(2024 + 1/13,NEF_mu( 16.03e9,62e-9/1e-2),'go')
-plt.annotate('16.03 GHz',(2024 + 1/13,NEF_mu( 16.03e9,62e-9/1e-2)),size=9.5)
-
-plt.plot(2023 + 7/13,NEF_mu( 2.3e9,70e-6),'go')
-plt.annotate('2.3 GHz',(2023 + 7/13,NEF_mu(2.3e9,70e-6)),size=9.5)
-
-plt.plot(2020 + 5/13,NEF_mu(0.03e9,0.34e-3),'co',label='OR Stark')
-plt.annotate('1 kHz',(2020 + 5/13,NEF_mu( 0.03e9,0.34e-3)),size=9.5)
-
-plt.plot(2022+5/13,NEF_mu(1.3e9,5.5e-6),'go')
-plt.annotate('1.3 GHz',(2022+5/13,NEF_mu(1.3e9,5.5e-6)),size=9.5)
-
-plt.plot(2024+11/13,NEF_mu(1.3e9,1.71e-6),'co')
-plt.annotate('10.1 MHz',(2024+11/13,NEF_mu(1.3e9,1.71e-6)),size=9.5)
-
-plt.plot(2024+11/13,NEF_mu(109e9,1.25e-6/1e-2),'mo')
-plt.annotate('109 GHz',(2024+11/13,NEF_mu(109e9,1.25e-6/1e-2)),size=9.5)
-
-plt.plot(2025+3/13,NEF_mu(18.3e9,45e-9/1e-2),'mo')
-plt.annotate('10.7 GHz',(2025+3/13,NEF_mu(1.3e9,45e-9/1e-2)),size=9.5)
-
-
-# Noise temp ranges (in Kelvin) at different frequencies
-ranges = {
-    "3 GHz LNA": (30, 50),
-    "30 GHz LNA": (100, 200),
-    "100 GHz LNA": (300, 600)
-}
-freqs = {
-    "3 GHz LNA": 3e9,
-    "30 GHz LNA": 30e9,
-    "100 GHz LNA": 100e9
-}
-
 def NEF_Ryd(f, T):
     G=3/2
     return np.sqrt(8*np.pi*f**2/(sp.constants.epsilon_0*sp.constants.c**3*G))*np.sqrt(sp.constants.k*T)
 
-# Plot spans
-colors = ['lightblue', 'lightgreen', 'lightcoral']
-for (label, (Tmin, Tmax)), color in zip(ranges.items(), colors):
-    f = freqs[label]
-    ymin = NEF_Ryd(f, Tmin)*1e6
-    ymax = NEF_Ryd(f, Tmax)*1e6
-    plt.axhspan(ymin, ymax, facecolor=color, alpha=0.4, label=label)
+plt.rcParams.update({'font.size': 15})
 
-# Optional single reference lines at midpoints
-for label, (Tmin, Tmax) in ranges.items():
-    f = freqs[label]
-    ymid = NEF_Ryd(f, 0.5*(Tmin+Tmax))*1e6
-    plt.axhline(ymid, ls='--',alpha=0.4, color='grey')
+plt.figure(figsize=(11,5))
+
+import matplotlib.pyplot as plt
+
+# ======================
+# 1. Define Styling
+# ======================
+
+colors = {
+    "Wave-mixing":  (141/255, 160/255, 203/255),  # bluish
+    "Heterodyning": (102/255, 194/255, 165/255),  # greenish
+    "Fluorescence": (252/255, 141/255, 98/255),   # orange
+    "AT Splitting": (231/255, 212/255, 124/255),  # yellow
+    "OR Stark":     (220/255, 220/255, 220/255),  # grayish
+    "Misc.":        (0.6, 0.2, 0.6)               # purple-ish (custom)
+}
+
+markers = {
+    "Wave-mixing":  "o",
+    "Heterodyning": "o",
+    "Fluorescence": "o",
+    "AT Splitting": "o",
+    "OR Stark":     "o",
+    "Misc.":        "o",
+}
+
+# ======================
+# 2. Define Data
+# ======================
+
+data = {
+    "Wave-mixing": [
+        {"year": 2023.8, "freq": 13.9e9, "tau": 0.4e-6, "label": f"13.9 GHz [borowka2024conversion]"},
+    ],
+    "Heterodyning": [
+        {"year": 2024.4, "freq": 10.2e9, "tau": 1.58e-6, "label": "10.2 GHz [sandidge2024structures]"},
+        {"year": 2022.0, "freq": 10.68e9, "tau": 1.25e-6, "label": "10.68 GHz [cai2022sensitivity]"},
+        {"year": 2021.8, "freq": 17.04e9, "tau": 3e-6, "label": "17.04 GHz [prajapati2021enhancement]"},
+        {"year": 2019.0, "freq": 19.626e9, "tau": 79e-6, "label": "19.6 GHz [gordon2019weak]"},
+        {"year": 2020.0, "freq": 6.947e9, "tau": 5.5e-6, "label": "6.95 GHz [jing2020superhet]"},
+        {"year": 2023.7, "freq": 96e9, "tau": 7.9e-6, "label": "96 GHz [legaie2024mmwave]"},
+        {"year": 2023.4, "freq": 7.6e9, "tau": 5.1e-9/1e-2, "label": "7 GHz [cai2023sensitivity]"},
+        {"year": 2024 + 11/12, "freq": 36.9e9, "tau": 10e-9/1e-2, "label": "36.9 GHz [tu2024approaching]"},
+        {"year": 2023 + 3/12, "freq": 0.655e9, "tau": 13e-6, "label": "655 MHz [brown2023very]"},
+        {"year": 2022 + 7/13, "freq": 0.03e9, "tau": 37.3e-6/1e-2, "label": "30 MHz [liu2022highly]"},
+        {"year": 2024 + 1/13, "freq": 16.03e9, "tau": 62e-9/1e-2, "label": "16.03 GHz [yang2024highly]"},
+        {"year": 2023 + 7/13, "freq": 2.3e9, "tau": 70e-6, "label": "2.3 GHz [elgee2023satellite]"},
+        {"year": 2022 + 5/13, "freq": 1.3e9, "tau": 5.5e-6, "label": "1.3 GHz [holloway2022rydberg]"},
+    ],
+    "AT Splitting": [
+        {"year": 2017.4, "freq": 5.047e9, "tau": 5e-6/1e-2, "label": "5.05 GHz [kumar2017lockin]"},
+        {"year": 2017.4, "freq": 14e9, "tau": 30e-6/1e-2, "label": "14 GHz (2012) [sedlacek2012microwave]"},
+        {"year": 2024 + 11/13, "freq": 109e9, "tau": 1.25e-6/1e-2, "label": "109 GHz [bohaichuk2023three]"},
+        {"year": 2025 + 3/13, "freq": 18.3e9, "tau": 45e-9/1e-2, "label": "18.3 GHz [venu2025three]"},
+    ],
+    "Fluorescence": [
+        {"year": 2024.1, "freq": 19.626e9, "tau": 0.25*30e-6, "label": "19.6 GHz [prajapati2024fluorescence]"},
+    ],
+    "OR Stark": [
+        {"year": 2020 + 5/13, "freq": 0.03e9, "tau": 0.34e-3, "label": "1 kHz [jau2020vapor]"},
+    ],
+    "Misc.": [
+        {"year": 2024.5, "freq": 10e9, "tau": 10e-9/1e-2, "label": "10 GHz [romalis2024rades]"},
+    ]
+}
 
 
 
-
+# ======================
+# 4. Plot everything
+# ======================
 plt.xlabel('Publication Date (Year)')
-plt.xlim([2017,2027])
+plt.xlim([2017,2027.2])
+plt.ylim([1e-1,1e4])
 plt.yscale('log')
 plt.ylabel(r'Noise Equivalent Field (μVm$^{-1}/\sqrt{\rm Hz}$)')
+ax = plt.gca()
+
+for method, points in data.items():
+    color = colors[method]
+    marker = markers[method]
+    
+    for i, p in enumerate(points):
+        x = p["year"]
+        y = NEF_mu(p["freq"], p["tau"])
+        label = method if i == 0 else None  # label only once per group
+        c1=[c*0.7 for c in color]
+        c2=[1-0.6*(1-c) for c in color]
+        plt.plot(x, y, marker=marker, color=c1, markerfacecolor=c2, markersize=10, label=label if label else None)
+        t = ax.text(x, y, replace_refkeys_with_numbers(p["label"], ref_map), size=10,  bbox=dict(boxstyle='round',pad=0.09,facecolor=c2, alpha=0.2))
+        texts.append(t)
+
+# --- separate arrow for the (2012) point ---
+# find the entry that has "(2012)" in its label
+special_point = None
+special_color = None
+
+# find the entry that has "(2012)" in its label
+for method, points in data.items():
+    for p in points:
+        if "(2012)" in p.get("label", ""):
+            x = p["year"]
+            y = NEF_mu(p["freq"], p["tau"])   # use tau, not time
+            special_point = (x, y)
+            special_color = [c*0.7 for c in colors[method]] # color from colors dict
+            break
+    if special_point:
+        break
+
+# draw the arrow (in data coordinates), short and thicker
+if special_point:
+    x, y = special_point
+    delta_years = 0.3  # how far left the arrow goes (in years). adjust as needed
+    plt.annotate(
+        "",                      # no text, just the arrow
+        xy=(x-0.03, y),               # tail at the data point
+        xytext=(x - delta_years, y),  # head at x - delta_years (data coords)
+        textcoords="data",       # interpret xytext in data coordinates
+        arrowprops=dict(
+            arrowstyle="<-",     # arrowhead points left (toward axis)
+            color=special_color,
+            lw=2.5               # thicker arrow
+        ),
+        va="center"
+    )
+
+# add legend
 plt.legend(prop={'size': 10},loc=3)
-plt.show()
+
+#plt.tight_layout()
+
+# adjust text labels
+adjust_text(texts, arrowprops=dict(arrowstyle='->', color='grey', lw=0.8, alpha=0.5), expand=(1.3, 2.2), ax=ax)
+
+
+plt.savefig('Progress.pdf',transparent=True,dpi=600,bbox_inches='tight')
+# %%
