@@ -39,7 +39,7 @@ def replace_refkeys_with_numbers(label, ref_map):
     return re.sub(r"\[([^\]]+)\]", repl, label)
 
 ref_map = parse_bbl('output.bbl')
-#%%
+
 texts = []
 
 #Rb = Rubidium()
