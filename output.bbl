@@ -1,6 +1,6 @@
 %% BioMed_Central_Bib_Style_v1.01
 
-\begin{thebibliography}{209}
+\begin{thebibliography}{208}
 % BibTex style file: bmc-mathphys.bst (version 2.1), 2014-07-24
 \ifx \bisbn   \undefined \def \bisbn  #1{ISBN #1}\fi
 \ifx \binits  \undefined \def \binits#1{#1}\fi
@@ -1062,6 +1062,139 @@ pp. \bfpage{141}--\blpage{173}.
 \endbibitem
 
 %%% 56
+\bibitem[\protect\citeauthoryear{Mao et~al.}{2024}]{mao2024terahertz}
+\begin{barticle}
+\bauthor{\bsnm{Mao}, \binits{T.}},
+\bauthor{\bsnm{Zhang}, \binits{L.}},
+\bauthor{\bsnm{Xiao}, \binits{Z.}},
+\bauthor{\bsnm{Han}, \binits{Z.}},
+\bauthor{\bsnm{Xia}, \binits{X.-G.}}:
+\batitle{Terahertz-band near-space communications: From a physical-layer
+  perspective}.
+\bjtitle{IEEE Communications Magazine}
+\bvolume{62}(\bissue{2}),
+\bfpage{110}--\blpage{116}
+(\byear{2024})
+\doiurl{10.1109/mcom.004.2200429}
+\end{barticle}
+\endbibitem
+
+%%% 57
+\bibitem[\protect\citeauthoryear{Li et~al.}{2025}]{li2025terahertz}
+\begin{barticle}
+\bauthor{\bsnm{Li}, \binits{J.}},
+\bauthor{\bsnm{Deng}, \binits{X.}},
+\bauthor{\bsnm{Li}, \binits{Y.}},
+\bauthor{\bsnm{Hu}, \binits{J.}},
+\bauthor{\bsnm{Miao}, \binits{W.}},
+\bauthor{\bsnm{Lin}, \binits{C.}},
+\bauthor{\bsnm{Jiang}, \binits{J.}},
+\bauthor{\bsnm{Shi}, \binits{S.}}:
+\batitle{Terahertz science and technology in astronomy, telecommunications, and
+  biophysics}.
+\bjtitle{Research}
+\bvolume{8},
+\bfpage{0586}
+(\byear{2025})
+\doiurl{10.34133/research.0586}
+\end{barticle}
+\endbibitem
+
+%%% 58
+\bibitem[\protect\citeauthoryear{Kanhere and
+  Rappaport}{2021}]{kanhere2021position}
+\begin{bchapter}
+\bauthor{\bsnm{Kanhere}, \binits{O.}},
+\bauthor{\bsnm{Rappaport}, \binits{T.S.}}:
+\bctitle{Outdoor sub-thz position location and tracking using field
+  measurements at 142 ghz}.
+In: \bbtitle{ICC 2021 - IEEE International Conference on Communications},
+pp. \bfpage{1}--\blpage{6}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2021}).
+\doiurl{10.1109/icc42927.2021.9500482}
+\end{bchapter}
+\endbibitem
+
+%%% 59
+\bibitem[\protect\citeauthoryear{Lu et~al.}{2016}]{lu2016thzradar}
+\begin{bchapter}
+\bauthor{\bsnm{Lu}, \binits{Z.}},
+\bauthor{\bsnm{Liu}, \binits{X.}},
+\bauthor{\bsnm{Pan}, \binits{Y.}},
+\bauthor{\bsnm{Huang}, \binits{S.}},
+\bauthor{\bsnm{Chen}, \binits{L.}},
+\bauthor{\bsnm{Wang}, \binits{H.}}:
+\bctitle{Application of terahertz technology in cooperative detection of space
+  targets}.
+In: \bbtitle{2016 IEEE 9th UK-Europe-China Workshop on Millimetre Waves and
+  Terahertz Technologies (UCMMT)},
+pp. \bfpage{202}--\blpage{205}.
+\bpublisher{IEEE}, \blocation{???}
+(\byear{2016}).
+\doiurl{10.1109/ucmmt.2016.7874011}
+\end{bchapter}
+\endbibitem
+
+%%% 60
+\bibitem[\protect\citeauthoryear{Gué et~al.}{2023}]{gue2023darkmatter}
+\begin{barticle}
+\bauthor{\bsnm{Gué}, \binits{J.}},
+\bauthor{\bsnm{Hees}, \binits{A.}},
+\bauthor{\bsnm{Lodewyck}, \binits{J.}},
+\bauthor{\bsnm{Le~Targat}, \binits{R.}},
+\bauthor{\bsnm{Wolf}, \binits{P.}}:
+\batitle{Search for vector dark matter in microwave cavities with rydberg
+  atoms}.
+\bjtitle{Physical Review D}
+\bvolume{108}(\bissue{3}),
+\bfpage{035042}
+(\byear{2023})
+\doiurl{10.1103/physrevd.108.035042}
+\end{barticle}
+\endbibitem
+
+%%% 61
+\bibitem[\protect\citeauthoryear{Graham et~al.}{2024}]{graham2024axion}
+\begin{barticle}
+\bauthor{\bsnm{Graham}, \binits{E.}},
+\bauthor{\bsnm{Ghosh}, \binits{S.}},
+\bauthor{\bsnm{Zhu}, \binits{Y.}},
+\bauthor{\bsnm{Bai}, \binits{X.}},
+\bauthor{\bsnm{Cahn}, \binits{S.B.}},
+\bauthor{\bsnm{Durcan}, \binits{E.}},
+\bauthor{\bsnm{Jewell}, \binits{M.J.}},
+\bauthor{\bsnm{Speller}, \binits{D.H.}},
+\bauthor{\bsnm{Zacarias}, \binits{S.M.}},
+\bauthor{\bsnm{Zhou}, \binits{L.T.}},
+\bauthor{\bsnm{Maruyama}, \binits{R.H.}}:
+\batitle{Rydberg-atom-based single-photon detection for haloscope axion
+  searches}.
+\bjtitle{Physical Review D}
+\bvolume{109}(\bissue{3}),
+\bfpage{032009}
+(\byear{2024})
+\doiurl{10.1103/physrevd.109.032009}
+\end{barticle}
+\endbibitem
+
+%%% 62
+\bibitem[\protect\citeauthoryear{Engelhardt et~al.}{2024}]{engelhardt2024axion}
+\begin{barticle}
+\bauthor{\bsnm{Engelhardt}, \binits{G.}},
+\bauthor{\bsnm{Bhoonah}, \binits{A.}},
+\bauthor{\bsnm{Liu}, \binits{W.V.}}:
+\batitle{Detecting axion dark matter with rydberg atoms via induced electric
+  dipole transitions}.
+\bjtitle{Physical Review Research}
+\bvolume{6}(\bissue{2}),
+\bfpage{023017}
+(\byear{2024})
+\doiurl{10.1103/physrevresearch.6.023017}
+\end{barticle}
+\endbibitem
+
+%%% 63
 \bibitem[\protect\citeauthoryear{Abbott et~al.}{2016}]{abbott2016gravitation}
 \begin{barticle}
 \bauthor{\bsnm{Abbott}, \binits{B.P.}},
@@ -1076,34 +1209,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 57
-\bibitem[\protect\citeauthoryear{Akutsu et~al.}{2008}]{akutsu2008gravitation}
-\begin{barticle}
-\bauthor{\bsnm{Akutsu}, \binits{T.}},
-\bauthor{\bsnm{Kawamura}, \binits{S.}},
-\bauthor{\bsnm{Nishizawa}, \binits{A.}},
-\bauthor{\bsnm{Arai}, \binits{K.}},
-\bauthor{\bsnm{Yamamoto}, \binits{K.}},
-\bauthor{\bsnm{Tatsumi}, \binits{D.}},
-\bauthor{\bsnm{Nagano}, \binits{S.}},
-\bauthor{\bsnm{Nishida}, \binits{E.}},
-\bauthor{\bsnm{Chiba}, \binits{T.}},
-\bauthor{\bsnm{Takahashi}, \binits{R.}},
-\bauthor{\bsnm{Sugiyama}, \binits{N.}},
-\bauthor{\bsnm{Fukushima}, \binits{M.}},
-\bauthor{\bsnm{Yamazaki}, \binits{T.}},
-\bauthor{\bsnm{Fujimoto}, \binits{M.-K.}}:
-\batitle{Search for a stochastic background of 100-mhz gravitational waves with
-  laser interferometers}.
-\bjtitle{Physical Review Letters}
-\bvolume{101}(\bissue{10}),
-\bfpage{101101}
-(\byear{2008})
-\doiurl{10.1103/physrevlett.101.101101}
-\end{barticle}
-\endbibitem
-
-%%% 58
+%%% 64
 \bibitem[\protect\citeauthoryear{Abbott et~al.}{2020}]{abbott2018gravitation}
 \begin{barticle}
 \bauthor{\bsnm{Abbott}, \binits{B.P.}},
@@ -1119,7 +1225,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 59
+%%% 65
 \bibitem[\protect\citeauthoryear{Amaro-Seoane
   et~al.}{2023}]{amaro2017laserantenna}
 \begin{barticle}
@@ -1135,7 +1241,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 60
+%%% 66
 \bibitem[\protect\citeauthoryear{Yagi and Seto}{2011}]{yagi2011neutron}
 \begin{barticle}
 \bauthor{\bsnm{Yagi}, \binits{K.}},
@@ -1151,7 +1257,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 61
+%%% 67
 \bibitem[\protect\citeauthoryear{Agazie et~al.}{2023}]{agazie2023nanograv}
 \begin{barticle}
 \bauthor{\bsnm{Agazie}, \binits{G.}},
@@ -1167,7 +1273,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 62
+%%% 68
 \bibitem[\protect\citeauthoryear{Reardon et~al.}{2023}]{reardon2023gravitation}
 \begin{barticle}
 \bauthor{\bsnm{Reardon}, \binits{D.J.}},
@@ -1209,7 +1315,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 63
+%%% 69
 \bibitem[\protect\citeauthoryear{Jau and Carter}{2020}]{jau2020vapor}
 \begin{barticle}
 \bauthor{\bsnm{Jau}, \binits{Y.-Y.}},
@@ -1224,7 +1330,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 64
+%%% 70
 \bibitem[\protect\citeauthoryear{Li et~al.}{2023}]{li2023super}
 \begin{barticle}
 \bauthor{\bsnm{Li}, \binits{L.}},
@@ -1244,7 +1350,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 65
+%%% 71
 \bibitem[\protect\citeauthoryear{Chen et~al.}{2022}]{chen2022terahertz}
 \begin{barticle}
 \bauthor{\bsnm{Chen}, \binits{S.}},
@@ -1264,7 +1370,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 66
+%%% 72
 \bibitem[\protect\citeauthoryear{Jing et~al.}{2020}]{jing2020superhet}
 \begin{barticle}
 \bauthor{\bsnm{Jing}, \binits{M.}},
@@ -1284,7 +1390,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 67
+%%% 73
 \bibitem[\protect\citeauthoryear{Kanno et~al.}{2025}]{kanno2025gravitation}
 \begin{barticle}
 \bauthor{\bsnm{Kanno}, \binits{S.}},
@@ -1299,140 +1405,7 @@ pp. \bfpage{141}--\blpage{173}.
 \end{barticle}
 \endbibitem
 
-%%% 68
-\bibitem[\protect\citeauthoryear{Mao et~al.}{2024}]{mao2024terahertz}
-\begin{barticle}
-\bauthor{\bsnm{Mao}, \binits{T.}},
-\bauthor{\bsnm{Zhang}, \binits{L.}},
-\bauthor{\bsnm{Xiao}, \binits{Z.}},
-\bauthor{\bsnm{Han}, \binits{Z.}},
-\bauthor{\bsnm{Xia}, \binits{X.-G.}}:
-\batitle{Terahertz-band near-space communications: From a physical-layer
-  perspective}.
-\bjtitle{IEEE Communications Magazine}
-\bvolume{62}(\bissue{2}),
-\bfpage{110}--\blpage{116}
-(\byear{2024})
-\doiurl{10.1109/mcom.004.2200429}
-\end{barticle}
-\endbibitem
-
-%%% 69
-\bibitem[\protect\citeauthoryear{Li et~al.}{2025}]{li2025terahertz}
-\begin{barticle}
-\bauthor{\bsnm{Li}, \binits{J.}},
-\bauthor{\bsnm{Deng}, \binits{X.}},
-\bauthor{\bsnm{Li}, \binits{Y.}},
-\bauthor{\bsnm{Hu}, \binits{J.}},
-\bauthor{\bsnm{Miao}, \binits{W.}},
-\bauthor{\bsnm{Lin}, \binits{C.}},
-\bauthor{\bsnm{Jiang}, \binits{J.}},
-\bauthor{\bsnm{Shi}, \binits{S.}}:
-\batitle{Terahertz science and technology in astronomy, telecommunications, and
-  biophysics}.
-\bjtitle{Research}
-\bvolume{8},
-\bfpage{0586}
-(\byear{2025})
-\doiurl{10.34133/research.0586}
-\end{barticle}
-\endbibitem
-
-%%% 70
-\bibitem[\protect\citeauthoryear{Kanhere and
-  Rappaport}{2021}]{kanhere2021position}
-\begin{bchapter}
-\bauthor{\bsnm{Kanhere}, \binits{O.}},
-\bauthor{\bsnm{Rappaport}, \binits{T.S.}}:
-\bctitle{Outdoor sub-thz position location and tracking using field
-  measurements at 142 ghz}.
-In: \bbtitle{ICC 2021 - IEEE International Conference on Communications},
-pp. \bfpage{1}--\blpage{6}.
-\bpublisher{IEEE}, \blocation{???}
-(\byear{2021}).
-\doiurl{10.1109/icc42927.2021.9500482}
-\end{bchapter}
-\endbibitem
-
-%%% 71
-\bibitem[\protect\citeauthoryear{Lu et~al.}{2016}]{lu2016thzradar}
-\begin{bchapter}
-\bauthor{\bsnm{Lu}, \binits{Z.}},
-\bauthor{\bsnm{Liu}, \binits{X.}},
-\bauthor{\bsnm{Pan}, \binits{Y.}},
-\bauthor{\bsnm{Huang}, \binits{S.}},
-\bauthor{\bsnm{Chen}, \binits{L.}},
-\bauthor{\bsnm{Wang}, \binits{H.}}:
-\bctitle{Application of terahertz technology in cooperative detection of space
-  targets}.
-In: \bbtitle{2016 IEEE 9th UK-Europe-China Workshop on Millimetre Waves and
-  Terahertz Technologies (UCMMT)},
-pp. \bfpage{202}--\blpage{205}.
-\bpublisher{IEEE}, \blocation{???}
-(\byear{2016}).
-\doiurl{10.1109/ucmmt.2016.7874011}
-\end{bchapter}
-\endbibitem
-
-%%% 72
-\bibitem[\protect\citeauthoryear{Gué et~al.}{2023}]{gue2023darkmatter}
-\begin{barticle}
-\bauthor{\bsnm{Gué}, \binits{J.}},
-\bauthor{\bsnm{Hees}, \binits{A.}},
-\bauthor{\bsnm{Lodewyck}, \binits{J.}},
-\bauthor{\bsnm{Le~Targat}, \binits{R.}},
-\bauthor{\bsnm{Wolf}, \binits{P.}}:
-\batitle{Search for vector dark matter in microwave cavities with rydberg
-  atoms}.
-\bjtitle{Physical Review D}
-\bvolume{108}(\bissue{3}),
-\bfpage{035042}
-(\byear{2023})
-\doiurl{10.1103/physrevd.108.035042}
-\end{barticle}
-\endbibitem
-
-%%% 73
-\bibitem[\protect\citeauthoryear{Graham et~al.}{2024}]{graham2024axion}
-\begin{barticle}
-\bauthor{\bsnm{Graham}, \binits{E.}},
-\bauthor{\bsnm{Ghosh}, \binits{S.}},
-\bauthor{\bsnm{Zhu}, \binits{Y.}},
-\bauthor{\bsnm{Bai}, \binits{X.}},
-\bauthor{\bsnm{Cahn}, \binits{S.B.}},
-\bauthor{\bsnm{Durcan}, \binits{E.}},
-\bauthor{\bsnm{Jewell}, \binits{M.J.}},
-\bauthor{\bsnm{Speller}, \binits{D.H.}},
-\bauthor{\bsnm{Zacarias}, \binits{S.M.}},
-\bauthor{\bsnm{Zhou}, \binits{L.T.}},
-\bauthor{\bsnm{Maruyama}, \binits{R.H.}}:
-\batitle{Rydberg-atom-based single-photon detection for haloscope axion
-  searches}.
-\bjtitle{Physical Review D}
-\bvolume{109}(\bissue{3}),
-\bfpage{032009}
-(\byear{2024})
-\doiurl{10.1103/physrevd.109.032009}
-\end{barticle}
-\endbibitem
-
 %%% 74
-\bibitem[\protect\citeauthoryear{Engelhardt et~al.}{2024}]{engelhardt2024axion}
-\begin{barticle}
-\bauthor{\bsnm{Engelhardt}, \binits{G.}},
-\bauthor{\bsnm{Bhoonah}, \binits{A.}},
-\bauthor{\bsnm{Liu}, \binits{W.V.}}:
-\batitle{Detecting axion dark matter with rydberg atoms via induced electric
-  dipole transitions}.
-\bjtitle{Physical Review Research}
-\bvolume{6}(\bissue{2}),
-\bfpage{023017}
-(\byear{2024})
-\doiurl{10.1103/physrevresearch.6.023017}
-\end{barticle}
-\endbibitem
-
-%%% 75
 \bibitem[\protect\citeauthoryear{Šibalić et~al.}{2017}]{sibalic2017arc}
 \begin{barticle}
 \bauthor{\bsnm{Šibalić}, \binits{N.}},
@@ -1449,7 +1422,7 @@ pp. \bfpage{202}--\blpage{205}.
 \end{barticle}
 \endbibitem
 
-%%% 76
+%%% 75
 \bibitem[\protect\citeauthoryear{Fan et~al.}{2015}]{fan2015rfsensing}
 \begin{barticle}
 \bauthor{\bsnm{Fan}, \binits{H.}},
@@ -1467,7 +1440,7 @@ pp. \bfpage{202}--\blpage{205}.
 \end{barticle}
 \endbibitem
 
-%%% 77
+%%% 76
 \bibitem[\protect\citeauthoryear{L\"{o}w et~al.}{2012}]{low2012guide}
 \begin{barticle}
 \bauthor{\bsnm{L\"{o}w}, \binits{R.}},
@@ -1487,7 +1460,7 @@ pp. \bfpage{202}--\blpage{205}.
 \end{barticle}
 \endbibitem
 
-%%% 78
+%%% 77
 \bibitem[\protect\citeauthoryear{Romalis et~al.}{2024}]{romalis2024rades}
 \begin{botherref}
 \oauthor{\bsnm{Romalis}, \binits{M.V.}},
@@ -1501,7 +1474,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 79
+%%% 78
 \bibitem[\protect\citeauthoryear{Downes et~al.}{2020}]{downes2020imaging}
 \begin{barticle}
 \bauthor{\bsnm{Downes}, \binits{L.A.}},
@@ -1520,7 +1493,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 80
+%%% 79
 \bibitem[\protect\citeauthoryear{Wade et~al.}{2016}]{wade2016imaging}
 \begin{barticle}
 \bauthor{\bsnm{Wade}, \binits{C.G.}},
@@ -1539,7 +1512,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 81
+%%% 80
 \bibitem[\protect\citeauthoryear{Sedlacek et~al.}{2012}]{sedlacek2012microwave}
 \begin{barticle}
 \bauthor{\bsnm{Sedlacek}, \binits{J.A.}},
@@ -1558,7 +1531,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 82
+%%% 81
 \bibitem[\protect\citeauthoryear{Sedlacek
   et~al.}{2013}]{sedlacek2013polarization}
 \begin{barticle}
@@ -1576,7 +1549,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 83
+%%% 82
 \bibitem[\protect\citeauthoryear{Fan et~al.}{2014}]{fan2014subwavelength}
 \begin{barticle}
 \bauthor{\bsnm{Fan}, \binits{H.Q.}},
@@ -1594,7 +1567,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 84
+%%% 83
 \bibitem[\protect\citeauthoryear{Holloway et~al.}{2014}]{holloway2014sub}
 \begin{barticle}
 \bauthor{\bsnm{Holloway}, \binits{C.L.}},
@@ -1614,7 +1587,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 85
+%%% 84
 \bibitem[\protect\citeauthoryear{Simons et~al.}{2016}]{simons2016detuning}
 \begin{barticle}
 \bauthor{\bsnm{Simons}, \binits{M.T.}},
@@ -1634,7 +1607,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 86
+%%% 85
 \bibitem[\protect\citeauthoryear{Jiao et~al.}{2016}]{jiao2016spectroscopy}
 \begin{barticle}
 \bauthor{\bsnm{Jiao}, \binits{Y.}},
@@ -1654,7 +1627,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 87
+%%% 86
 \bibitem[\protect\citeauthoryear{Krokosz et~al.}{2025}]{krokosz2025comb}
 \begin{botherref}
 \oauthor{\bsnm{Krokosz}, \binits{W.}},
@@ -1671,7 +1644,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 88
+%%% 87
 \bibitem[\protect\citeauthoryear{Gordon et~al.}{2019}]{gordon2019weak}
 \begin{barticle}
 \bauthor{\bsnm{Gordon}, \binits{J.A.}},
@@ -1688,7 +1661,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 89
+%%% 88
 \bibitem[\protect\citeauthoryear{Simons et~al.}{2019}]{simons2019rydberg}
 \begin{barticle}
 \bauthor{\bsnm{Simons}, \binits{M.T.}},
@@ -1705,7 +1678,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 90
+%%% 89
 \bibitem[\protect\citeauthoryear{Yao et~al.}{2022}]{yao2022detuned}
 \begin{barticle}
 \bauthor{\bsnm{Yao}, \binits{J.}},
@@ -1724,7 +1697,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 91
+%%% 90
 \bibitem[\protect\citeauthoryear{Gallagher and
   Cooke}{1979}]{gallagher1979interactions}
 \begin{barticle}
@@ -1739,7 +1712,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 92
+%%% 91
 \bibitem[\protect\citeauthoryear{Figger et~al.}{1980}]{figger1980photon}
 \begin{barticle}
 \bauthor{\bsnm{Figger}, \binits{H.}},
@@ -1755,7 +1728,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 93
+%%% 92
 \bibitem[\protect\citeauthoryear{Agarwal}{1984}]{agarwal1984vacuum}
 \begin{barticle}
 \bauthor{\bsnm{Agarwal}, \binits{G.S.}}:
@@ -1769,7 +1742,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 94
+%%% 93
 \bibitem[\protect\citeauthoryear{Haroche}{2013}]{haroche2013nobel}
 \begin{barticle}
 \bauthor{\bsnm{Haroche}, \binits{S.}}:
@@ -1783,7 +1756,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 95
+%%% 94
 \bibitem[\protect\citeauthoryear{Downes et~al.}{2022}]{downes2022rapid}
 \begin{barticle}
 \bauthor{\bsnm{Downes}, \binits{L.A.}},
@@ -1800,7 +1773,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 96
+%%% 95
 \bibitem[\protect\citeauthoryear{Downes et~al.}{2023}]{downes2023practical}
 \begin{barticle}
 \bauthor{\bsnm{Downes}, \binits{L.A.}},
@@ -1815,7 +1788,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 97
+%%% 96
 \bibitem[\protect\citeauthoryear{Li et~al.}{2024}]{li2024dual}
 \begin{barticle}
 \bauthor{\bsnm{Li}, \binits{X.}},
@@ -1838,7 +1811,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 98
+%%% 97
 \bibitem[\protect\citeauthoryear{Prajapati
   et~al.}{2024}]{prajapati2024fluorescence}
 \begin{barticle}
@@ -1864,7 +1837,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 99
+%%% 98
 \bibitem[\protect\citeauthoryear{Holloway et~al.}{2014}]{holloway2014broadband}
 \begin{barticle}
 \bauthor{\bsnm{Holloway}, \binits{C.L.}},
@@ -1885,7 +1858,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 100
+%%% 99
 \bibitem[\protect\citeauthoryear{Boller et~al.}{1991}]{boller1991eit}
 \begin{barticle}
 \bauthor{\bsnm{Boller}, \binits{K.-J.}},
@@ -1900,7 +1873,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 101
+%%% 100
 \bibitem[\protect\citeauthoryear{Mohapatra
   et~al.}{2007}]{mohapatra2007coherent}
 \begin{barticle}
@@ -1917,7 +1890,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 102
+%%% 101
 \bibitem[\protect\citeauthoryear{Borówka et~al.}{2024}]{borowka2024automotive}
 \begin{barticle}
 \bauthor{\bsnm{Borówka}, \binits{S.}},
@@ -1935,7 +1908,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 103
+%%% 102
 \bibitem[\protect\citeauthoryear{Anderson
   et~al.}{2014}]{anderson2014multiphoton}
 \begin{barticle}
@@ -1956,7 +1929,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 104
+%%% 103
 \bibitem[\protect\citeauthoryear{Anderson and
   Raithel}{2017}]{anderson2017highintensity}
 \begin{barticle}
@@ -1972,7 +1945,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 105
+%%% 104
 \bibitem[\protect\citeauthoryear{Xue et~al.}{2021}]{xue2021twophoton}
 \begin{barticle}
 \bauthor{\bsnm{Xue}, \binits{Y.}},
@@ -1988,7 +1961,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 106
+%%% 105
 \bibitem[\protect\citeauthoryear{Kumar et~al.}{2017}]{kumar2017lockin}
 \begin{barticle}
 \bauthor{\bsnm{Kumar}, \binits{S.}},
@@ -2006,7 +1979,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 107
+%%% 106
 \bibitem[\protect\citeauthoryear{Bohaichuk et~al.}{2023}]{bohaichuk2023three}
 \begin{barticle}
 \bauthor{\bsnm{Bohaichuk}, \binits{S.M.}},
@@ -2027,7 +2000,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 108
+%%% 107
 \bibitem[\protect\citeauthoryear{Glick et~al.}{2025}]{glick2025warm}
 \begin{botherref}
 \oauthor{\bsnm{Glick}, \binits{J.}},
@@ -2044,7 +2017,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 109
+%%% 108
 \bibitem[\protect\citeauthoryear{Borówka et~al.}{2022}]{borowka2022mod}
 \begin{barticle}
 \bauthor{\bsnm{Borówka}, \binits{S.}},
@@ -2061,7 +2034,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 110
+%%% 109
 \bibitem[\protect\citeauthoryear{Anderson et~al.}{2018}]{anderson2018resonant}
 \begin{barticle}
 \bauthor{\bsnm{Anderson}, \binits{D.A.}},
@@ -2077,7 +2050,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 111
+%%% 110
 \bibitem[\protect\citeauthoryear{Mohapatra et~al.}{2008}]{mohapatra2008giant}
 \begin{barticle}
 \bauthor{\bsnm{Mohapatra}, \binits{A.K.}},
@@ -2094,7 +2067,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 112
+%%% 111
 \bibitem[\protect\citeauthoryear{Anderson
   et~al.}{2014}]{anderson2014photoassociation}
 \begin{barticle}
@@ -2110,7 +2083,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 113
+%%% 112
 \bibitem[\protect\citeauthoryear{Liu et~al.}{2022}]{liu2022highly}
 \begin{barticle}
 \bauthor{\bsnm{Liu}, \binits{B.}},
@@ -2132,7 +2105,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 114
+%%% 113
 \bibitem[\protect\citeauthoryear{Paradis et~al.}{2019}]{paradis2019atomic}
 \begin{barticle}
 \bauthor{\bsnm{Paradis}, \binits{E.}},
@@ -2148,7 +2121,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 115
+%%% 114
 \bibitem[\protect\citeauthoryear{Han et~al.}{2018}]{han2018coherent}
 \begin{barticle}
 \bauthor{\bsnm{Han}, \binits{J.}},
@@ -2167,7 +2140,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 116
+%%% 115
 \bibitem[\protect\citeauthoryear{Vogt et~al.}{2019}]{vogt2019efficient}
 \begin{barticle}
 \bauthor{\bsnm{Vogt}, \binits{T.}},
@@ -2186,7 +2159,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 117
+%%% 116
 \bibitem[\protect\citeauthoryear{Kumar et~al.}{2023}]{kumar2023quantum}
 \begin{barticle}
 \bauthor{\bsnm{Kumar}, \binits{A.}},
@@ -2206,7 +2179,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 118
+%%% 117
 \bibitem[\protect\citeauthoryear{Li et~al.}{2024}]{li2024conversion}
 \begin{barticle}
 \bauthor{\bsnm{Li}, \binits{D.}},
@@ -2225,7 +2198,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 119
+%%% 118
 \bibitem[\protect\citeauthoryear{Wang et~al.}{2023}]{wang2023polarisation}
 \begin{barticle}
 \bauthor{\bsnm{Wang}, \binits{Y.}},
@@ -2250,7 +2223,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 120
+%%% 119
 \bibitem[\protect\citeauthoryear{Anderson
   et~al.}{2022}]{anderson2022interferometer}
 \begin{barticle}
@@ -2269,7 +2242,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 121
+%%% 120
 \bibitem[\protect\citeauthoryear{Berweger et~al.}{2023}]{berweger2023loop}
 \begin{barticle}
 \bauthor{\bsnm{Berweger}, \binits{S.}},
@@ -2290,7 +2263,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 122
+%%% 121
 \bibitem[\protect\citeauthoryear{Borówka et~al.}{2025}]{borowka2024alloptical}
 \begin{barticle}
 \bauthor{\bsnm{Borówka}, \binits{S.}},
@@ -2307,7 +2280,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 123
+%%% 122
 \bibitem[\protect\citeauthoryear{Schmidt et~al.}{2025}]{schmidt2025alloptical}
 \begin{barticle}
 \bauthor{\bsnm{Schmidt}, \binits{M.}},
@@ -2326,7 +2299,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 124
+%%% 123
 \bibitem[\protect\citeauthoryear{Zhou et~al.}{2023}]{zhou2023improving}
 \begin{barticle}
 \bauthor{\bsnm{Zhou}, \binits{F.}},
@@ -2347,7 +2320,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 125
+%%% 124
 \bibitem[\protect\citeauthoryear{Zhou et~al.}{2022}]{zhou2022effect}
 \begin{barticle}
 \bauthor{\bsnm{Zhou}, \binits{F.}},
@@ -2372,7 +2345,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 126
+%%% 125
 \bibitem[\protect\citeauthoryear{Jamieson et~al.}{2025}]{jamieson2025uhf}
 \begin{botherref}
 \oauthor{\bsnm{Jamieson}, \binits{M.J.}},
@@ -2389,7 +2362,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 127
+%%% 126
 \bibitem[\protect\citeauthoryear{Duverger et~al.}{2024}]{duverger2024metrology}
 \begin{barticle}
 \bauthor{\bsnm{Duverger}, \binits{R.}},
@@ -2412,7 +2385,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 128
+%%% 127
 \bibitem[\protect\citeauthoryear{Liao et~al.}{2020}]{liao2020electrometry}
 \begin{barticle}
 \bauthor{\bsnm{Liao}, \binits{K.-Y.}},
@@ -2434,7 +2407,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 129
+%%% 128
 \bibitem[\protect\citeauthoryear{Tu et~al.}{2024}]{tu2024approaching}
 \begin{barticle}
 \bauthor{\bsnm{Tu}, \binits{H.-T.}},
@@ -2457,7 +2430,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 130
+%%% 129
 \bibitem[\protect\citeauthoryear{Santamaria-Botello
   et~al.}{2022}]{santamaria2022comparison}
 \begin{botherref}
@@ -2473,7 +2446,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 131
+%%% 130
 \bibitem[\protect\citeauthoryear{Weichman}{2024}]{weichman2024doppler}
 \begin{barticle}
 \bauthor{\bsnm{Weichman}, \binits{P.B.}}:
@@ -2487,7 +2460,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 132
+%%% 131
 \bibitem[\protect\citeauthoryear{Kitching et~al.}{2011}]{kitching2011atomic}
 \begin{barticle}
 \bauthor{\bsnm{Kitching}, \binits{J.}},
@@ -2502,7 +2475,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 133
+%%% 132
 \bibitem[\protect\citeauthoryear{Bussey et~al.}{2022}]{bussey2022shotnoise}
 \begin{barticle}
 \bauthor{\bsnm{Bussey}, \binits{L.W.}},
@@ -2520,7 +2493,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 134
+%%% 133
 \bibitem[\protect\citeauthoryear{Fabricant et~al.}{2023}]{fabricant2023build}
 \begin{barticle}
 \bauthor{\bsnm{Fabricant}, \binits{A.}},
@@ -2535,7 +2508,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 135
+%%% 134
 \bibitem[\protect\citeauthoryear{Haus}{2000}]{haus2000electromagnetic}
 \begin{bbook}
 \bauthor{\bsnm{Haus}, \binits{H.A.}}:
@@ -2546,7 +2519,7 @@ arXiv preprint
 \end{bbook}
 \endbibitem
 
-%%% 136
+%%% 135
 \bibitem[\protect\citeauthoryear{Prajapati
   et~al.}{2023}]{prajapati2023comparison}
 \begin{barticle}
@@ -2570,7 +2543,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 137
+%%% 136
 \bibitem[\protect\citeauthoryear{Yang et~al.}{2024}]{yang2024noise}
 \begin{barticle}
 \bauthor{\bsnm{Yang}, \binits{B.}},
@@ -2591,7 +2564,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 138
+%%% 137
 \bibitem[\protect\citeauthoryear{Aoki and Mitsui}{2016}]{aoki2016random}
 \begin{barticle}
 \bauthor{\bsnm{Aoki}, \binits{K.}},
@@ -2606,7 +2579,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 139
+%%% 138
 \bibitem[\protect\citeauthoryear{Micalizio
   et~al.}{2020}]{micalizio2020brownian}
 \begin{barticle}
@@ -2624,7 +2597,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 140
+%%% 139
 \bibitem[\protect\citeauthoryear{Wang et~al.}{2023}]{wang2023noise}
 \begin{barticle}
 \bauthor{\bsnm{Wang}, \binits{Z.}},
@@ -2645,7 +2618,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 141
+%%% 140
 \bibitem[\protect\citeauthoryear{Zhu and Dai}{2025}]{zhu2025general}
 \begin{botherref}
 \oauthor{\bsnm{Zhu}, \binits{J.}},
@@ -2657,7 +2630,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 142
+%%% 141
 \bibitem[\protect\citeauthoryear{Santamaría~Botello
   et~al.}{2018}]{santamaria2018sensitivity}
 \begin{barticle}
@@ -2682,7 +2655,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 143
+%%% 142
 \bibitem[\protect\citeauthoryear{Schlossberger
   et~al.}{2025}]{schlossberger2025thermometry}
 \begin{barticle}
@@ -2713,7 +2686,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 144
+%%% 143
 \bibitem[\protect\citeauthoryear{La~Mantia et~al.}{2025}]{lamantia2025sensor}
 \begin{barticle}
 \bauthor{\bsnm{La~Mantia}, \binits{D.S.}},
@@ -2735,7 +2708,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 145
+%%% 144
 \bibitem[\protect\citeauthoryear{Prajapati et~al.}{2022}]{prajapati2022video}
 \begin{barticle}
 \bauthor{\bsnm{Prajapati}, \binits{N.}},
@@ -2755,7 +2728,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 146
+%%% 145
 \bibitem[\protect\citeauthoryear{Yan et~al.}{2025}]{yan2025bandwidth}
 \begin{botherref}
 \oauthor{\bsnm{Yan}, \binits{Y.}},
@@ -2774,7 +2747,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 147
+%%% 146
 \bibitem[\protect\citeauthoryear{Prajapati et~al.}{2024}]{prajapati2024rydberg}
 \begin{bchapter}
 \bauthor{\bsnm{Prajapati}, \binits{N.}},
@@ -2797,7 +2770,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{bchapter}
 \endbibitem
 
-%%% 148
+%%% 147
 \bibitem[\protect\citeauthoryear{Schlossberger
   et~al.}{2024}]{schlossberger2024zeeman}
 \begin{barticle}
@@ -2819,7 +2792,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{barticle}
 \endbibitem
 
-%%% 149
+%%% 148
 \bibitem[\protect\citeauthoryear{Liu et~al.}{2024}]{liu2024stable}
 \begin{barticle}
 \bauthor{\bsnm{Liu}, \binits{C.}},
@@ -2840,7 +2813,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{barticle}
 \endbibitem
 
-%%% 150
+%%% 149
 \bibitem[\protect\citeauthoryear{Berweger
   et~al.}{2023}]{berweger2023engineering}
 \begin{barticle}
@@ -2868,7 +2841,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{barticle}
 \endbibitem
 
-%%% 151
+%%% 150
 \bibitem[\protect\citeauthoryear{Prajapati
   et~al.}{2021}]{prajapati2021enhancement}
 \begin{barticle}
@@ -2888,7 +2861,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{barticle}
 \endbibitem
 
-%%% 152
+%%% 151
 \bibitem[\protect\citeauthoryear{Cai et~al.}{2022}]{cai2022sensitivity}
 \begin{barticle}
 \bauthor{\bsnm{Cai}, \binits{M.}},
@@ -2905,7 +2878,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{barticle}
 \endbibitem
 
-%%% 153
+%%% 152
 \bibitem[\protect\citeauthoryear{Holloway et~al.}{2022}]{holloway2022rydberg}
 \begin{barticle}
 \bauthor{\bsnm{Holloway}, \binits{C.L.}},
@@ -2926,7 +2899,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{barticle}
 \endbibitem
 
-%%% 154
+%%% 153
 \bibitem[\protect\citeauthoryear{Brown et~al.}{2023}]{brown2023very}
 \begin{barticle}
 \bauthor{\bsnm{Brown}, \binits{R.C.}},
@@ -2945,7 +2918,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{barticle}
 \endbibitem
 
-%%% 155
+%%% 154
 \bibitem[\protect\citeauthoryear{Yang et~al.}{2024}]{yang2024highly}
 \begin{barticle}
 \bauthor{\bsnm{Yang}, \binits{B.}},
@@ -2966,7 +2939,7 @@ pp. \bfpage{323}--\blpage{328}.
 \end{barticle}
 \endbibitem
 
-%%% 156
+%%% 155
 \bibitem[\protect\citeauthoryear{Venu et~al.}{2025}]{venu2025three}
 \begin{bchapter}
 \bauthor{\bsnm{Venu}, \binits{V.}},
@@ -2986,7 +2959,7 @@ pp. \bfpage{255}--\blpage{260}.
 \end{bchapter}
 \endbibitem
 
-%%% 157
+%%% 156
 \bibitem[\protect\citeauthoryear{Watterson et~al.}{2025}]{watterson2025radar}
 \begin{botherref}
 \oauthor{\bsnm{Watterson}, \binits{W.J.}},
@@ -3004,7 +2977,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 158
+%%% 157
 \bibitem[\protect\citeauthoryear{Holloway et~al.}{2021}]{holloway2021amfm}
 \begin{barticle}
 \bauthor{\bsnm{Holloway}, \binits{C.}},
@@ -3023,7 +2996,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 159
+%%% 158
 \bibitem[\protect\citeauthoryear{Anderson et~al.}{2021}]{anderson2021amfm}
 \begin{barticle}
 \bauthor{\bsnm{Anderson}, \binits{D.A.}},
@@ -3038,7 +3011,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 160
+%%% 159
 \bibitem[\protect\citeauthoryear{Prajapati et~al.}{2024}]{prajapati2024high}
 \begin{barticle}
 \bauthor{\bsnm{Prajapati}, \binits{N.}},
@@ -3061,7 +3034,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 161
+%%% 160
 \bibitem[\protect\citeauthoryear{Zuo et~al.}{2025}]{zuo2025digital}
 \begin{barticle}
 \bauthor{\bsnm{Zuo}, \binits{X.}},
@@ -3080,7 +3053,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 162
+%%% 161
 \bibitem[\protect\citeauthoryear{Chen et~al.}{2025}]{chen2025radar}
 \begin{botherref}
 \oauthor{\bsnm{Chen}, \binits{M.}},
@@ -3100,7 +3073,7 @@ arXiv preprint
 \end{botherref}
 \endbibitem
 
-%%% 163
+%%% 162
 \bibitem[\protect\citeauthoryear{Nowosielski et~al.}{2024}]{nowosielski2024qam}
 \begin{barticle}
 \bauthor{\bsnm{Nowosielski}, \binits{J.}},
@@ -3120,7 +3093,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 164
+%%% 163
 \bibitem[\protect\citeauthoryear{Arumugam et~al.}{2024}]{arumugam2024soil}
 \begin{barticle}
 \bauthor{\bsnm{Arumugam}, \binits{D.}},
@@ -3138,7 +3111,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 165
+%%% 164
 \bibitem[\protect\citeauthoryear{Bohaichuk
   et~al.}{2022}]{bohaichuk2022transient}
 \begin{barticle}
@@ -3157,7 +3130,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 166
+%%% 165
 \bibitem[\protect\citeauthoryear{Liu et~al.}{2022}]{liu2022multifrequency}
 \begin{barticle}
 \bauthor{\bsnm{Liu}, \binits{Z.-K.}},
@@ -3176,7 +3149,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 167
+%%% 166
 \bibitem[\protect\citeauthoryear{Meyer et~al.}{2023}]{meyer2023simultaneous}
 \begin{barticle}
 \bauthor{\bsnm{Meyer}, \binits{D.H.}},
@@ -3192,7 +3165,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 168
+%%% 167
 \bibitem[\protect\citeauthoryear{Allinson et~al.}{2024}]{allinson2024multiband}
 \begin{barticle}
 \bauthor{\bsnm{Allinson}, \binits{G.}},
@@ -3211,7 +3184,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 169
+%%% 168
 \bibitem[\protect\citeauthoryear{Gaborit et~al.}{2014}]{gaborit2014probe}
 \begin{barticle}
 \bauthor{\bsnm{Gaborit}, \binits{G.}},
@@ -3231,7 +3204,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 170
+%%% 169
 \bibitem[\protect\citeauthoryear{Otto et~al.}{2021}]{otto2021data}
 \begin{barticle}
 \bauthor{\bsnm{Otto}, \binits{J.S.}},
@@ -3247,7 +3220,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 171
+%%% 170
 \bibitem[\protect\citeauthoryear{Bason et~al.}{2010}]{bason2010enhanced}
 \begin{barticle}
 \bauthor{\bsnm{Bason}, \binits{M.G.}},
@@ -3267,7 +3240,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 172
+%%% 171
 \bibitem[\protect\citeauthoryear{Simons et~al.}{2018}]{simons2018fiber}
 \begin{barticle}
 \bauthor{\bsnm{Simons}, \binits{M.T.}},
@@ -3283,7 +3256,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 173
+%%% 172
 \bibitem[\protect\citeauthoryear{Anderson et~al.}{2021}]{anderson2021self}
 \begin{barticle}
 \bauthor{\bsnm{Anderson}, \binits{D.A.}},
@@ -3299,7 +3272,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 174
+%%% 173
 \bibitem[\protect\citeauthoryear{Amarloo et~al.}{2025}]{amarloo2025photonic}
 \begin{barticle}
 \bauthor{\bsnm{Amarloo}, \binits{H.}},
@@ -3316,6 +3289,25 @@ arXiv preprint
 \bfpage{70}
 (\byear{2025})
 \doiurl{10.1038/s44172-025-00408-3}
+\end{barticle}
+\endbibitem
+
+%%% 174
+\bibitem[\protect\citeauthoryear{Yang et~al.}{2025}]{yang2025local}
+\begin{barticle}
+\bauthor{\bsnm{Yang}, \binits{K.}},
+\bauthor{\bsnm{Lin}, \binits{Y.}},
+\bauthor{\bsnm{Ding}, \binits{Z.}},
+\bauthor{\bsnm{An}, \binits{Q.}},
+\bauthor{\bsnm{Sun}, \binits{Z.}},
+\bauthor{\bsnm{Fu}, \binits{Y.}}:
+\batitle{Local oscillator port-integrated resonators for sensitivity
+  enhancement of vhf band rydberg atomic heterodyne receivers}.
+\bjtitle{IEEE Transactions on Microwave Theory and Techniques}
+\bvolume{73}(\bissue{8}),
+\bfpage{5061}--\blpage{5070}
+(\byear{2025})
+\doiurl{10.1109/tmtt.2025.3528720}
 \end{barticle}
 \endbibitem
 
@@ -3364,88 +3356,6 @@ arXiv preprint
 \endbibitem
 
 %%% 177
-\bibitem[\protect\citeauthoryear{Jia et~al.}{2024}]{jia2024squeezing}
-\begin{barticle}
-\bauthor{\bsnm{Jia}, \binits{W.}},
-\bauthor{\bsnm{Xu}, \binits{V.}},
-\bauthor{\bsnm{Kuns}, \binits{K.}}, \betal:
-\batitle{Squeezing the quantum noise of a gravitational-wave detector below the
-  standard quantum limit}.
-\bjtitle{Science}
-\bvolume{385}(\bissue{6715}),
-\bfpage{1318}--\blpage{1321}
-(\byear{2024})
-\doiurl{10.1126/science.ado8069}
-\end{barticle}
-\endbibitem
-
-%%% 178
-\bibitem[\protect\citeauthoryear{Carr et~al.}{2013}]{carr2013nonequilibrium}
-\begin{barticle}
-\bauthor{\bsnm{Carr}, \binits{C.}},
-\bauthor{\bsnm{Ritter}, \binits{R.}},
-\bauthor{\bsnm{Wade}, \binits{C.G.}},
-\bauthor{\bsnm{Adams}, \binits{C.S.}},
-\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
-\batitle{Nonequilibrium phase transition in a dilute rydberg ensemble}.
-\bjtitle{Physical Review Letters}
-\bvolume{111}(\bissue{11}),
-\bfpage{113901}
-(\byear{2013})
-\doiurl{10.1103/physrevlett.111.113901}
-\end{barticle}
-\endbibitem
-
-%%% 179
-\bibitem[\protect\citeauthoryear{Weichman}{2025}]{weichman2025resonant}
-\begin{botherref}
-\oauthor{\bsnm{Weichman}, \binits{P.B.}}:
-Resonant optical bistability in support of enhanced Rydberg atom sensors.
-arXiv preprint
-(2025).
-\doiurl{10.48550/ARXIV.2503.10911}
-\end{botherref}
-\endbibitem
-
-%%% 180
-\bibitem[\protect\citeauthoryear{Yang et~al.}{2025}]{yang2025local}
-\begin{barticle}
-\bauthor{\bsnm{Yang}, \binits{K.}},
-\bauthor{\bsnm{Lin}, \binits{Y.}},
-\bauthor{\bsnm{Ding}, \binits{Z.}},
-\bauthor{\bsnm{An}, \binits{Q.}},
-\bauthor{\bsnm{Sun}, \binits{Z.}},
-\bauthor{\bsnm{Fu}, \binits{Y.}}:
-\batitle{Local oscillator port-integrated resonators for sensitivity
-  enhancement of vhf band rydberg atomic heterodyne receivers}.
-\bjtitle{IEEE Transactions on Microwave Theory and Techniques}
-\bvolume{73}(\bissue{8}),
-\bfpage{5061}--\blpage{5070}
-(\byear{2025})
-\doiurl{10.1109/tmtt.2025.3528720}
-\end{barticle}
-\endbibitem
-
-%%% 181
-\bibitem[\protect\citeauthoryear{Hu et~al.}{2022}]{hu2022continuously}
-\begin{barticle}
-\bauthor{\bsnm{Hu}, \binits{J.}},
-\bauthor{\bsnm{Li}, \binits{H.}},
-\bauthor{\bsnm{Song}, \binits{R.}},
-\bauthor{\bsnm{Bai}, \binits{J.}},
-\bauthor{\bsnm{Jiao}, \binits{Y.}},
-\bauthor{\bsnm{Zhao}, \binits{J.}},
-\bauthor{\bsnm{Jia}, \binits{S.}}:
-\batitle{Continuously tunable radio frequency electrometry with rydberg atoms}.
-\bjtitle{Applied Physics Letters}
-\bvolume{121}(\bissue{1}),
-\bfpage{014002}
-(\byear{2022})
-\doiurl{10.1063/5.0086357}
-\end{barticle}
-\endbibitem
-
-%%% 182
 \bibitem[\protect\citeauthoryear{Fan et~al.}{2015}]{fan2015cell}
 \begin{barticle}
 \bauthor{\bsnm{Fan}, \binits{H.}},
@@ -3464,7 +3374,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 183
+%%% 178
 \bibitem[\protect\citeauthoryear{Ma et~al.}{2025}]{ma2025study}
 \begin{barticle}
 \bauthor{\bsnm{Ma}, \binits{K.}},
@@ -3482,7 +3392,7 @@ arXiv preprint
 \end{barticle}
 \endbibitem
 
-%%% 184
+%%% 179
 \bibitem[\protect\citeauthoryear{Sandidge and
   Popovic}{2025}]{sandidge2025impact}
 \begin{bchapter}
@@ -3498,7 +3408,7 @@ pp. \bfpage{45}--\blpage{47}.
 \end{bchapter}
 \endbibitem
 
-%%% 185
+%%% 180
 \bibitem[\protect\citeauthoryear{Ma et~al.}{2020}]{ma2020dc}
 \begin{barticle}
 \bauthor{\bsnm{Ma}, \binits{L.}},
@@ -3514,7 +3424,7 @@ pp. \bfpage{45}--\blpage{47}.
 \end{barticle}
 \endbibitem
 
-%%% 186
+%%% 181
 \bibitem[\protect\citeauthoryear{van~de Hulst}{1981}]{hulst1981light}
 \begin{bbook}
 \bauthor{\bsnm{Hulst}, \binits{H.C.}}:
@@ -3526,7 +3436,7 @@ pp. \bfpage{45}--\blpage{47}.
 \end{bbook}
 \endbibitem
 
-%%% 187
+%%% 182
 \bibitem[\protect\citeauthoryear{Westphal and
   Sils}{1972}]{westphal1972dielectric}
 \begin{bbook}
@@ -3540,7 +3450,7 @@ vol. \bseriesno{72}.
 \end{bbook}
 \endbibitem
 
-%%% 188
+%%% 183
 \bibitem[\protect\citeauthoryear{Strom and Taylor}{1977}]{strom1977temperature}
 \begin{barticle}
 \bauthor{\bsnm{Strom}, \binits{U.}},
@@ -3555,7 +3465,70 @@ vol. \bseriesno{72}.
 \end{barticle}
 \endbibitem
 
-%%% 189
+%%% 184
+\bibitem[\protect\citeauthoryear{Carr et~al.}{2013}]{carr2013nonequilibrium}
+\begin{barticle}
+\bauthor{\bsnm{Carr}, \binits{C.}},
+\bauthor{\bsnm{Ritter}, \binits{R.}},
+\bauthor{\bsnm{Wade}, \binits{C.G.}},
+\bauthor{\bsnm{Adams}, \binits{C.S.}},
+\bauthor{\bsnm{Weatherill}, \binits{K.J.}}:
+\batitle{Nonequilibrium phase transition in a dilute rydberg ensemble}.
+\bjtitle{Physical Review Letters}
+\bvolume{111}(\bissue{11}),
+\bfpage{113901}
+(\byear{2013})
+\doiurl{10.1103/physrevlett.111.113901}
+\end{barticle}
+\endbibitem
+
+%%% 185
+\bibitem[\protect\citeauthoryear{Weichman}{2025}]{weichman2025resonant}
+\begin{botherref}
+\oauthor{\bsnm{Weichman}, \binits{P.B.}}:
+Resonant optical bistability in support of enhanced Rydberg atom sensors.
+arXiv preprint
+(2025).
+\doiurl{10.48550/ARXIV.2503.10911}
+\end{botherref}
+\endbibitem
+
+%%% 186
+\bibitem[\protect\citeauthoryear{Hu et~al.}{2022}]{hu2022continuously}
+\begin{barticle}
+\bauthor{\bsnm{Hu}, \binits{J.}},
+\bauthor{\bsnm{Li}, \binits{H.}},
+\bauthor{\bsnm{Song}, \binits{R.}},
+\bauthor{\bsnm{Bai}, \binits{J.}},
+\bauthor{\bsnm{Jiao}, \binits{Y.}},
+\bauthor{\bsnm{Zhao}, \binits{J.}},
+\bauthor{\bsnm{Jia}, \binits{S.}}:
+\batitle{Continuously tunable radio frequency electrometry with rydberg atoms}.
+\bjtitle{Applied Physics Letters}
+\bvolume{121}(\bissue{1}),
+\bfpage{014002}
+(\byear{2022})
+\doiurl{10.1063/5.0086357}
+\end{barticle}
+\endbibitem
+
+%%% 187
+\bibitem[\protect\citeauthoryear{Jia et~al.}{2024}]{jia2024squeezing}
+\begin{barticle}
+\bauthor{\bsnm{Jia}, \binits{W.}},
+\bauthor{\bsnm{Xu}, \binits{V.}},
+\bauthor{\bsnm{Kuns}, \binits{K.}}, \betal:
+\batitle{Squeezing the quantum noise of a gravitational-wave detector below the
+  standard quantum limit}.
+\bjtitle{Science}
+\bvolume{385}(\bissue{6715}),
+\bfpage{1318}--\blpage{1321}
+(\byear{2024})
+\doiurl{10.1126/science.ado8069}
+\end{barticle}
+\endbibitem
+
+%%% 188
 \bibitem[\protect\citeauthoryear{Pozar}{2012}]{Pozar:ME:Ch6}
 \begin{bchapter}
 \bauthor{\bsnm{Pozar}, \binits{D.M.}}:
@@ -3569,7 +3542,7 @@ pp. \bfpage{272}--\blpage{307}.
 \end{bchapter}
 \endbibitem
 
-%%% 190
+%%% 189
 \bibitem[\protect\citeauthoryear{Slobin}{2015}]{dsn70m_interfaces_2015}
 \begin{botherref}
 \oauthor{\bsnm{Slobin}, \binits{S.}}:
@@ -3582,7 +3555,7 @@ pp. 21–22.
 \end{botherref}
 \endbibitem
 
-%%% 191
+%%% 190
 \bibitem[\protect\citeauthoryear{{European Space Agency}}{2013}]{esa_dsa3_2013}
 \begin{botherref}
 \oauthor{\bsnm{{European Space Agency}}}:
@@ -3595,7 +3568,7 @@ System overview, X/Ka-band performance.
 \end{botherref}
 \endbibitem
 
-%%% 192
+%%% 191
 \bibitem[\protect\citeauthoryear{Kobayashi
   et~al.}{2000}]{tokumaru_2000_halca_pasj}
 \begin{barticle}
@@ -3618,7 +3591,7 @@ System overview, X/Ka-band performance.
 \end{barticle}
 \endbibitem
 
-%%% 193
+%%% 192
 \bibitem[\protect\citeauthoryear{Kardashev
   et~al.}{2013}]{kardashev_2013_radioastron_ar}
 \begin{barticle}
@@ -3635,7 +3608,7 @@ System overview, X/Ka-band performance.
 \end{barticle}
 \endbibitem
 
-%%% 194
+%%% 193
 \bibitem[\protect\citeauthoryear{Piepmeier
   et~al.}{2017}]{piepmeier_2017_smap_tgrs}
 \begin{barticle}
@@ -3677,7 +3650,7 @@ System overview, X/Ka-band performance.
 \end{barticle}
 \endbibitem
 
-%%% 195
+%%% 194
 \bibitem[\protect\citeauthoryear{Le~Vine
   et~al.}{2012}]{levine_2014_aquarius_rs}
 \begin{bchapter}
@@ -3699,7 +3672,7 @@ pp. \bfpage{1}--\blpage{3}.
 \end{bchapter}
 \endbibitem
 
-%%% 196
+%%% 195
 \bibitem[\protect\citeauthoryear{Martin-Neira
   et~al.}{2010}]{font_2010_smos_tgrs}
 \begin{bchapter}
@@ -3726,7 +3699,7 @@ pp. \bfpage{3150}--\blpage{3153}.
 \end{bchapter}
 \endbibitem
 
-%%% 197
+%%% 196
 \bibitem[\protect\citeauthoryear{{World Meteorological
   Organization}}{2020}]{wmo_2020_tgrs_cosmic2}
 \begin{botherref}
@@ -3738,7 +3711,7 @@ WMO OSCAR/Space Instrument Database
 \end{botherref}
 \endbibitem
 
-%%% 198
+%%% 197
 \bibitem[\protect\citeauthoryear{Loiselet et~al.}{2000}]{eumetsat_2019_gras_pg}
 \begin{barticle}
 \bauthor{\bsnm{Loiselet}, \binits{M.}},
@@ -3753,7 +3726,7 @@ WMO OSCAR/Space Instrument Database
 \end{barticle}
 \endbibitem
 
-%%% 199
+%%% 198
 \bibitem[\protect\citeauthoryear{Gelsthorpe}{2000}]{gelsthorpe_2000_ascat_tech}
 \begin{botherref}
 \oauthor{\bsnm{Gelsthorpe}, \binits{R.}}:
@@ -3766,7 +3739,7 @@ pp. 1–5.
 \end{botherref}
 \endbibitem
 
-%%% 200
+%%% 199
 \bibitem[\protect\citeauthoryear{{CNES} and
   {NASA}}{2020}]{cnes_nasa_2020_jason3_handbook}
 \begin{botherref}
@@ -3780,7 +3753,7 @@ CNES/NASA
 \end{botherref}
 \endbibitem
 
-%%% 201
+%%% 200
 \bibitem[\protect\citeauthoryear{(ESA)}{2024}]{ESA_eoportal_Sentinel1}
 \begin{botherref}
 \oauthor{\bsnm{(ESA)}, \binits{E.S.A.}}:
@@ -3792,7 +3765,7 @@ Active phased array antenna, 12.3 m × 0.84 m; centre frequency 5.405 GHz;
 \end{botherref}
 \endbibitem
 
-%%% 202
+%%% 201
 \bibitem[\protect\citeauthoryear{Defence and
   Space}{2015}]{Airbus2015_TerraSARX_ProductGuide}
 \begin{botherref}
@@ -3808,7 +3781,7 @@ Antenna 4.8 m × 0.7 m; centre frequency 9.65 GHz; chirp bandwidth up to 300
 \end{botherref}
 \endbibitem
 
-%%% 203
+%%% 202
 \bibitem[\protect\citeauthoryear{Kim et~al.}{2014}]{kim_2014_atms_jgr}
 \begin{barticle}
 \bauthor{\bsnm{Kim}, \binits{E.}},
@@ -3826,7 +3799,7 @@ Antenna 4.8 m × 0.7 m; centre frequency 9.65 GHz; chirp bandwidth up to 300
 \end{barticle}
 \endbibitem
 
-%%% 204
+%%% 203
 \bibitem[\protect\citeauthoryear{Moradi et~al.}{2018}]{labrot_2003_mhs_tgrs}
 \begin{barticle}
 \bauthor{\bsnm{Moradi}, \binits{I.}},
@@ -3842,7 +3815,7 @@ Antenna 4.8 m × 0.7 m; centre frequency 9.65 GHz; chirp bandwidth up to 300
 \end{barticle}
 \endbibitem
 
-%%% 205
+%%% 204
 \bibitem[\protect\citeauthoryear{Masuko
   et~al.}{1997}]{masuko_1997_smiles_isstt}
 \begin{bchapter}
@@ -3868,7 +3841,7 @@ pp. \bfpage{505}--\blpage{517}
 \end{bchapter}
 \endbibitem
 
-%%% 206
+%%% 205
 \bibitem[\protect\citeauthoryear{Frisk et~al.}{2003}]{frisk_2003_odin_aa}
 \begin{barticle}
 \bauthor{\bsnm{Frisk}, \binits{U.}},
@@ -3883,7 +3856,7 @@ pp. \bfpage{505}--\blpage{517}
 \end{barticle}
 \endbibitem
 
-%%% 207
+%%% 206
 \bibitem[\protect\citeauthoryear{Hansen et~al.}{2025}]{egusphere-2024-3648}
 \begin{barticle}
 \bauthor{\bsnm{Hansen}, \binits{P.B.}},
@@ -3897,7 +3870,7 @@ pp. \bfpage{505}--\blpage{517}
 \end{barticle}
 \endbibitem
 
-%%% 208
+%%% 207
 \bibitem[\protect\citeauthoryear{Bennett
   et~al.}{2003}]{bennett_2003_wmap_instrument_paper}
 \begin{barticle}
@@ -3927,7 +3900,7 @@ pp. \bfpage{505}--\blpage{517}
 \end{barticle}
 \endbibitem
 
-%%% 209
+%%% 208
 \bibitem[\protect\citeauthoryear{Bersanelli
   et~al.}{2010}]{bersanelli_2010_planck_lfi_aa}
 \begin{barticle}
