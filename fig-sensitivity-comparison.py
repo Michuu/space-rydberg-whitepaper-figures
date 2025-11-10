@@ -201,5 +201,5 @@ leg = plt.legend(prop={'size': 10},loc=3)
 adjust_text(texts, arrowprops=dict(arrowstyle='->', color='grey', lw=0.8, alpha=0.5), expand=(1.2, 2.2), ax=ax)
 
 
-plt.savefig('Progress.pdf',transparent=True,dpi=600,bbox_inches='tight')
+plt.savefig('figures/Progress.pdf',transparent=True,dpi=600,bbox_inches='tight')
 # %%

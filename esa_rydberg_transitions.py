@@ -68,7 +68,7 @@ ax1.set_ylabel(r"Transition dipole moment [$a_0e$]")
 ax0.set_ylabel(r"Frequency of transition [GHz]")
 ax0.set_xlabel(r"Principal quantum number $n$")
 
-fig.savefig("rydberg_transitions.pdf", bbox_inches="tight")
+fig.savefig("figures/rydberg_transitions.pdf", bbox_inches="tight")
 #%%
 
 # %%
