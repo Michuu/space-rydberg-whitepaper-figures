@@ -73,7 +73,6 @@ import matplotlib.pyplot as plt
 # ======================
 
 colors = {
-    "Wave-mixing + photon-counting":  (141/255, 160/255, 203/255),  # bluish
     "Heterodyning": (102/255, 194/255, 165/255),  # greenish
     "Fluorescence": (252/255, 141/255, 98/255),   # orange
     "A-T Splitting": (231/255, 212/255, 124/255),  # yellow
@@ -82,7 +81,6 @@ colors = {
 }
 
 markers = {
-    "Wave-mixing + photon-counting":  "o",
     "Heterodyning": "o",
     "Fluorescence": "o",
     "A-T Splitting": "o",
@@ -105,10 +103,9 @@ data = {
     "Fluorescence": [
         {"year": 2024.1, "freq": 19.626e9, "tau": 0.25*30e-6, "label": "19.6 GHz [prajapati2024fluorescence]"},
     ],
-            "Wave-mixing + photon-counting": [
-        {"year": 2023.8, "freq": 13.9e9, "tau": 0.4e-6, "label": f"13.9 GHz [borowka2024conversion]"},
-    ],
     "Heterodyning": [
+        {"year": 2025 + 9.5/12, "freq": 13.9e9, "tau": 8.7e-6, "label": "13.9 GHz [borowka2024alloptical]"},
+        {"year": 2025 + 9.5/12, "freq": 13.9e9, "tau": 17.6e-6, "label": "13.9 GHz, all-optical [borowka2024alloptical]"},
         {"year": 2024.4, "freq": 10.2e9, "tau": 1.58e-6, "label": "10.2 GHz [sandidge2024structures]"},
         {"year": 2022.0, "freq": 10.68e9, "tau": 1.25e-6, "label": "10.68 GHz [cai2022sensitivity]"},
         {"year": 2021.8, "freq": 17.04e9, "tau": 3e-6, "label": "17.04 GHz [prajapati2021enhancement]"},
