@@ -1,0 +1,22 @@
+instrument,mission,category,coherence,f0_GHz,bandwidth_Hz,bandwidth_type,Ae_m2,Ae_method,TA_K,TA_note,TRx_K,TRx_method,Tsys_K,Tsys_method,rho2,Efree_V_m_sqrtHz_published,refs
+DSN 70 m BWG,Goldstone DSS-14,Deep-space comm.,coherent,8.4,4.0e8,RF,2660,physical,5,,18,,23,sum,1,6.7e-12,dsn70m_interfaces_2015
+ESA DSA-3 35 m,Malargue,Deep-space comm.,coherent,8.45,2.0e7,RF,625,physical,5,,18,,23,sum,1,1.4e-11,esa_dsa3_2013
+HALCA 8 m,VSOP,Space VLBI,incoherent,1.6,1.6e7,RF,12.6,physical,51,,35,,86,sum,0.5,2.7e-10,tokumaru_2000_halca_pasj
+Spektr-R 10 m,RadioAstron,Space VLBI,incoherent,4.8,1.1e8,RF,40,physical,40,,30,,70,sum,0.5,1.4e-10,kardashev_2013_radioastron_ar
+SMAP radiometer,SMAP,"Radiometry, L band",incoherent,1.413,2.4e7,noise,18.4,physical,,,,,500,reported,0.5,5.3e-10,piepmeier_2017_smap_tgrs
+Aquarius radiometer,Aquarius,"Radiometry, L band",incoherent,1.413,2.5e7,noise,3.19,physical,,,,,960,NEDT,0.5,1.8e-9,Piepmeier2015
+SMOS MIRAS element (single LICEF),SMOS,Interferometric L band,incoherent,1.413,2.7e7,noise,0.016,gain,250,assumed,210,,460,sum,0.5,1.5e-8,MartnNeira2014
+MetOp-SG GRAS-2,MetOp-SG,"GNSS/RO, satcom",coherent,1.575,2.0e7,RF,0.072,gain,30,coh-eq,129,NF,159,sum,1,3.4e-9,Rasch2024
+Jason-2 Poseidon-3 (Ku),Jason-2,Altimeter,coherent,13.575,3.2e8,chirp,0.74,physical,290,coh-eq,316,NF,606,sum,1,2.4e-9,eoportal_poseidon3b
+Jason-2 Poseidon-3 (C),Jason-2,Altimeter,coherent,5.30,3.2e8,chirp,0.74,physical,290,coh-eq,83,NF,373,sum,1,1.7e-9,eoportal_poseidon3b
+Sentinel-1 C-SAR (IW),Sentinel-1A/B,SAR,coherent,5.405,1.0e8,chirp,6.56,physical,290,coh-eq,316,NF,606,sum,1,6.9e-10,Torres2012
+TerraSAR-X,TerraSAR-X,SAR,coherent,9.65,3.0e8,chirp,2.17,physical,290,coh-eq,627,NF,917,sum,1,1.5e-9,Airbus2015_TerraSARX_ProductGuide;eoportal_terrasarx
+NOAA-19 AMSU-A ch.9,NOAA-19,"Radiometry, 60 GHz",incoherent,57.29,3.1e8,noise,0.0079,gain,,,,,1200,NEDT,0.5,5.9e-8,mo_2000_nesdis98;atovs_calval
+Suomi NPP ATMS ch.14,Suomi NPP,"Radiometry, 60 GHz",incoherent,57.29,8.0e6,noise,0.0178,gain,,,,,11000,NEDT,0.5,8.2e-8,kim_2014_atms_jgr
+NOAA-17 AMSU-B ch.18,NOAA-17,"Radiometry, 183 GHz",incoherent,183.3,1.0e9,noise,0.006,gain,,,,,4160,NEDT,0.5,8.2e-8,Saunders1995
+JEM/SMILES 640 GHz,ISS (SMILES),"Limb sounding, sub-mm",incoherent,640,2.5e6,noise,0.072,physical,250,assumed,500,,750,sum,0.5,1.0e-8,smiles_missionplan_ch3_2002
+Odin-SMR 557 GHz,Odin,"Limb sounding, sub-mm",incoherent,557,1.0e6,noise,0.66,physical,,,,,3300,reported,0.5,2.9e-8,frisk_2003_odin_aa
+2.1 THz heterodyne spectrometer,Keystone (concept),"Limb sounding, sub-mm",incoherent,2060,1.0e6,noise,0.082,physical,250,assumed,11000,,11250,sum,0.5,3.1e-8,egusphere-2024-3648
+4.7 THz heterodyne spectrometer,Keystone (concept),"Limb sounding, sub-mm",incoherent,4745,1.0e6,noise,0.082,physical,250,assumed,25000,,25250,sum,0.5,4.6e-8,egusphere-2024-3648
+WMAP K-band,WMAP,CMB radiometer / polarimeter,incoherent,22.8,4.0e9,noise,0.72,gain,2.7,,26.3,,29,sum,0.5,6.5e-10,limon_2006_wmap_3yr_supplement
+Planck-LFI 70 GHz,Planck,CMB radiometer / polarimeter,incoherent,70,1.4e10,noise,1.13,gain,2.7,,29.2,,31.9,sum,0.5,5.4e-10,bersanelli_2010_planck_lfi_aa

@@ -1,44 +1,18 @@
 #%%
+"""Fig. 5: NEF of Rydberg receivers vs publication date.
+
+Input: data/input/rydberg_nef_literature.csv. Reference numbers come from output.bbl.
+Outputs: figures/Progress.pdf and data/output/fig5_nef_progress.csv.
+"""
 import numpy as np
+import pandas as pd
 import scipy as sp
 import matplotlib.pyplot as plt
-#from arc import *
 from adjustText import adjust_text
-import re
-#%%
-def parse_bbl(bbl_path):
-    """
-    Parse a .bbl file and return a dict mapping {bibkey: number}.
-    Supports both classic BibTeX (\bibitem{key})
-    and BibLaTeX (\bibitem[...]{key}) formats.
-    """
-    with open(bbl_path, "r", encoding="utf-8") as f:
-        content = f.read()
-    
-    # Match both forms:
-    #   \bibitem{key}
-    #   \bibitem[anything]{key}
-    pattern = r"\\bibitem(?:\[[^\]]*\])?\{([^}]+)\}"
-    matches = re.findall(pattern, content)
-
-    # Map keys to numeric order
-    return {key.strip(): i + 1 for i, key in enumerate(matches)}
-
-def replace_refkeys_with_numbers(label, ref_map):
-    """
-    Replace [refkey] in label with [refnum] from ref_map.
-    Example: "13.9 GHz [borowka2024conversion]" → "13.9 GHz [39]"
-    """
-    def repl(match):
-        key = match.group(1).strip()
-        if key in ref_map:
-            return f"[{ref_map[key]}]"
-        else:
-            return f"[{key}]"  # leave unchanged if key not found
-
-    return re.sub(r"\[([^\]]+)\]", repl, label)
-
-ref_map = parse_bbl('output.bbl')
+from figcommon import DATA_IN, FIGURES, parse_bbl, replace_refkeys_with_numbers, write_csv
+ref_map = parse_bbl()
+# adjustText jitters overlapping labels randomly; fix the seed for reproducible output
+np.random.seed(0)
 
 texts = []
 
@@ -76,7 +50,7 @@ colors = {
     "Heterodyning": (102/255, 194/255, 165/255),  # greenish
     "Fluorescence": (252/255, 141/255, 98/255),   # orange
     "A-T Splitting": (231/255, 212/255, 124/255),  # yellow
-    "Off-resonsant AC-Stark":     (220/255, 220/255, 220/255),  # grayish
+    "Off-resonant AC-Stark":     (220/255, 220/255, 220/255),  # grayish
     "Miscellaneous":        (0.6, 0.2, 0.6)               # purple-ish (custom)
 }
 
@@ -84,7 +58,7 @@ markers = {
     "Heterodyning": "o",
     "Fluorescence": "o",
     "A-T Splitting": "o",
-    "Off-resonsant AC-Stark":     "o",
+    "Off-resonant AC-Stark":     "o",
     "Miscellaneous":"o",
 }
 
@@ -92,41 +66,13 @@ markers = {
 # 2. Define Data
 # ======================
 
+lit = pd.read_csv(DATA_IN / "rydberg_nef_literature.csv")
 data = {
-    "A-T Splitting": [
-        {"year": 2017.4, "freq": 5.047e9, "tau": 5e-6/1e-2, "label": "5.05 GHz [kumar2017lockin]"},
-        {"year": 2017.4, "freq": 14e9, "tau": 30e-6/1e-2, "label": "14 GHz (2012) [sedlacek2012microwave]"},
-        {"year": 2024 + 11/13, "freq": 109e9, "tau": 1.25e-6/1e-2, "label": "109 GHz [bohaichuk2023three]"},
-        {"year": 2025 + 3/13, "freq": 18.3e9, "tau": 45e-9/1e-2, "label": "18.3 GHz [venu2025three]"},
-    ],
-    
-    "Fluorescence": [
-        {"year": 2024.1, "freq": 19.626e9, "tau": 0.25*30e-6, "label": "19.6 GHz [prajapati2024fluorescence]"},
-    ],
-    "Heterodyning": [
-        {"year": 2025 + 9.5/12, "freq": 13.9e9, "tau": 8.7e-6, "label": "13.9 GHz [borowka2024alloptical]"},
-        {"year": 2025 + 9.5/12, "freq": 13.9e9, "tau": 17.6e-6, "label": "13.9 GHz, all-optical [borowka2024alloptical]"},
-        {"year": 2024.4, "freq": 10.2e9, "tau": 1.58e-6, "label": "10.2 GHz [sandidge2024structures]"},
-        {"year": 2022.0, "freq": 10.68e9, "tau": 1.25e-6, "label": "10.68 GHz [cai2022sensitivity]"},
-        {"year": 2021.8, "freq": 17.04e9, "tau": 3e-6, "label": "17.04 GHz [prajapati2021enhancement]"},
-        {"year": 2019.0, "freq": 19.626e9, "tau": 79e-6, "label": "19.6 GHz [gordon2019weak]"},
-        {"year": 2020.0, "freq": 6.947e9, "tau": 5.5e-6, "label": "6.95 GHz [jing2020superhet]"},
-        {"year": 2023.7, "freq": 96e9, "tau": 7.9e-6, "label": "96 GHz [legaie2024mmwave]"},
-        {"year": 2023.4, "freq": 7.6e9, "tau": 5.1e-9/1e-2, "label": "7 GHz [cai2023sensitivity]"},
-        {"year": 2024 + 11/12, "freq": 36.9e9, "tau": 10e-9/1e-2, "label": "36.9 GHz [tu2024approaching]"},
-        {"year": 2023 + 3/12, "freq": 0.655e9, "tau": 13e-6, "label": "655 MHz [brown2023very]"},
-        {"year": 2024 + 1/13, "freq": 16.03e9, "tau": 62e-9/1e-2, "label": "16.03 GHz [yang2024highly]"},
-        {"year": 2023 + 7/13, "freq": 2.3e9, "tau": 70e-6, "label": "2.3 GHz [elgee2023satellite]"},
-        {"year": 2022 + 5/13, "freq": 1.3e9, "tau": 5.5e-6, "label": "1.3 GHz [holloway2022rydberg]"},
-    ],
-
-    "Off-resonsant AC-Stark": [
-        {"year": 2020 + 5/13, "freq": 0.03e9, "tau": 0.34e-3, "label": "1 kHz [jau2020vapor]"},
-    ],
-    "Miscellaneous": [
-        {"year": 2024.5, "freq": 10e9, "tau": 10e-9/1e-2, "label": "10 GHz [romalis2024rades]"},
-        {"year": 2022 + 7/13, "freq": 0.03e9, "tau": 37.3e-6/1e-2, "label": "30 MHz [liu2022highly]"},
+    method: [
+        {"year": r.year_plotted, "freq": r.carrier_frequency_Hz, "tau": r.nef_V_m_sqrtHz, "label": r.label}
+        for r in g.itertuples()
     ]
+    for method, g in lit.groupby("method", sort=False)
 }
 
 
@@ -195,8 +141,16 @@ leg = plt.legend(prop={'size': 10},loc=3)
 #plt.tight_layout()
 
 # adjust text labels
-adjust_text(texts, arrowprops=dict(arrowstyle='->', color='grey', lw=0.8, alpha=0.5), expand=(1.2, 2.2), ax=ax)
+# fixed iteration count (default is a 1 s time limit, which makes the layout machine-dependent)
+adjust_text(texts, arrowprops=dict(arrowstyle='->', color='grey', lw=0.8, alpha=0.5), expand=(1.2, 2.2), ax=ax, iter_lim=1000)
 
 
-plt.savefig('figures/Progress.pdf',transparent=True,dpi=600,bbox_inches='tight')
+plt.savefig(FIGURES / 'Progress.pdf',transparent=True,dpi=600,bbox_inches='tight',metadata={'CreationDate': None})
+
+# Source data as plotted
+out = lit.copy()
+out["nef_uV_m_sqrtHz_plotted"] = 1e6 * out["nef_V_m_sqrtHz"]
+out["reference_number"] = out["bibkey"].map(ref_map)
+out["label_in_figure"] = [replace_refkeys_with_numbers(l, ref_map) for l in out["label"]]
+write_csv(out, "fig5_nef_progress.csv")
 # %%

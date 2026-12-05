@@ -1,4 +1,11 @@
 # %%
+"""Fig. 3 (right panel): Rb-87 Rydberg-Rydberg transition frequencies and dipole moments.
+
+Computed with ARC (Sibalic et al. 2017). Outputs: figures/rydberg_transitions.pdf and
+data/output/fig3_rydberg_transitions.csv. The left panel and the composite
+(graphics/principles.pdf) were assembled in Inkscape.
+"""
+import arc
 import cmasher  # noqa: F401
 import matplotlib.pyplot as plt
 import numpy as np
@@ -8,6 +15,8 @@ import pandas as pd
 import seaborn as sb
 from scipy.constants import c as c0
 from tqdm import tqdm
+
+from figcommon import FIGURES, write_csv
 
 plt.rcParams["font.family"] = ["sans-serif"]
 plt.rcParams["font.size"] = 14
@@ -48,6 +57,12 @@ transitions = pd.DataFrame(
     transitions, columns=["n", "n_e", "l", "l_e", "frequency", "dipole"]
 )
 transitions.sort_values(by=["n", "frequency", "dipole"], inplace=True)
+out = transitions.rename(columns={"n": "n_initial", "n_e": "n_final", "l": "l_initial", "l_e": "l_final",
+                                  "frequency": "frequency_GHz", "dipole": "dipole_moment_a0e"})
+out.insert(4, "j_initial", out["l_initial"] + 0.5)
+out.insert(5, "j_final", out["l_final"] + 0.5)
+out.insert(0, "atom", f"Rb87 (ARC {arc.__version__})")
+write_csv(out, "fig3_rydberg_transitions.csv")
 min(transitions["frequency"]), max(transitions["frequency"])
 
 
@@ -96,6 +111,6 @@ ax1.set_ylabel(r"Transition dipole moment [$a_0e$]")
 ax0.set_ylabel(r"Frequency of transition [GHz]")
 ax0.set_xlabel(r"Principal quantum number $n$")
 
-fig.savefig("figures/rydberg_transitions.pdf", bbox_inches="tight")
+fig.savefig(FIGURES / "rydberg_transitions.pdf", bbox_inches="tight", metadata={"CreationDate": None})
 
 # %%

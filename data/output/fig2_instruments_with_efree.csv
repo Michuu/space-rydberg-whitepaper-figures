@@ -1,0 +1,22 @@
+instrument,mission,category,coherence,f0_GHz,bandwidth_Hz,bandwidth_type,Ae_m2,Ae_method,TA_K,TA_note,TRx_K,TRx_method,Tsys_K,Tsys_method,rho2,Efree_V_m_sqrtHz_published,refs,Efree_V_m_sqrtHz,Efree_rel_dev_from_published
+DSN 70 m BWG,Goldstone DSS-14,Deep-space comm.,coherent,8.4,400000000.0,RF,2660.0,physical,5.0,,18.0,,23.0,sum,1.0,6.7e-12,dsn70m_interfaces_2015,6.706254403494096e-12,0.0009334930588202894
+ESA DSA-3 35 m,Malargue,Deep-space comm.,coherent,8.45,20000000.0,RF,625.0,physical,5.0,,18.0,,23.0,sum,1.0,1.4e-11,esa_dsa3_2013,1.383505322061965e-11,-0.011781912812882211
+HALCA 8 m,VSOP,Space VLBI,incoherent,1.6,16000000.0,RF,12.6,physical,51.0,,35.0,,86.0,sum,0.5,2.7e-10,tokumaru_2000_halca_pasj,2.6646236346839436e-10,-0.013102357524465313
+Spektr-R 10 m,RadioAstron,Space VLBI,incoherent,4.8,110000000.0,RF,40.0,physical,40.0,,30.0,,70.0,sum,0.5,1.4e-10,kardashev_2013_radioastron_ar,1.3492454026925643e-10,-0.03625328379102555
+SMAP radiometer,SMAP,"Radiometry, L band",incoherent,1.413,24000000.0,noise,18.4,physical,,,,,500.0,reported,0.5,5.3e-10,piepmeier_2017_smap_tgrs,5.31677171216138e-10,0.003164473992713024
+Aquarius radiometer,Aquarius,"Radiometry, L band",incoherent,1.413,25000000.0,noise,3.19,physical,,,,,960.0,NEDT,0.5,1.8e-09,Piepmeier2015,1.7693436738321758e-09,-0.017031292315457858
+SMOS MIRAS element (single LICEF),SMOS,Interferometric L band,incoherent,1.413,27000000.0,noise,0.016,gain,250.0,assumed,210.0,,460.0,sum,0.5,1.5e-08,MartnNeira2014,1.7293816525774563e-08,0.1529211017183043
+MetOp-SG GRAS-2,MetOp-SG,"GNSS/RO, satcom",coherent,1.575,20000000.0,RF,0.072,gain,30.0,coh-eq,129.0,NF,159.0,sum,1.0,3.4e-09,Rasch2024,3.389137889121307e-09,-0.0031947384937330847
+Jason-2 Poseidon-3 (Ku),Jason-2,Altimeter,coherent,13.575,320000000.0,chirp,0.74,physical,290.0,coh-eq,316.0,NF,606.0,sum,1.0,2.4e-09,eoportal_poseidon3b,2.063846423000273e-09,-0.14006399041655293
+Jason-2 Poseidon-3 (C),Jason-2,Altimeter,coherent,5.3,320000000.0,chirp,0.74,physical,290.0,coh-eq,83.0,NF,373.0,sum,1.0,1.7e-09,eoportal_poseidon3b,1.6191813049317178e-09,-0.04754040886369537
+Sentinel-1 C-SAR (IW),Sentinel-1A/B,SAR,coherent,5.405,100000000.0,chirp,6.56,physical,290.0,coh-eq,316.0,NF,606.0,sum,1.0,6.9e-10,Torres2012,6.931724878958738e-10,0.004597808544744675
+TerraSAR-X,TerraSAR-X,SAR,coherent,9.65,300000000.0,chirp,2.17,physical,290.0,coh-eq,627.0,NF,917.0,sum,1.0,1.5e-09,Airbus2015_TerraSARX_ProductGuide;eoportal_terrasarx,1.4825581128047949e-09,-0.011627924796803413
+NOAA-19 AMSU-A ch.9,NOAA-19,"Radiometry, 60 GHz",incoherent,57.29,310000000.0,noise,0.0079,gain,,,,,1200.0,NEDT,0.5,5.9e-08,mo_2000_nesdis98;atovs_calval,3.975108617506234e-08,-0.32625277669385866
+Suomi NPP ATMS ch.14,Suomi NPP,"Radiometry, 60 GHz",incoherent,57.29,8000000.0,noise,0.0178,gain,,,,,11000.0,NEDT,0.5,8.2e-08,kim_2014_atms_jgr,8.017856220597903e-08,-0.02221265602464606
+NOAA-17 AMSU-B ch.18,NOAA-17,"Radiometry, 183 GHz",incoherent,183.3,1000000000.0,noise,0.006,gain,,,,,4160.0,NEDT,0.5,8.2e-08,Saunders1995,8.492644846777993e-08,0.03568839594853568
+JEM/SMILES 640 GHz,ISS (SMILES),"Limb sounding, sub-mm",incoherent,640.0,2500000.0,noise,0.072,physical,250.0,assumed,500.0,,750.0,sum,0.5,1e-08,smiles_missionplan_ch3_2002,1.040965427782072e-08,0.040965427782071906
+Odin-SMR 557 GHz,Odin,"Limb sounding, sub-mm",incoherent,557.0,1000000.0,noise,0.66,physical,,,,,3300.0,reported,0.5,2.9e-08,frisk_2003_odin_aa,7.212020039364878e-09,-0.7513096538150043
+2.1 THz heterodyne spectrometer,Keystone (concept),"Limb sounding, sub-mm",incoherent,2060.0,1000000.0,noise,0.082,physical,250.0,assumed,11000.0,,11250.0,sum,0.5,3.1e-08,egusphere-2024-3648,3.777819966892303e-08,0.21865160222332358
+4.7 THz heterodyne spectrometer,Keystone (concept),"Limb sounding, sub-mm",incoherent,4745.0,1000000.0,noise,0.082,physical,250.0,assumed,25000.0,,25250.0,sum,0.5,4.6e-08,egusphere-2024-3648,5.6597296636014655e-08,0.2303760138264055
+WMAP K-band,WMAP,CMB radiometer / polarimeter,incoherent,22.8,4000000000.0,noise,0.72,gain,2.7,,26.3,,29.0,sum,0.5,6.5e-10,limon_2006_wmap_3yr_supplement,6.47298608405609e-10,-0.004155987068293898
+Planck-LFI 70 GHz,Planck,CMB radiometer / polarimeter,incoherent,70.0,14000000000.0,noise,1.13,gain,2.7,,29.2,,31.9,sum,0.5,5.4e-10,bersanelli_2010_planck_lfi_aa,5.419110945333524e-10,0.003539063950652732
