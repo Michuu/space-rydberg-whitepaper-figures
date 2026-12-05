@@ -47,6 +47,8 @@ it. Uploading the zip through the Dataverse web interface keeps the folder
 structure. `dataverse/dataset.json` is the draft citation metadata for the
 Dataverse native API; fill in its TODO fields before use.
 
+Data are released under CC0 1.0 (funder requirement, NCN).
+
 ## Layout
 
 ```

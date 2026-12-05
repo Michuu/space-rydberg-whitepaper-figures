@@ -21,6 +21,12 @@ paper's compiled bibliography. All CSV files are UTF-8, comma-separated, with
 a header row; quantities are in SI units unless the column name says otherwise.
 Multiple keys in one cell are separated by `;`.
 
+## Licence
+
+The data in this package are dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), as required
+by the funder (NCN). Please cite the paper and this dataset when you use them.
+
 ## Reproducing
 
 Requires [uv](https://docs.astral.sh/uv/) (or Nix: `nix develop`). The Python
